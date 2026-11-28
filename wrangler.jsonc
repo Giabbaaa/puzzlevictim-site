@@ -1,0 +1,11 @@
+// Cloudflare Workers (static assets): mette online la cartella site/ così com'è.
+// _headers e _redirects in site/ valgono anche qui; 404.html per le pagine che non esistono.
+{
+  "name": "puzzlevictim-site",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
