@@ -506,6 +506,9 @@ def headers():
 
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
 '''
 
 
