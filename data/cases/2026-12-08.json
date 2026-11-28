@@ -1,0 +1,730 @@
+{
+ "date": "2026-12-08",
+ "number": 24,
+ "theme": "Office party",
+ "title": "Secret Santa",
+ "story": "At the Pickett and Sons Christmas party, the boss, Ogden Pickett, opened his Secret Santa gift, laughed, and an hour later was found dead in the copy room. Eight employees were at the party.",
+ "suspects": [
+  {
+   "name": "Arlene",
+   "role": "his secretary"
+  },
+  {
+   "name": "Boris",
+   "role": "the accountant"
+  },
+  {
+   "name": "Carla",
+   "role": "the receptionist"
+  },
+  {
+   "name": "Darren",
+   "role": "the sales manager"
+  },
+  {
+   "name": "Edie",
+   "role": "the bookkeeper"
+  },
+  {
+   "name": "Fred",
+   "role": "the janitor"
+  },
+  {
+   "name": "Gina",
+   "role": "an intern"
+  },
+  {
+   "name": "Howie",
+   "role": "his nephew"
+  }
+ ],
+ "culprit": "Arlene",
+ "ending": "After thirty-one years, Ogden was going to let Arlene go a week before her pension. She made sure she drew his name for Secret Santa and wrapped a fruitcake soaked in poison. At the reception desk she put on her Santa hat and handed out the gifts herself. In the break room she cut him the first slice, and in the copy room she fed the wrapping and the gift tag into the shredder. Fred found the shredder jammed with red ribbon.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The reception desk",
+   "grid": [
+    "CIMCPCAN",
+    "TAEALELY",
+    "OKRNIUNT",
+    "HEEDNLPS",
+    "AYMYSELH",
+    "ASLAMPAS",
+    "NOLETTNE",
+    "RCLOCKTI"
+   ],
+   "words": [
+    {
+     "w": "Candy",
+     "k": "CANDY",
+     "r": 0,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Cards",
+     "k": "CARDS",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Keys",
+     "k": "KEYS",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Lamp",
+     "k": "LAMP",
+     "r": 5,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Mail",
+     "k": "MAIL",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Pens",
+     "k": "PENS",
+     "r": 0,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Plant",
+     "k": "PLANT",
+     "r": 3,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Santa hat",
+     "k": "SANTAHAT",
+     "missing": true
+    }
+   ],
+   "missing": "Santa hat",
+   "message": "I CAN TELL YOU THE NAME HAS NO LETTER I",
+   "clue": {
+    "key": "no:I",
+    "text": "The name has no letter I."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The break room",
+   "grid": [
+    "WRDITETHI",
+    "SSPOONSDO",
+    "WNFTNEHES",
+    "ECNRLUEAU",
+    "MHETIFTCG",
+    "OETNFDTSA",
+    "AEIONSGAR",
+    "KSCNWATER",
+    "EESEIKOOC"
+   ],
+   "words": [
+    {
+     "w": "Cheese",
+     "k": "CHEESE",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Coffee",
+     "k": "COFFEE",
+     "r": 7,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Cookies",
+     "k": "COOKIES",
+     "r": 8,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Donuts",
+     "k": "DONUTS",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Fridge",
+     "k": "FRIDGE",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Fruitcake",
+     "k": "FRUITCAKE",
+     "missing": true
+    },
+    {
+     "w": "Kettle",
+     "k": "KETTLE",
+     "r": 7,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Spoons",
+     "k": "SPOONS",
+     "r": 1,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Sugar",
+     "k": "SUGAR",
+     "r": 2,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Water",
+     "k": "WATER",
+     "r": 7,
+     "c": 4,
+     "d": "E"
+    }
+   ],
+   "missing": "Fruitcake",
+   "message": "WRITE THIS DOWN THE NAME CONTAINS AN E",
+   "clue": {
+    "key": "has:E",
+    "text": "The name has the letter E."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The copy room",
+   "grid": [
+    "PWGRITERTH",
+    "OIBLSDECSO",
+    "SWNIUTTOTH",
+    "TLELNEAPAC",
+    "ASEISDSIPA",
+    "GTRBMTEELR",
+    "EPLEATIRET",
+    "TERMELNISO",
+    "SAPVROKWEN",
+    "LSTENIBACS"
+   ],
+   "words": [
+    {
+     "w": "Binders",
+     "k": "BINDERS",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Cabinet",
+     "k": "CABINET",
+     "r": 9,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Cartons",
+     "k": "CARTONS",
+     "r": 3,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Copier",
+     "k": "COPIER",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Glue",
+     "k": "GLUE",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Ink",
+     "k": "INK",
+     "r": 6,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Labels",
+     "k": "LABELS",
+     "r": 7,
+     "c": 5,
+     "d": "NW"
+    },
+    {
+     "w": "Postage",
+     "k": "POSTAGE",
+     "r": 0,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Printer",
+     "k": "PRINTER",
+     "r": 6,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Reams",
+     "k": "REAMS",
+     "r": 8,
+     "c": 4,
+     "d": "N"
+    },
+    {
+     "w": "Shredder",
+     "k": "SHREDDER",
+     "missing": true
+    },
+    {
+     "w": "Stamps",
+     "k": "STAMPS",
+     "r": 4,
+     "c": 6,
+     "d": "SW"
+    },
+    {
+     "w": "Staples",
+     "k": "STAPLES",
+     "r": 1,
+     "c": 8,
+     "d": "S"
+    }
+   ],
+   "missing": "Shredder",
+   "message": "WRITE THIS DOWN THE LAST LETTER IS A VOWEL",
+   "clue": {
+    "key": "end:vowel",
+    "text": "The name ends with a vowel."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

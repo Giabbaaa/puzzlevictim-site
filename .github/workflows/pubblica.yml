@@ -1,0 +1,63 @@
+# Pubblica ogni giorno il caso nuovo di puzzlevictim.com.
+# Genera i casi che mancano dai temi, ricostruisce site/ e lo salva nel repository:
+# Cloudflare Pages vede il commit e mette online la cartella site/.
+# Orari (UTC): 04:17 e, di riserva, 08:47. In Italia: 05:17 e 09:47 d'inverno, 06:17 e 10:47 d'estate.
+# Il caso di domani esce con un giorno di anticipo (fino a "oggi UTC + 1"): il sito lo apre a mezzanotte
+# dell'ora di chi gioca, quindi anche chi è già a domani (Australia, Kiribati) trova il caso pronto.
+
+name: Pubblica il caso del giorno
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+    - cron: '47 8 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['data/temi/**', 'data/zero.json', 'src/**', 'tools/**']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pubblica
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Genera i casi mancanti dai temi
+        id: casi
+        continue-on-error: true
+        run: python3 tools/casi.py
+
+      - name: Costruisce il sito
+        run: python3 tools/build.py
+
+      - name: Salva e mette online
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/cases site
+          if git diff --cached --quiet; then
+            echo "Niente di nuovo da pubblicare."
+            exit 0
+          fi
+          git commit -m "Pubblica i casi fino al $(date -u -d tomorrow +%F)"
+          git push || (git pull --rebase && git push)
+
+      - name: Controlla temi e scorta di casi
+        run: |
+          if [ "${{ steps.casi.outcome }}" != "success" ]; then
+            echo "Un tema non passa i controlli: guarda il passo 'Genera i casi mancanti dai temi'."
+            exit 1
+          fi
+          python3 tools/build.py --scorta 7

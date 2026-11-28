@@ -1,0 +1,678 @@
+{
+ "date": "2026-12-23",
+ "number": 39,
+ "theme": "All-night diner",
+ "title": "Bottomless coffee",
+ "story": "The Starlite Diner never closes. At three in the morning the night cook, Mack Mahoney, was found face down on the counter next to his tenth cup of coffee. Eight people were in the diner.",
+ "suspects": [
+  {
+   "name": "Ace",
+   "role": "a trucker"
+  },
+  {
+   "name": "Babs",
+   "role": "the day waitress"
+  },
+  {
+   "name": "Cliff",
+   "role": "the owner"
+  },
+  {
+   "name": "Darlene",
+   "role": "the night waitress"
+  },
+  {
+   "name": "Elmo",
+   "role": "a regular"
+  },
+  {
+   "name": "Lola",
+   "role": "a lounge singer"
+  },
+  {
+   "name": "Hap",
+   "role": "the dishwasher"
+  },
+  {
+   "name": "Iris",
+   "role": "a night nurse"
+  }
+ ],
+ "culprit": "Darlene",
+ "ending": "Mack had lost Darlene's life savings betting on horses, and he laughed about it. At the counter she swapped his sugar jar for one she had filled at home, sugar and poison, knowing he took four spoons in every cup. In the kitchen she hid the little bottle in Mack's own recipe box, behind the card for meatloaf. When the police came, she played his favorite song on the jukebox in the booths and cried louder than anyone. Hap found the bottle when he looked up the meatloaf.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The counter",
+   "grid": [
+    "IAMFCERT",
+    "TCAIONTH",
+    "EOSSYRUP",
+    "NFATAMKE",
+    "CFOSRNTS",
+    "AEINTASA",
+    "PEPPERWN",
+    "STOOLSLS"
+   ],
+   "words": [
+    {
+     "w": "Coffee",
+     "k": "COFFEE",
+     "r": 1,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Forks",
+     "k": "FORKS",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Pepper",
+     "k": "PEPPER",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Stools",
+     "k": "STOOLS",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Straws",
+     "k": "STRAWS",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Sugar jar",
+     "k": "SUGARJAR",
+     "missing": true
+    },
+    {
+     "w": "Syrup",
+     "k": "SYRUP",
+     "r": 2,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Toast",
+     "k": "TOAST",
+     "r": 1,
+     "c": 0,
+     "d": "SE"
+    }
+   ],
+   "missing": "Sugar jar",
+   "message": "I AM CERTAIN THE NAME CONTAINS AN L",
+   "clue": {
+    "key": "has:L",
+    "text": "The name has the letter L."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The kitchen",
+   "grid": [
+    "LSPATULAI",
+    "AOFRIDGES",
+    "PNTLTERNT",
+    "RIHIAEIMN",
+    "OOCACDLOM",
+    "NNEKEKLPN",
+    "SSDSLWEEI",
+    "TOASTERTT",
+    "HAVOWESLS"
+   ],
+   "words": [
+    {
+     "w": "Aprons",
+     "k": "APRONS",
+     "r": 1,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Fridge",
+     "k": "FRIDGE",
+     "r": 1,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Grill",
+     "k": "GRILL",
+     "r": 1,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Ladle",
+     "k": "LADLE",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Mop",
+     "k": "MOP",
+     "r": 3,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Onions",
+     "k": "ONIONS",
+     "r": 1,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Pickles",
+     "k": "PICKLES",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Recipe box",
+     "k": "RECIPEBOX",
+     "missing": true
+    },
+    {
+     "w": "Spatula",
+     "k": "SPATULA",
+     "r": 0,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Tickets",
+     "k": "TICKETS",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Toaster",
+     "k": "TOASTER",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    }
+   ],
+   "missing": "Recipe box",
+   "message": "LISTEN THE NAME ENDS WITH A VOWEL",
+   "clue": {
+    "key": "end:vowel",
+    "text": "The name ends with a vowel."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The booths",
+   "grid": [
+    "PRSPMALEME",
+    "LNSASDNILB",
+    "AGCRAYONSM",
+    "CIBKESEWRS",
+    "ESRITKOEUH",
+    "MNENNDCNAM",
+    "AOEGNODUGH",
+    "TEAIRASNRS",
+    "SNWDEOLETT",
+    "TESSMOONRO"
+   ],
+   "words": [
+    {
+     "w": "Blinds",
+     "k": "BLINDS",
+     "r": 1,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Crayons",
+     "k": "CRAYONS",
+     "r": 2,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Jukebox",
+     "k": "JUKEBOX",
+     "missing": true
+    },
+    {
+     "w": "Lamps",
+     "k": "LAMPS",
+     "r": 0,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Moon",
+     "k": "MOON",
+     "r": 9,
+     "c": 4,
+     "d": "E"
+    },
+    {
+     "w": "Neon sign",
+     "k": "NEONSIGN",
+     "r": 8,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Parking",
+     "k": "PARKING",
+     "r": 0,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Placemats",
+     "k": "PLACEMATS",
+     "r": 0,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Records",
+     "k": "RECORDS",
+     "r": 3,
+     "c": 8,
+     "d": "SW"
+    },
+    {
+     "w": "Songs",
+     "k": "SONGS",
+     "r": 3,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Sundaes",
+     "k": "SUNDAES",
+     "r": 3,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Truckers",
+     "k": "TRUCKERS",
+     "r": 8,
+     "c": 9,
+     "d": "NW"
+    },
+    {
+     "w": "Windows",
+     "k": "WINDOWS",
+     "r": 8,
+     "c": 2,
+     "d": "NE"
+    }
+   ],
+   "missing": "Jukebox",
+   "message": "REMEMBER THE NAME HAS NO LETTER O",
+   "clue": {
+    "key": "no:O",
+    "text": "The name has no letter O."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

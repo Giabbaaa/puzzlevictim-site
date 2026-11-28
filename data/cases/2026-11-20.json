@@ -1,0 +1,682 @@
+{
+ "date": "2026-11-20",
+ "number": 6,
+ "theme": "Night train",
+ "title": "Murder in the sleeper car",
+ "story": "Somewhere between Albany and Buffalo the night train stopped in the snow, and the conductor found Mr. Ambrose Hale dead in compartment 7. Eight passengers were still awake.",
+ "suspects": [
+  {
+   "name": "Cora",
+   "role": "his secretary"
+  },
+  {
+   "name": "Dmitri",
+   "role": "a chess player"
+  },
+  {
+   "name": "Edna",
+   "role": "a retired nurse"
+  },
+  {
+   "name": "Floyd",
+   "role": "the porter"
+  },
+  {
+   "name": "Gwen",
+   "role": "a newlywed"
+  },
+  {
+   "name": "Hank",
+   "role": "a salesman"
+  },
+  {
+   "name": "Iona",
+   "role": "a novelist"
+  },
+  {
+   "name": "Jules",
+   "role": "his stepson"
+  }
+ ],
+ "culprit": "Edna",
+ "ending": "Years ago Ambrose Hale had ruined Edna's brother, and she had waited for the day they would share a train. In the dining car she stirred a nurse's sleeping powder into his cocoa, a dose no heart could stand. In compartment 7 she tucked his blanket up to his chin so the porter would think he was asleep, then hid the powder bottle in her hatbox in the luggage van. Floyd noticed the hatbox was the only one with a snow-wet lid.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The dining car",
+   "grid": [
+    "WPRITETH",
+    "CESISSDO",
+    "OPWUNATH",
+    "FPEMGNLA",
+    "FEBREADT",
+    "ERMECNRO",
+    "ETOASTUN",
+    "TAINSANN"
+   ],
+   "words": [
+    {
+     "w": "Bread",
+     "k": "BREAD",
+     "r": 4,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Cocoa",
+     "k": "COCOA",
+     "missing": true
+    },
+    {
+     "w": "Coffee",
+     "k": "COFFEE",
+     "r": 1,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Menu",
+     "k": "MENU",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Pepper",
+     "k": "PEPPER",
+     "r": 0,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Salt",
+     "k": "SALT",
+     "r": 1,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Sugar",
+     "k": "SUGAR",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Toast",
+     "k": "TOAST",
+     "r": 6,
+     "c": 1,
+     "d": "E"
+    }
+   ],
+   "missing": "Cocoa",
+   "message": "WRITE THIS DOWN THE NAME CONTAINS AN N",
+   "clue": {
+    "key": "has:N",
+    "text": "The name has the letter N."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "Compartment 7",
+   "grid": [
+    "SESSALGNO",
+    "TCEHTHTAR",
+    "WLLTAETEH",
+    "IOEAKVDML",
+    "NCACMDEIS",
+    "DKITAPLRE",
+    "OTBLINDRT",
+    "WTERLEVON",
+    "ISAVOWERL"
+   ],
+   "words": [
+    {
+     "w": "Blanket",
+     "k": "BLANKET",
+     "missing": true
+    },
+    {
+     "w": "Blind",
+     "k": "BLIND",
+     "r": 6,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 1,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Glasses",
+     "k": "GLASSES",
+     "r": 0,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Ladder",
+     "k": "LADDER",
+     "r": 6,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Lamp",
+     "k": "LAMP",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Mirror",
+     "k": "MIRROR",
+     "r": 3,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Novel",
+     "k": "NOVEL",
+     "r": 7,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Shaver",
+     "k": "SHAVER",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Ticket",
+     "k": "TICKET",
+     "r": 6,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Window",
+     "k": "WINDOW",
+     "r": 2,
+     "c": 0,
+     "d": "S"
+    }
+   ],
+   "missing": "Blanket",
+   "message": "NOTE THAT THE LAST LETTER IS A VOWEL",
+   "clue": {
+    "key": "end:vowel",
+    "text": "The name ends with a vowel."
+   },
+   "leftover": [
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The luggage van",
+   "grid": [
+    "UMBRELLASG",
+    "IAMSLERRAB",
+    "SECEERSBTB",
+    "KGLPATFKII",
+    "NAANALACIL",
+    "UCNBORYRAS",
+    "RDTGLCCBCT",
+    "TREHLIEEEN",
+    "AIREMLAELH",
+    "ABNSSNOMOS"
+   ],
+   "words": [
+    {
+     "w": "Barrels",
+     "k": "BARRELS",
+     "r": 1,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Bicycle",
+     "k": "BICYCLE",
+     "r": 2,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Birdcage",
+     "k": "BIRDCAGE",
+     "r": 9,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Crates",
+     "k": "CRATES",
+     "r": 6,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Golf bag",
+     "k": "GOLFBAG",
+     "r": 6,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Hatbox",
+     "k": "HATBOX",
+     "missing": true
+    },
+    {
+     "w": "Labels",
+     "k": "LABELS",
+     "r": 4,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Lantern",
+     "k": "LANTERN",
+     "r": 3,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Mailbags",
+     "k": "MAILBAGS",
+     "r": 9,
+     "c": 7,
+     "d": "NW"
+    },
+    {
+     "w": "Parcels",
+     "k": "PARCELS",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Skis",
+     "k": "SKIS",
+     "r": 2,
+     "c": 6,
+     "d": "SE"
+    },
+    {
+     "w": "Trunks",
+     "k": "TRUNKS",
+     "r": 7,
+     "c": 0,
+     "d": "N"
+    },
+    {
+     "w": "Umbrellas",
+     "k": "UMBRELLAS",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    }
+   ],
+   "missing": "Hatbox",
+   "message": "I AM CERTAIN THE NAME HAS NO O",
+   "clue": {
+    "key": "no:O",
+    "text": "The name has no letter O."
+   },
+   "leftover": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

@@ -1,0 +1,691 @@
+{
+ "date": "2026-12-06",
+ "number": 22,
+ "theme": "Gingerbread contest",
+ "title": "The gingerbread mansion",
+ "story": "At the Hollyville gingerbread contest, head judge Prudence Marsh tasted the roof of the mansion everyone expected to win and fell across the judges' table. Eight bakers were in the hall.",
+ "suspects": [
+  {
+   "name": "Abel",
+   "role": "a baker"
+  },
+  {
+   "name": "Birdie",
+   "role": "last year's champion"
+  },
+  {
+   "name": "Carlos",
+   "role": "a pastry chef"
+  },
+  {
+   "name": "Dinah",
+   "role": "a home baker"
+  },
+  {
+   "name": "Enzo",
+   "role": "an architect who bakes"
+  },
+  {
+   "name": "Doris",
+   "role": "the organizer"
+  },
+  {
+   "name": "Hector",
+   "role": "a judge"
+  },
+  {
+   "name": "Jolene",
+   "role": "a young baker"
+  }
+ ],
+ "culprit": "Dinah",
+ "ending": "Last year Prudence had caught Dinah entering a store-bought gingerbread house, and this year she had promised to tell the newspaper. While the bakers lined up at the baking table, Dinah piped poisoned icing onto the roof of Birdie's mansion and stuck the gumdrops back on. Then she slipped a note into Prudence's score card at the judges' table: taste the roof first. She hid the empty icing bag behind the flour sacks in the supply closet, where Doris found it.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The baking table",
+   "grid": [
+    "BINNOTIM",
+    "CUSUEDTI",
+    "HFTUTENN",
+    "ALITGMMT",
+    "EOCHEAES",
+    "AUISTRRG",
+    "HRNEEGGS",
+    "LEGTTERI"
+   ],
+   "words": [
+    {
+     "w": "Butter",
+     "k": "BUTTER",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Eggs",
+     "k": "EGGS",
+     "r": 6,
+     "c": 4,
+     "d": "E"
+    },
+    {
+     "w": "Flour",
+     "k": "FLOUR",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Gumdrops",
+     "k": "GUMDROPS",
+     "missing": true
+    },
+    {
+     "w": "Icing",
+     "k": "ICING",
+     "r": 3,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Mints",
+     "k": "MINTS",
+     "r": 0,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Nutmeg",
+     "k": "NUTMEG",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Sugar",
+     "k": "SUGAR",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    }
+   ],
+   "missing": "Gumdrops",
+   "message": "I NOTICED THE NAME HAS THE LETTER I",
+   "clue": {
+    "key": "has:I",
+    "text": "The name has the letter I."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The judges' table",
+   "grid": [
+    "MEDALSGLI",
+    "PLATESLDR",
+    "PECALEAOC",
+    "LERTBHSIO",
+    "ELNUASSLF",
+    "TLECLTEYF",
+    "TERIIESSE",
+    "SKROFLRNE",
+    "OTAVOWSEL"
+   ],
+   "words": [
+    {
+     "w": "Bell",
+     "k": "BELL",
+     "r": 3,
+     "c": 4,
+     "d": "NE"
+    },
+    {
+     "w": "Coffee",
+     "k": "COFFEE",
+     "r": 2,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Doily",
+     "k": "DOILY",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Forks",
+     "k": "FORKS",
+     "r": 7,
+     "c": 4,
+     "d": "W"
+    },
+    {
+     "w": "Glasses",
+     "k": "GLASSES",
+     "r": 0,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Medals",
+     "k": "MEDALS",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Pencils",
+     "k": "PENCILS",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Plates",
+     "k": "PLATES",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Ruler",
+     "k": "RULER",
+     "r": 3,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Score card",
+     "k": "SCORECARD",
+     "missing": true
+    }
+   ],
+   "missing": "Score card",
+   "message": "I RECALL THE LAST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The supply closet",
+   "grid": [
+    "IPNAPTSUDL",
+    "SASMOORBAA",
+    "PPNMCERDST",
+    "AEOAINDTPN",
+    "TRRMOEELOE",
+    "UTPTRKUTNE",
+    "LOARCSLIGN",
+    "AWTUHEGNEA",
+    "SEBENIWTSM",
+    "ELSCISSORS"
+   ],
+   "words": [
+    {
+     "w": "Aprons",
+     "k": "APRONS",
+     "r": 6,
+     "c": 2,
+     "d": "N"
+    },
+    {
+     "w": "Brooms",
+     "k": "BROOMS",
+     "r": 1,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Buckets",
+     "k": "BUCKETS",
+     "r": 8,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Dustpan",
+     "k": "DUSTPAN",
+     "r": 0,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Glue",
+     "k": "GLUE",
+     "r": 7,
+     "c": 6,
+     "d": "N"
+    },
+    {
+     "w": "Icing bag",
+     "k": "ICINGBAG",
+     "missing": true
+    },
+    {
+     "w": "Ladder",
+     "k": "LADDER",
+     "r": 0,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Mops",
+     "k": "MOPS",
+     "r": 4,
+     "c": 3,
+     "d": "NW"
+    },
+    {
+     "w": "Paper towel",
+     "k": "PAPERTOWEL",
+     "r": 0,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Scissors",
+     "k": "SCISSORS",
+     "r": 9,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Spatulas",
+     "k": "SPATULAS",
+     "r": 1,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Sponges",
+     "k": "SPONGES",
+     "r": 2,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Twine",
+     "k": "TWINE",
+     "r": 8,
+     "c": 7,
+     "d": "W"
+    }
+   ],
+   "missing": "Icing bag",
+   "message": "I AM CERTAIN NO LETTER S IN THE NAME",
+   "clue": {
+    "key": "no:S",
+    "text": "The name has no letter S."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

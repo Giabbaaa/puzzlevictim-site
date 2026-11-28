@@ -1,0 +1,716 @@
+{
+ "date": "2026-12-26",
+ "number": 42,
+ "theme": "Returns line",
+ "title": "No receipt",
+ "story": "The day after Christmas, the returns line at Kessler's Hardware reached the door. By noon old Mr. Kessler was dead in the back room under a fallen shelf. Eight people were in the store.",
+ "suspects": [
+  {
+   "name": "Alvin",
+   "role": "his son"
+  },
+  {
+   "name": "Corky",
+   "role": "a clerk"
+  },
+  {
+   "name": "Ellen",
+   "role": "the bookkeeper"
+  },
+  {
+   "name": "Lorna",
+   "role": "a customer"
+  },
+  {
+   "name": "Merle",
+   "role": "the store manager"
+  },
+  {
+   "name": "Ned",
+   "role": "the delivery boy"
+  },
+  {
+   "name": "Olga",
+   "role": "his wife"
+  },
+  {
+   "name": "Vern",
+   "role": "a builder"
+  }
+ ],
+ "culprit": "Merle",
+ "ending": "For two years Merle had been giving cash refunds to friends who returned things they had never bought, and old Mr. Kessler had finally noticed. At the front counter Merle tore up the one receipt that proved it. In the back room he pushed the heavy shelf over on the old man and threw a drop cloth over the mess, as if it had fallen in the night. But a paint can from the paint counter had burst in the fall, and Corky saw the same blue on the sole of Merle's boot.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The front counter",
+   "grid": [
+    "CSCREWSL",
+    "AWHINGES",
+    "LIAHSTEN",
+    "ETISOHEN",
+    "NANTHOME",
+    "DHSAAEKS",
+    "ANOLEGRS",
+    "RTTERNSS"
+   ],
+   "words": [
+    {
+     "w": "Calendar",
+     "k": "CALENDAR",
+     "r": 0,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Chains",
+     "k": "CHAINS",
+     "r": 0,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Hinges",
+     "k": "HINGES",
+     "r": 1,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Hooks",
+     "k": "HOOKS",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Receipt",
+     "k": "RECEIPT",
+     "missing": true
+    },
+    {
+     "w": "Screws",
+     "k": "SCREWS",
+     "r": 0,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Tags",
+     "k": "TAGS",
+     "r": 4,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Washers",
+     "k": "WASHERS",
+     "r": 1,
+     "c": 1,
+     "d": "SE"
+    }
+   ],
+   "missing": "Receipt",
+   "message": "LISTEN THE NAME HAS NO LETTER N",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     7
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The paint counter",
+   "grid": [
+    "NOVARNISH",
+    "COLORSTET",
+    "PAREDDALH",
+    "RPATSRTTS",
+    "IRHIPTAYE",
+    "MONNUAAGM",
+    "ENETTRHIS",
+    "RSASTSTHN",
+    "ELETYTERL"
+   ],
+   "words": [
+    {
+     "w": "Aprons",
+     "k": "APRONS",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Colors",
+     "k": "COLORS",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Ladder",
+     "k": "LADDER",
+     "r": 2,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Paint can",
+     "k": "PAINTCAN",
+     "missing": true
+    },
+    {
+     "w": "Primer",
+     "k": "PRIMER",
+     "r": 2,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Putty",
+     "k": "PUTTY",
+     "r": 4,
+     "c": 4,
+     "d": "S"
+    },
+    {
+     "w": "Rags",
+     "k": "RAGS",
+     "r": 3,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Stain",
+     "k": "STAIN",
+     "r": 3,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Tints",
+     "k": "TINTS",
+     "r": 3,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Trays",
+     "k": "TRAYS",
+     "r": 7,
+     "c": 4,
+     "d": "NE"
+    },
+    {
+     "w": "Varnish",
+     "k": "VARNISH",
+     "r": 0,
+     "c": 2,
+     "d": "E"
+    }
+   ],
+   "missing": "Paint can",
+   "message": "NOTE THAT THE NAME HAS THE LETTER L",
+   "clue": {
+    "key": "has:L",
+    "text": "The name has the letter L."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The back room",
+   "grid": [
+    "SIALADDERS",
+    "HPIPESSMCC",
+    "EERTALINRT",
+    "LHESENAATM",
+    "VESVTRTTSA",
+    "EROTREBMUL",
+    "SHSWSTCIDT",
+    "SNOTRACUWH",
+    "ALETTEERAF",
+    "ROMATHOMSF"
+   ],
+   "words": [
+    {
+     "w": "Cartons",
+     "k": "CARTONS",
+     "r": 7,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Crates",
+     "k": "CRATES",
+     "r": 1,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Drop cloth",
+     "k": "DROPCLOTH",
+     "missing": true
+    },
+    {
+     "w": "Faucets",
+     "k": "FAUCETS",
+     "r": 9,
+     "c": 9,
+     "d": "NW"
+    },
+    {
+     "w": "Heater",
+     "k": "HEATER",
+     "r": 9,
+     "c": 5,
+     "d": "N"
+    },
+    {
+     "w": "Ladders",
+     "k": "LADDERS",
+     "r": 0,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Lumber",
+     "k": "LUMBER",
+     "r": 5,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Pipes",
+     "k": "PIPES",
+     "r": 1,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Sawdust",
+     "k": "SAWDUST",
+     "r": 9,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 0,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Shovels",
+     "k": "SHOVELS",
+     "r": 7,
+     "c": 0,
+     "d": "NE"
+    }
+   ],
+   "missing": "Drop cloth",
+   "message": "I AM CERTAIN THE NAME STARTS WITH A LETTER FROM A TO M",
+   "clue": {
+    "key": "half:am",
+    "text": "The name starts with a letter from A to M."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "2026-11-15": {
+  "theme": "Lighthouse in the fog",
+  "title": "The keeper's last night",
+  "story": "Old Silas Crane had kept the Gull Point lighthouse for forty years. When the fog lifted, he was found at the foot of the spiral stairs. Eight people had been on the point that night.",
+  "suspects": [
+   {"name": "Nathan", "role": "his nephew"},
+   {"name": "Greta", "role": "the cook"},
+   {"name": "Hamish", "role": "a fisherman"},
+   {"name": "Olive", "role": "a painter"},
+   {"name": "Barnaby", "role": "the coast guard"},
+   {"name": "Iris", "role": "the postmistress"},
+   {"name": "Cyril", "role": "the tour guide"},
+   {"name": "Wanda", "role": "a birdwatcher"}
+  ],
+  "culprit": "Nathan",
+  "chapters": [
+   {"place": "The keeper's cottage", "missing": "Raincoat",
+    "words": ["Kettle", "Armchair", "Logbook", "Pipe", "Blanket", "Clock", "Lamp", "Boots", "Rug", "Stove", "Teacup", "Radio", "Map", "Compass", "Biscuits", "Candle", "Firewood", "Cushion", "Diary", "Shelf"]},
+   {"place": "The lamp room", "missing": "Oil can",
+    "words": ["Lens", "Bulb", "Wick", "Mirror", "Ladder", "Railing", "Window", "Gears", "Crank", "Bell", "Foghorn", "Rags", "Brass", "Polish", "Glass", "Shutter", "Beacon", "Prism", "Handle", "Clockwork"]},
+   {"place": "The rocky shore", "missing": "Rowboat",
+    "words": ["Seaweed", "Pebbles", "Crab", "Shells", "Driftwood", "Rope", "Anchor", "Gulls", "Buoy", "Tide pool", "Jetty", "Lobster pot", "Fishnet", "Cliff", "Starfish", "Kelp", "Sand", "Mussels", "Pier", "Puddle", "Oars"]}
+  ],
+  "ending": "Nathan wanted the keeper's cottage, and his uncle would not retire. On the foggy night he climbed to the lamp room and poured oil from the oil can over the top steps, then waited below in his old raincoat. When Silas came down to sound the horn, he slipped. Nathan rowed home in the keeper's rowboat, but Barnaby found it tied up the wrong way, with a fresh oil stain on the seat."
+ },
+ "2026-11-16": {
+  "theme": "Concert hall",
+  "title": "The final encore",
+  "story": "The great violinist Viktor Brandt played his encore at the Rosewood Concert Hall, bowed once and collapsed behind the curtain. Eight people had been backstage.",
+  "suspects": [
+   {"name": "Clara", "role": "his accompanist"},
+   {"name": "Felix", "role": "the cellist"},
+   {"name": "Magda", "role": "his manager"},
+   {"name": "Otto", "role": "the stage manager"},
+   {"name": "Pearl", "role": "the dresser"},
+   {"name": "Ivan", "role": "a music critic"},
+   {"name": "Lena", "role": "a young violinist"},
+   {"name": "Hugo", "role": "the conductor"}
+  ],
+  "culprit": "Felix",
+  "chapters": [
+   {"place": "The dressing room", "missing": "Lozenges",
+    "words": ["Mirror", "Tuxedo", "Bow tie", "Flowers", "Towel", "Comb", "Hanger", "Sofa", "Telegram", "Cards", "Robe", "Slippers", "Clock", "Lamp", "Vase", "Perfume", "Program", "Gloves", "Water", "Chair"]},
+   {"place": "The orchestra pit", "missing": "Cello case",
+    "words": ["Stands", "Drums", "Harp", "Tuba", "Flute", "Oboe", "Score", "Pencil", "Rosin", "Chairs", "Lights", "Pages", "Cymbals", "Trumpet", "Bassoon", "Mutes", "Metronome", "Tuner", "Piccolo", "Violas"]},
+   {"place": "The stage door", "missing": "Umbrella",
+    "words": ["Alley", "Taxi", "Doorman", "Autographs", "Posters", "Puddles", "Ticket", "Fans", "Lamppost", "Bicycle", "Bench", "Gate", "Bins", "Crates", "Steps", "Railings", "Snow", "Coats", "Pigeons", "Newsstand"]}
+  ],
+  "ending": "Felix had played second to Viktor for twenty years and never once had a solo. Before the concert he swapped the lozenges in the dressing room for a poisoned box and hid the real ones in his cello case. Then he went out by the stage door under his umbrella, to be seen buying a paper. Pearl the dresser found the real lozenges when she moved the cello case, still sealed."
+ },
+ "2026-11-17": {
+  "theme": "County fair",
+  "title": "The prize pumpkin",
+  "story": "Judge Harlan Pike was found dead behind the giant pumpkin tent, an hour before the blue ribbon was due. Eight people were on the fairground.",
+  "suspects": [
+   {"name": "Abner", "role": "a pumpkin grower"},
+   {"name": "Dolly", "role": "the jam queen"},
+   {"name": "Rusty", "role": "the ride operator"},
+   {"name": "Mae", "role": "the fair secretary"},
+   {"name": "Gideon", "role": "the auctioneer"},
+   {"name": "Josie", "role": "a farm girl"},
+   {"name": "Earl", "role": "the hog farmer"},
+   {"name": "Tilda", "role": "the pie judge"}
+  ],
+  "culprit": "Abner",
+  "chapters": [
+   {"place": "The pumpkin tent", "missing": "Cider",
+    "words": ["Pumpkins", "Ribbons", "Scales", "Tables", "Gourds", "Squash", "Tags", "Hay", "Banner", "Notepad", "Wagon", "Rope", "Tarp", "Lantern", "Crates", "Melons", "Corn", "Apples", "Twine", "Stakes"]},
+   {"place": "The hay barn", "missing": "Foxglove",
+    "words": ["Bales", "Pitchfork", "Saddle", "Bridle", "Rake", "Hens", "Goats", "Trough", "Bucket", "Horses", "Feed", "Stalls", "Lantern", "Ladder", "Sacks", "Tractor", "Shovel", "Hayloft", "Gate", "Oats"]},
+   {"place": "The midway", "missing": "Carousel",
+    "words": ["Popcorn", "Candy", "Tickets", "Prizes", "Balloons", "Ring toss", "Hot dogs", "Funnel cake", "Lemonade", "Teddy bear", "Darts", "Ducks", "Clowns", "Fiddler", "Lights", "Music", "Crowd", "Taffy", "Pretzels", "Bumper cars"]}
+  ],
+  "ending": "Abner's pumpkin was nine pounds short of the record, and Judge Pike had said so out loud. Abner brewed dried foxglove from the hay barn into a jug of hot cider and offered the judge a cup in the pumpkin tent. When the judge fell ill, Abner hid the jug under the carousel on the midway. Josie found it while chasing a runaway goat, and it was still warm."
+ },
+ "2026-11-18": {
+  "theme": "Antique shop",
+  "title": "The cuckoo clock strikes twelve",
+  "story": "When the cuckoo clocks struck noon, Mr. Feeney, owner of Feeney's Antiques, lay dead behind his counter. Eight people had come through the shop that morning.",
+  "suspects": [
+   {"name": "Bertha", "role": "his sister"},
+   {"name": "Leon", "role": "a collector"},
+   {"name": "Ada", "role": "the clock restorer"},
+   {"name": "Morris", "role": "a pawnbroker"},
+   {"name": "Clive", "role": "an auction rival"},
+   {"name": "Fern", "role": "a regular customer"},
+   {"name": "Quentin", "role": "the landlord"},
+   {"name": "Daisy", "role": "the shop girl"}
+  ],
+  "culprit": "Ada",
+  "chapters": [
+   {"place": "The front counter", "missing": "Bookend",
+    "words": ["Register", "Ledger", "Bell", "Receipts", "Tissue", "Twine", "Price tag", "Coins", "Brooch", "Locket", "Snuffbox", "Inkwell", "Thimble", "Lamp", "Cameo", "Doily", "Keys", "Teaspoon", "Medal", "Fan"]},
+   {"place": "The workshop", "missing": "Varnish",
+    "words": ["Tweezers", "Pliers", "Files", "Oil", "Rags", "Springs", "Cogs", "Pendulum", "Clock face", "Brushes", "Wax", "Polish", "Vise", "Hammer", "Chisel", "Gears", "Solder", "Lamp", "Apron", "Stool"]},
+   {"place": "The back alley", "missing": "Handcart",
+    "words": ["Bins", "Crates", "Puddle", "Cat", "Fire escape", "Drainpipe", "Ladder", "Cardboard", "Bicycle", "Bricks", "Gate", "Pallets", "Doorstep", "Gutter", "Steps", "Barrels", "Pigeons", "Snow", "Lamppost", "Mailbox"]}
+  ],
+  "ending": "Ada had been selling Mr. Feeney's best clocks and putting copies back on the shelf, fresh varnish and all. When he found the varnish still tacky on the oldest cuckoo, he called her to the front counter. She struck him with the brass bookend, wrapped it in a rag and wheeled it out to the back alley in her handcart, under some old clock cases. Daisy noticed the handcart was there at noon and gone by ten past."
+ },
+ "2026-11-19": {
+  "theme": "Dance studio",
+  "title": "The last waltz",
+  "story": "Madame Odette had taught the whole town to waltz for thirty years. After the autumn dance she was found dead in the coat room. Eight people stayed until the lights went off.",
+  "suspects": [
+   {"name": "Rex", "role": "her dance partner"},
+   {"name": "Bella", "role": "a star pupil"},
+   {"name": "Gus", "role": "the pianist"},
+   {"name": "Norma", "role": "the receptionist"},
+   {"name": "Vince", "role": "a rival teacher"},
+   {"name": "Ruby", "role": "the costume maker"},
+   {"name": "Stan", "role": "the janitor"},
+   {"name": "Ilsa", "role": "a widow who loves the tango"}
+  ],
+  "culprit": "Vince",
+  "chapters": [
+   {"place": "The dance floor", "missing": "Bouquet",
+    "words": ["Mirrors", "Piano", "Records", "Ribbons", "Lights", "Bench", "Shoes", "Barre", "Chairs", "Banner", "Bunting", "Punch", "Glasses", "Napkins", "Sequins", "Tango", "Waltz", "Medals", "Clock", "Curtain"]},
+   {"place": "The coat room", "missing": "Fur stole",
+    "words": ["Hangers", "Hats", "Scarves", "Umbrellas", "Coats", "Overshoes", "Mittens", "Tickets", "Counter", "Purses", "Mirror", "Shawl", "Galoshes", "Boots", "Bowler", "Earmuffs", "Pegs", "Hatbox", "Raincoat", "Canes"]},
+   {"place": "The parking lot", "missing": "Gloves",
+    "words": ["Cars", "Snowbank", "Puddles", "Headlights", "Lamppost", "Tire tracks", "Gravel", "Fence", "Taxi", "Bicycle", "Shovel", "Salt", "Icicles", "Keys", "Trunk", "Hubcap", "Wipers", "Sign", "Gate", "Ice"]}
+  ],
+  "ending": "Vince wanted Madame Odette's studio and her pupils. After the last waltz he gave her a bouquet of lily of the valley on the dance floor and poured the water from its vase into her glass of punch. When she went to the coat room for her fur stole, she never came back out. Vince threw his gloves into a snowbank in the parking lot, and Stan found them at dawn, smelling of flowers."
+ },
+ "2026-11-20": {
+  "theme": "Night train",
+  "title": "Murder in the sleeper car",
+  "story": "Somewhere between Albany and Buffalo the night train stopped in the snow, and the conductor found Mr. Ambrose Hale dead in compartment 7. Eight passengers were still awake.",
+  "suspects": [
+   {"name": "Cora", "role": "his secretary"},
+   {"name": "Dmitri", "role": "a chess player"},
+   {"name": "Edna", "role": "a retired nurse"},
+   {"name": "Floyd", "role": "the porter"},
+   {"name": "Gwen", "role": "a newlywed"},
+   {"name": "Hank", "role": "a salesman"},
+   {"name": "Iona", "role": "a novelist"},
+   {"name": "Jules", "role": "his stepson"}
+  ],
+  "culprit": "Edna",
+  "chapters": [
+   {"place": "The dining car", "missing": "Cocoa",
+    "words": ["Menu", "Napkins", "Toast", "Coffee", "Teacups", "Salt", "Pepper", "Lamps", "Tables", "Waiter", "Wine", "Bread", "Butter", "Soup", "Plates", "Forks", "Spoons", "Window", "Sugar", "Curtains"]},
+   {"place": "Compartment 7", "missing": "Blanket",
+    "words": ["Bunk", "Ladder", "Pillow", "Window", "Blind", "Suitcase", "Timetable", "Coat hook", "Slippers", "Washbasin", "Towel", "Mirror", "Lamp", "Ticket", "Novel", "Glasses", "Robe", "Clock", "Shaver", "Hairbrush"]},
+   {"place": "The luggage van", "missing": "Hatbox",
+    "words": ["Trunks", "Crates", "Mailbags", "Bicycle", "Parcels", "Suitcases", "Labels", "Straps", "Lantern", "Ropes", "Skis", "Golf bag", "Barrels", "Sacks", "Typewriter", "Birdcage", "Guitar", "Hamper", "Umbrellas", "Sled"]}
+  ],
+  "ending": "Years ago Ambrose Hale had ruined Edna's brother, and she had waited for the day they would share a train. In the dining car she stirred a nurse's sleeping powder into his cocoa, a dose no heart could stand. In compartment 7 she tucked his blanket up to his chin so the porter would think he was asleep, then hid the powder bottle in her hatbox in the luggage van. Floyd noticed the hatbox was the only one with a snow-wet lid."
+ },
+ "2026-11-21": {
+  "theme": "Country wedding",
+  "title": "Something borrowed",
+  "story": "At the Whitmore wedding, the bride's wealthy great-aunt Lavinia raised her glass for the toast and never finished it. Eight guests had been close enough to touch her glass.",
+  "suspects": [
+   {"name": "Rose", "role": "the bride"},
+   {"name": "Tobias", "role": "the groom"},
+   {"name": "Prudence", "role": "the maid of honor"},
+   {"name": "Desmond", "role": "the best man"},
+   {"name": "Opal", "role": "the florist"},
+   {"name": "Kip", "role": "the photographer"},
+   {"name": "Mabel", "role": "the bride's mother"},
+   {"name": "Lyle", "role": "a cousin"}
+  ],
+  "culprit": "Lyle",
+  "chapters": [
+   {"place": "The chapel", "missing": "Ring box",
+    "words": ["Pews", "Organ", "Hymnals", "Candles", "Bells", "Altar", "Aisle", "Lilies", "Ribbons", "Veil", "Bouquet", "Hymnbook", "Lectern", "Kneeler", "Steeple", "Window", "Arch", "Choir", "Guests", "Usher"]},
+   {"place": "The reception tent", "missing": "Champagne",
+    "words": ["Cake", "Tables", "Lanterns", "Toasts", "Napkins", "Glasses", "Fiddle", "Banjo", "Buffet", "Bunting", "Chairs", "Speeches", "Waiters", "Platters", "Favors", "Ice bucket", "Punch", "Musicians", "Lemonade", "Dancers"]},
+   {"place": "The garden path", "missing": "Rose petals",
+    "words": ["Archway", "Hedges", "Gravel", "Benches", "Fountain", "Tulips", "Ivy", "Sundial", "Gate", "Trellis", "Daisies", "Statue", "Pond", "Ducks", "Rake", "Hose", "Bunnies", "Gazebo", "Hammock", "Lavender"]}
+  ],
+  "ending": "Lyle was next in Great-Aunt Lavinia's will, and she had just told him she was changing it. He carried the poison to the wedding in an empty ring box from the chapel, poured it into her glass of champagne in the reception tent while the photographer lined everyone up, and emptied the box into the basket of rose petals on the garden path. Opal the florist noticed that the petals had turned brown in one corner."
+ },
+ "2026-11-22": {
+  "theme": "Oyster festival",
+  "title": "A bad oyster",
+  "story": "At the Port Clare oyster festival, the harbor master, Captain Brody, swallowed one oyster, turned gray and collapsed on the pier. Eight people were close by.",
+  "suspects": [
+   {"name": "Moira", "role": "his ex-wife"},
+   {"name": "Angus", "role": "a fisherman"},
+   {"name": "Nell", "role": "the oyster shucker"},
+   {"name": "Dexter", "role": "the mayor"},
+   {"name": "Faye", "role": "a chef"},
+   {"name": "Liam", "role": "a deckhand"},
+   {"name": "Sadie", "role": "a reporter"},
+   {"name": "Otis", "role": "the bait seller"}
+  ],
+  "culprit": "Nell",
+  "chapters": [
+   {"place": "The oyster stall", "missing": "Hot sauce",
+    "words": ["Oysters", "Lemons", "Shells", "Ice", "Crackers", "Napkins", "Plates", "Salt", "Pepper", "Tongs", "Gloves", "Apron", "Bucket", "Clams", "Mussels", "Shrimp", "Beer", "Sign", "Awning", "Cooler"]},
+   {"place": "The fish market", "missing": "Ice chest",
+    "words": ["Scales", "Crabs", "Salmon", "Tuna", "Cod", "Lobster", "Squid", "Herring", "Mackerel", "Halibut", "Trout", "Boots", "Hoses", "Crates", "Paper", "Prices", "Hooks", "Nets", "Seagull", "Sardines"]},
+   {"place": "The pier", "missing": "Bait bucket",
+    "words": ["Rope", "Bollard", "Gulls", "Buoys", "Lantern", "Anchor", "Fishing rod", "Tackle box", "Planks", "Ladder", "Dinghy", "Sailboat", "Life jacket", "Benches", "Telescope", "Flags", "Waves", "Harbor", "Pilings", "Railings"]}
+  ],
+  "ending": "Captain Brody was about to close Nell's oyster beds for good. At her stall she shook poison into the bottle of hot sauce that only the captain ever used and handed him the first oyster of the festival. Then she hid the bottle in an ice chest at the fish market and dropped the empty vial into Otis's bait bucket on the pier. Otis found it when he reached in for a worm."
+ },
+ "2026-11-23": {
+  "theme": "Beauty salon",
+  "title": "Under the dryer",
+  "story": "At the Curl Up and Dye salon, the town's sharpest gossip, Mrs. Thelma Brink, was found dead under the hair dryer, her curlers still in. Eight people were in the salon that afternoon.",
+  "suspects": [
+   {"name": "Darla", "role": "the owner"},
+   {"name": "Kitty", "role": "the manicurist"},
+   {"name": "Vera", "role": "a customer"},
+   {"name": "Bud", "role": "the delivery man"},
+   {"name": "Glenda", "role": "Thelma's sister-in-law"},
+   {"name": "Rita", "role": "the shampoo girl"},
+   {"name": "Hollis", "role": "the barber next door"},
+   {"name": "Pansy", "role": "a bride-to-be"}
+  ],
+  "culprit": "Kitty",
+  "chapters": [
+   {"place": "The front desk", "missing": "Iced tea",
+    "words": ["Phone", "Ledger", "Magazine", "Calendar", "Bell", "Pens", "Combs", "Brushes", "Hairnets", "Mints", "Receipts", "Coupons", "Vase", "Clock", "Cards", "Lamp", "Mirror", "Register", "Gum", "Lipstick"]},
+   {"place": "The nail station", "missing": "Polish",
+    "words": ["Files", "Buffer", "Cuticles", "Lotion", "Towels", "Cotton", "Clippers", "Lamp", "Glitter", "Stickers", "Bowls", "Gloves", "Remover", "Tweezers", "Emery", "Swabs", "Topcoat", "Fan", "Stool", "Cushion"]},
+   {"place": "The back room", "missing": "Laundry bin",
+    "words": ["Shampoo", "Washcloths", "Dryers", "Curlers", "Hair dye", "Bleach", "Mops", "Brooms", "Shelves", "Aprons", "Spray cans", "Peroxide", "Kettle", "Sink", "Buckets", "Rollers", "Wigs", "Smocks", "Ladder", "Hairspray"]}
+  ],
+  "ending": "Thelma had found out that Kitty was not who she said she was, and she meant to tell the whole town on Saturday. At the nail station Kitty filled an empty bottle of polish with poison, tipped it into Thelma's iced tea at the front desk and set the glass beside her under the dryer. She buried the bottle in the laundry bin in the back room, where Rita found it among the towels."
+ },
+ "2026-11-24": {
+  "theme": "Library after hours",
+  "title": "Overdue",
+  "story": "At closing time the director of the Willow Lane Library, grumpy Mr. Whitlock, was found dead at his desk in the rare books room. Eight people were still inside.",
+  "suspects": [
+   {"name": "Agnes", "role": "the head librarian"},
+   {"name": "Oliver", "role": "the night porter"},
+   {"name": "Ruth", "role": "a regular reader"},
+   {"name": "Bernard", "role": "a retired teacher"},
+   {"name": "Margo", "role": "a volunteer"},
+   {"name": "Simon", "role": "a student"},
+   {"name": "Hilda", "role": "a visiting author"},
+   {"name": "Percy", "role": "the delivery man"}
+  ],
+  "culprit": "Ruth",
+  "chapters": [
+   {"place": "The front desk", "missing": "Spare key",
+    "words": ["Stamp", "Ink pad", "Pencil", "Bell", "Lamp", "Ledger", "Receipts", "Calendar", "Notepad", "Eraser", "Ruler", "Tray", "Phone", "Diary", "Mug", "Bookmark", "Stapler", "Envelope", "Cards", "Glue"]},
+   {"place": "The reading room", "missing": "Umbrella",
+    "words": ["Armchair", "Fireplace", "Cushion", "Blanket", "Rug", "Window", "Clock", "Atlas", "Globe", "Newspaper", "Magazines", "Curtains", "Sofa", "Piano", "Fern", "Portrait", "Footstool", "Shelves", "Lantern", "Desk"]},
+   {"place": "The entrance hall", "missing": "Book return",
+    "words": ["Coat rack", "Stairs", "Doormat", "Radiator", "Bench", "Poster", "Mailbox", "Lockers", "Turnstile", "Flowers", "Planter", "Doorbell", "Welcome mat", "Fire exit", "Cloakroom", "Signpost", "Hat stand", "Floor tiles", "Banister", "Mirror"]}
+  ],
+  "ending": "Mr. Whitlock was about to sell the library's signed first edition to a dealer, and Ruth could not bear it. She used the spare key from the front desk to slip into the rare books room and painted poison on the corners of the catalog he always licked his thumb to turn. She waited out the evening in the reading room, hid the little brush in her umbrella and dropped it into the book return in the entrance hall on her way out. Oliver heard the slot clang at 8:59."
+ },
+ "2026-11-25": {
+  "theme": "Village bake sale",
+  "title": "The blue-ribbon pie",
+  "story": "Judge Cornelius Platt took one bite of the cherry pie that was sure to win and died before he could award the ribbon. Eight people were in the village hall.",
+  "suspects": [
+   {"name": "Mabel", "role": "the baker"},
+   {"name": "Doris", "role": "a judge"},
+   {"name": "Harold", "role": "the caretaker"},
+   {"name": "Martha", "role": "the treasurer"},
+   {"name": "Walter", "role": "the raffle seller"},
+   {"name": "Ivy", "role": "the tea lady"},
+   {"name": "Gordon", "role": "the mayor"},
+   {"name": "Lucy", "role": "the baker's niece"}
+  ],
+  "culprit": "Walter",
+  "chapters": [
+   {"place": "The cake table", "missing": "Cake tin",
+    "words": ["Scones", "Jam", "Cream", "Buns", "Tarts", "Doily", "Plates", "Napkins", "Forks", "Spoons", "Cups", "Icing", "Sugar", "Cherry", "Labels", "Tray", "Ribbons", "Muffins", "Fudge", "Biscuit"]},
+   {"place": "The kitchen", "missing": "Tea towel",
+    "words": ["Kettle", "Apron", "Whisk", "Flour", "Sieve", "Sink", "Timer", "Recipe", "Pantry", "Jug", "Oven mitt", "Ladle", "Butter", "Eggs", "Scales", "Milk", "Drawer", "Cookbook", "Saucepan", "Cooler"]},
+   {"place": "The garden behind the hall", "missing": "Garden gate",
+    "words": ["Bench", "Hedge", "Lawn", "Roses", "Shed", "Bike rack", "Path", "Gnome", "Trellis", "Fountain", "Bird table", "Rake", "Hose", "Puddle", "Fence", "Flowerbed", "Compost", "Sundial", "Tulips", "Gravel"]}
+  ],
+  "ending": "Judge Platt had counted the raffle money twice and found it forty dollars short, and Walter knew it. While the judges argued about scones, Walter cut the judge's slice of cherry pie early, laced it with poison and kept it covered in an old cake tin on the cake table. He wiped his hands on a tea towel from the kitchen and slipped out through the garden gate. Ivy spotted cherry juice on the latch."
+ },
+ "2026-11-26": {
+  "theme": "Thanksgiving dinner",
+  "title": "Grace before dinner",
+  "story": "Uncle Ralph said grace, poured half the gravy boat over his plate as always, took three bites and fell forward onto his turkey. Eight people were in the house.",
+  "suspects": [
+   {"name": "June", "role": "the hostess"},
+   {"name": "Arthur", "role": "Grandpa"},
+   {"name": "Peggy", "role": "the neighbor"},
+   {"name": "Edith", "role": "Grandma"},
+   {"name": "Lillian", "role": "a cousin"},
+   {"name": "Gus", "role": "a family friend"},
+   {"name": "Doug", "role": "June's husband"},
+   {"name": "Wade", "role": "Ralph's business partner"}
+  ],
+  "culprit": "Lillian",
+  "chapters": [
+   {"place": "The kitchen", "missing": "Ladle",
+    "words": ["Kettle", "Apron", "Whisk", "Flour", "Sieve", "Sink", "Timer", "Recipe", "Pantry", "Colander", "Oven mitt", "Roaster", "Dishes", "Fridge", "Spatula", "Cinnamon", "Nutmeg", "Foil", "Butter", "Potatoes"]},
+   {"place": "The dining room", "missing": "Gravy boat",
+    "words": ["Turkey", "Plates", "Napkins", "Glasses", "Corn", "Peas", "Rolls", "Yams", "Salt", "Pepper", "Squash", "Bread", "Forks", "Spoons", "Gourd", "Placemat", "Cider", "Candles", "Platter", "Cranberry"]},
+   {"place": "The back porch", "missing": "Red wagon",
+    "words": ["Boots", "Broom", "Doormat", "Pumpkins", "Hay bale", "Lantern", "Wind chime", "Firewood", "Blanket", "Leaves", "Rake", "Flowerpot", "Steps", "Railing", "Mailbox", "Porch swing", "Bird feeder", "Acorns", "Cornstalk", "Bicycle"]}
+  ],
+  "ending": "Uncle Ralph had cheated Lillian's father out of the family farm, and Lillian had a long memory. In the kitchen she stirred poison into the gravy with the ladle, knowing that Uncle Ralph always kept the gravy boat at his elbow and shared it with no one. When he fell forward onto his plate in the dining room, she carried the gravy boat out and hid it in the red wagon on the back porch. Grandma found it at pie time, still warm."
+ },
+ "2026-11-27": {
+  "theme": "Black Friday",
+  "title": "Doorbuster",
+  "story": "At 5 a.m., when Hollister's Department Store opened for the Black Friday sale, the store manager, Mr. Grady, was found dead in the stockroom. Eight people had keys to the store.",
+  "suspects": [
+   {"name": "Bonnie", "role": "a cashier"},
+   {"name": "Carl", "role": "the security guard"},
+   {"name": "Dottie", "role": "the gift wrapper"},
+   {"name": "Elliot", "role": "the assistant manager"},
+   {"name": "Frankie", "role": "a stock boy"},
+   {"name": "Harriet", "role": "the perfume lady"},
+   {"name": "Luther", "role": "the window dresser"},
+   {"name": "Nolan", "role": "the janitor"}
+  ],
+  "culprit": "Elliot",
+  "chapters": [
+   {"place": "The checkout lanes", "missing": "Gift card",
+    "words": ["Receipts", "Bags", "Coupons", "Scanner", "Gum", "Candy", "Magazine", "Register", "Coins", "Pens", "Belts", "Tills", "Twine", "Stickers", "Tags", "Ribbons", "Mints", "Wallets", "Change", "Flyers"]},
+   {"place": "The toy department", "missing": "Skates",
+    "words": ["Dolls", "Robots", "Kites", "Puzzles", "Yo-yos", "Trains", "Blocks", "Marbles", "Teddy bear", "Jigsaw", "Games", "Rockets", "Drums", "Slinky", "Wagons", "Tea set", "Crayons", "Balloons", "Dominoes", "Puppets"]},
+   {"place": "The stockroom", "missing": "Step ladder",
+    "words": ["Pallets", "Cartons", "Shrink wrap", "Dolly", "Hand truck", "Tape", "Labels", "Shelving", "Forklift", "Clipboard", "Ledger", "Mannequins", "Hangers", "Crates", "Toasters", "Lamps", "Rugs", "Tinsel", "Blenders", "Packing"]}
+  ],
+  "ending": "Mr. Grady had found out that Elliot was loading gift cards for himself at the checkout lanes. At four in the morning Elliot sent him up the step ladder in the stockroom for the last doorbuster toasters, then slid a pair of skates from the toy department under its legs. Mr. Grady came down hard. Carl found one skate still spinning."
+ },
+ "2026-11-28": {
+  "theme": "Old movie house",
+  "title": "Intermission",
+  "story": "During the Saturday matinee at the Bijou, old Mr. Lumley, the projectionist, was found dead in the projection booth just before the reel ran out. Eight people were in the building.",
+  "suspects": [
+   {"name": "Vivian", "role": "the usherette"},
+   {"name": "Archie", "role": "the candy seller"},
+   {"name": "Bea", "role": "the ticket taker"},
+   {"name": "Chester", "role": "the owner's son"},
+   {"name": "Dot", "role": "a film buff"},
+   {"name": "Ezra", "role": "the organist"},
+   {"name": "Gloria", "role": "an actress in town"},
+   {"name": "Rudy", "role": "the doorman"}
+  ],
+  "culprit": "Chester",
+  "chapters": [
+   {"place": "The candy counter", "missing": "Licorice",
+    "words": ["Popcorn", "Butter", "Gumdrops", "Mints", "Soda", "Straws", "Napkins", "Cups", "Peanuts", "Toffee", "Caramels", "Raisins", "Lollipop", "Scoop", "Pretzels", "Taffy", "Nougat", "Sundae", "Cones", "Bonbons"]},
+   {"place": "The auditorium", "missing": "Overcoat",
+    "words": ["Curtain", "Seats", "Screen", "Aisle", "Exit sign", "Balcony", "Usher", "Velvet", "Carpet", "Organ", "Ceiling", "Stage", "Speakers", "Ticket", "Programs", "Hats", "Scarf", "Gloves", "Stubs", "Armrest"]},
+   {"place": "The projection booth", "missing": "Film can",
+    "words": ["Projector", "Reels", "Lens", "Bulbs", "Splicer", "Sprockets", "Window", "Stool", "Ashtray", "Schedule", "Fan", "Toolkit", "Lamphouse", "Cables", "Switches", "Fuse box", "Gears", "Labels", "Clock", "Cobwebs"]}
+  ],
+  "ending": "Chester wanted to sell the Bijou to a parking lot company, and old Mr. Lumley had sworn he would die in his booth before he left. Chester took a licorice rope from the candy counter, dipped it in poison and left it by the projector, where Mr. Lumley always found his intermission treat. He waited in the dark auditorium in his father's old overcoat, then hid the rest of the poison in an empty film can. Vivian found the can rattling when it should have been empty."
+ },
+ "2026-11-29": {
+  "theme": "Christmas tree farm",
+  "title": "The perfect tree",
+  "story": "On opening day at Evergreen Acres, the farm's owner, Hollis Pratt, was found under a fallen spruce on the far hill. Eight people were on the farm.",
+  "suspects": [
+   {"name": "Ginny", "role": "his daughter"},
+   {"name": "Mort", "role": "the farmhand"},
+   {"name": "Abigail", "role": "a wreath maker"},
+   {"name": "Boone", "role": "a rival farmer"},
+   {"name": "Celeste", "role": "a customer"},
+   {"name": "Dewey", "role": "the hayride driver"},
+   {"name": "Elsie", "role": "the cocoa stand lady"},
+   {"name": "Fitz", "role": "a lumber buyer"}
+  ],
+  "culprit": "Boone",
+  "chapters": [
+   {"place": "The cocoa stand", "missing": "Mittens",
+    "words": ["Cocoa", "Kettle", "Mugs", "Cups", "Ladle", "Cream", "Cinnamon", "Cookies", "Napkins", "Sugar", "Candies", "Stove", "Thermos", "Scarf", "Lantern", "Sign", "Jar", "Spoons", "Tray", "Apron"]},
+   {"place": "The wreath shed", "missing": "Handsaw",
+    "words": ["Wreaths", "Holly", "Ribbon", "Wire", "Bows", "Berries", "Garland", "Twine", "Pliers", "Clippers", "Bench", "Shears", "Moss", "Hooks", "Glue", "Mistletoe", "Bells", "Spools", "Bucket", "Workbench"]},
+   {"place": "The far hill", "missing": "Sled",
+    "words": ["Spruces", "Firs", "Stumps", "Snow", "Tracks", "Fence", "Tractor", "Hay wagon", "Netting", "Shovel", "Crows", "Deer", "Rabbits", "Saplings", "Stream", "Bridge", "Barn", "Gate", "Owl", "Tags"]}
+  ],
+  "ending": "Boone wanted the Pratt land for his own trees, and Hollis would never sell. Before dawn he took the handsaw from the wreath shed and cut the big spruce on the far hill almost through, then sent word to Hollis that he had found the perfect tree. One push and it came down. Boone hauled the saw away on a sled, but he had left his mittens at the cocoa stand, sticky with sap. Elsie had them drying by the stove."
+ },
+ "2026-11-30": {
+  "theme": "Cookie swap",
+  "title": "Snickerdoodle",
+  "story": "At the Maple Street cookie swap, Mrs. Agatha Crump, who had won every year for fifteen years, ate one of her own snickerdoodles and never got up from the sofa. Eight neighbors were in the room.",
+  "suspects": [
+   {"name": "Bev", "role": "the hostess"},
+   {"name": "Carol", "role": "a neighbor"},
+   {"name": "Delia", "role": "a newcomer"},
+   {"name": "Eunice", "role": "Agatha's rival"},
+   {"name": "Faith", "role": "a baker"},
+   {"name": "Otto", "role": "Bev's husband"},
+   {"name": "Hattie", "role": "a widow"},
+   {"name": "Irwin", "role": "the mailman"}
+  ],
+  "culprit": "Eunice",
+  "chapters": [
+   {"place": "The kitchen", "missing": "Shaker",
+    "words": ["Mixer", "Bowls", "Flour", "Sugar", "Butter", "Eggs", "Vanilla", "Whisk", "Sieve", "Trays", "Timer", "Apron", "Spatula", "Kettle", "Cinnamon", "Nutmeg", "Ginger", "Molasses", "Oven mitt", "Cutters"]},
+   {"place": "The cookie table", "missing": "Tongs",
+    "words": ["Platters", "Napkins", "Doilies", "Tins", "Fudge", "Brownies", "Macaroons", "Biscotti", "Cards", "Bows", "Jars", "Labels", "Plates", "Cups", "Punch", "Coffee", "Candles", "Wreath", "Ribbons", "Sprinkles"]},
+   {"place": "The coat closet", "missing": "Handbag",
+    "words": ["Coats", "Scarves", "Hats", "Boots", "Gloves", "Umbrella", "Galoshes", "Hangers", "Mittens", "Vacuum", "Broom", "Earmuffs", "Raincoats", "Shelf", "Hooks", "Mothballs", "Sweaters", "Overcoat", "Ski jacket", "Slippers"]}
+  ],
+  "ending": "Eunice had come second to Agatha's snickerdoodles fifteen years in a row. In the kitchen she swapped the cinnamon shaker for one of her own, mixed with poison, and Agatha rolled her last batch in it. At the cookie table Eunice served Agatha's plate herself, with the silver tongs. Then she slipped the shaker into her handbag in the coat closet. Irwin the mailman noticed the handbag smelled of cinnamon."
+ }
+}

@@ -1,0 +1,674 @@
+{
+ "date": "2026-12-16",
+ "number": 32,
+ "theme": "Wreath-making class",
+ "title": "Holly and ivy",
+ "story": "Every December, Ophelia Grange taught the town to make Christmas wreaths in her greenhouse. On the last night of class she drank a cup of hot cider, said her tongue felt strange and died among the poinsettias. Eight students were in the class.",
+ "suspects": [
+  {
+   "name": "Beryl",
+   "role": "her sister"
+  },
+  {
+   "name": "Coral",
+   "role": "a student"
+  },
+  {
+   "name": "Dulcie",
+   "role": "the florist"
+  },
+  {
+   "name": "Eileen",
+   "role": "a neighbor"
+  },
+  {
+   "name": "Flint",
+   "role": "the gardener"
+  },
+  {
+   "name": "Gemma",
+   "role": "her niece"
+  },
+  {
+   "name": "Harvey",
+   "role": "her husband"
+  },
+  {
+   "name": "Petra",
+   "role": "her business partner"
+  }
+ ],
+ "culprit": "Petra",
+ "ending": "Ophelia was about to buy Petra out of their flower shop for almost nothing. In the greenhouse Petra crushed white mistletoe berries in Ophelia's own mortar, and at the work table she stirred the juice into Ophelia's cider while everyone was tying bows. After class she threw the rest of the berries into the compost bin in the yard. Beryl found the mortar beside it, still sticky and smelling of cider.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The greenhouse",
+   "grid": [
+    "IORCHIDS",
+    "CBENCHES",
+    "LAGKNOTW",
+    "NACLOLRE",
+    "TTBTOEOR",
+    "LINEUVWT",
+    "HENALSEM",
+    "EBULBSLS"
+   ],
+   "words": [
+    {
+     "w": "Benches",
+     "k": "BENCHES",
+     "r": 1,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Bulbs",
+     "k": "BULBS",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Cactus",
+     "k": "CACTUS",
+     "r": 1,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Labels",
+     "k": "LABELS",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Mortar",
+     "k": "MORTAR",
+     "missing": true
+    },
+    {
+     "w": "Orchids",
+     "k": "ORCHIDS",
+     "r": 0,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Trowel",
+     "k": "TROWEL",
+     "r": 2,
+     "c": 6,
+     "d": "S"
+    }
+   ],
+   "missing": "Mortar",
+   "message": "I KNOW NO LETTER L IN THE NAME",
+   "clue": {
+    "key": "no:L",
+    "text": "The name has no letter L."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The work table",
+   "grid": [
+    "ROSEMARYI",
+    "CBGLUEGUN",
+    "AERNTELOL",
+    "YROIUWMTH",
+    "ERNABAIME",
+    "HIASNBTRH",
+    "SEGNAROEE",
+    "LSIETTENR",
+    "RCLIPPERS"
+   ],
+   "words": [
+    {
+     "w": "Berries",
+     "k": "BERRIES",
+     "r": 1,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Cinnamon",
+     "k": "CINNAMON",
+     "r": 8,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Clippers",
+     "k": "CLIPPERS",
+     "r": 8,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Glue gun",
+     "k": "GLUEGUN",
+     "r": 1,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Mistletoe",
+     "k": "MISTLETOE",
+     "missing": true
+    },
+    {
+     "w": "Oranges",
+     "k": "ORANGES",
+     "r": 6,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Ribbons",
+     "k": "RIBBONS",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Rosemary",
+     "k": "ROSEMARY",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Wire",
+     "k": "WIRE",
+     "r": 3,
+     "c": 5,
+     "d": "SE"
+    }
+   ],
+   "missing": "Mistletoe",
+   "message": "I CAN TELL YOU THE NAME HAS THE LETTER R",
+   "clue": {
+    "key": "has:R",
+    "text": "The name has the letter R."
+   },
+   "leftover": [
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The yard",
+   "grid": [
+    "WRISUNDIAL",
+    "WORCERACSF",
+    "PLTESVTHEI",
+    "UENSHDANOS",
+    "MERWONCEIT",
+    "PREHVEELLB",
+    "KETNEALMEE",
+    "ISNHLEANSF",
+    "NOAIRVCELE",
+    "SHLTTHTERS"
+   ],
+   "words": [
+    {
+     "w": "Bench",
+     "k": "BENCH",
+     "r": 5,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Compost bin",
+     "k": "COMPOSTBIN",
+     "missing": true
+    },
+    {
+     "w": "Fence",
+     "k": "FENCE",
+     "r": 1,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Hose reel",
+     "k": "HOSEREEL",
+     "r": 9,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Lantern",
+     "k": "LANTERN",
+     "r": 9,
+     "c": 2,
+     "d": "N"
+    },
+    {
+     "w": "Leaves",
+     "k": "LEAVES",
+     "r": 5,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Pumpkins",
+     "k": "PUMPKINS",
+     "r": 2,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Scarecrow",
+     "k": "SCARECROW",
+     "r": 1,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Shovel",
+     "k": "SHOVEL",
+     "r": 2,
+     "c": 4,
+     "d": "S"
+    },
+    {
+     "w": "Sundial",
+     "k": "SUNDIAL",
+     "r": 0,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Trellis",
+     "k": "TRELLIS",
+     "r": 9,
+     "c": 3,
+     "d": "NE"
+    }
+   ],
+   "missing": "Compost bin",
+   "message": "WRITE THIS DOWN THE NAME HAS FIVE LETTERS",
+   "clue": {
+    "key": "len:5",
+    "text": "The name has 5 letters."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

@@ -1,0 +1,708 @@
+{
+ "date": "2026-12-25",
+ "number": 41,
+ "theme": "Christmas morning",
+ "title": "Unwrapped",
+ "story": "Every Christmas morning, grumpy Uncle Rufus skated alone on the farm pond before breakfast. This year the family found a dark hole in the ice, and Uncle Rufus beneath it. Eight people were staying at the farm.",
+ "suspects": [
+  {
+   "name": "Avery",
+   "role": "his niece"
+  },
+  {
+   "name": "Blake",
+   "role": "his nephew"
+  },
+  {
+   "name": "Clayton",
+   "role": "his son-in-law"
+  },
+  {
+   "name": "Daisy",
+   "role": "his granddaughter"
+  },
+  {
+   "name": "Eben",
+   "role": "the farmhand"
+  },
+  {
+   "name": "Gilda",
+   "role": "his sister"
+  },
+  {
+   "name": "Mona",
+   "role": "his daughter"
+  },
+  {
+   "name": "Winnie",
+   "role": "the neighbor"
+  }
+ ],
+ "culprit": "Clayton",
+ "ending": "Uncle Rufus had found out that Clayton had sold half of the farm's land behind his back. Clayton gave him a new pair of skates and made sure he unwrapped them first, at dawn. In the night Clayton had taken the old ice saw from the barn and cut a thin square in the ice where Rufus always skated, then hidden the cut under fresh snow with the snow shovel from the pond. Eben found the shovel by the dock with ice still frozen to the blade.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The living room",
+   "grid": [
+    "TLTEDDYR",
+    "EIPCMEMB",
+    "EGNUARTH",
+    "EHNSZNAM",
+    "ETHAEZDS",
+    "NSOLELLY",
+    "ANGELTTE",
+    "EBOOKSRE"
+   ],
+   "words": [
+    {
+     "w": "Angel",
+     "k": "ANGEL",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Books",
+     "k": "BOOKS",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Candy",
+     "k": "CANDY",
+     "r": 1,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Lights",
+     "k": "LIGHTS",
+     "r": 0,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Puzzle",
+     "k": "PUZZLE",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Skates",
+     "k": "SKATES",
+     "missing": true
+    },
+    {
+     "w": "Teddy",
+     "k": "TEDDY",
+     "r": 0,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Tinsel",
+     "k": "TINSEL",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    }
+   ],
+   "missing": "Skates",
+   "message": "REMEMBER THE NAME HAS NO LETTER E",
+   "clue": {
+    "key": "no:E",
+    "text": "The name has no letter E."
+   },
+   "leftover": [
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The barn",
+   "grid": [
+    "BWCRITETH",
+    "UMHORSESR",
+    "CIISWLDEO",
+    "KWNLDSDTH",
+    "EERIKDEIS",
+    "TARNAPNIN",
+    "SBTLHEANA",
+    "TRACTORIM",
+    "ENRETNALL"
+   ],
+   "words": [
+    {
+     "w": "Bridle",
+     "k": "BRIDLE",
+     "r": 6,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Buckets",
+     "k": "BUCKETS",
+     "r": 0,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Cows",
+     "k": "COWS",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Horses",
+     "k": "HORSES",
+     "r": 1,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Ice saw",
+     "k": "ICESAW",
+     "missing": true
+    },
+    {
+     "w": "Ladder",
+     "k": "LADDER",
+     "r": 6,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Lantern",
+     "k": "LANTERN",
+     "r": 8,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Milk pail",
+     "k": "MILKPAIL",
+     "r": 1,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Tractor",
+     "k": "TRACTOR",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    }
+   ],
+   "missing": "Ice saw",
+   "message": "WRITE THIS DOWN THERE IS AN N IN THE NAME",
+   "clue": {
+    "key": "has:N",
+    "text": "The name has the letter N."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.2
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The pond",
+   "grid": [
+    "IAKNABWONS",
+    "MCETAOBWOR",
+    "RTAILBENCH",
+    "NTHLCEELSM",
+    "ARISRTRTHU",
+    "GWOLAEISCS",
+    "TETCCCFKRK",
+    "EREIKSNCIR",
+    "NOTSSSOUBA",
+    "AVOWEEBDLT"
+   ],
+   "words": [
+    {
+     "w": "Bench",
+     "k": "BENCH",
+     "r": 2,
+     "c": 5,
+     "d": "E"
+    },
+    {
+     "w": "Birch",
+     "k": "BIRCH",
+     "r": 8,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Bonfire",
+     "k": "BONFIRE",
+     "r": 9,
+     "c": 6,
+     "d": "N"
+    },
+    {
+     "w": "Cracks",
+     "k": "CRACKS",
+     "r": 3,
+     "c": 4,
+     "d": "S"
+    },
+    {
+     "w": "Ducks",
+     "k": "DUCKS",
+     "r": 9,
+     "c": 7,
+     "d": "N"
+    },
+    {
+     "w": "Geese",
+     "k": "GEESE",
+     "r": 5,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Muskrat",
+     "k": "MUSKRAT",
+     "r": 3,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Rocks",
+     "k": "ROCKS",
+     "r": 4,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Rowboat",
+     "k": "ROWBOAT",
+     "r": 1,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Snowbank",
+     "k": "SNOWBANK",
+     "r": 0,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Snow shovel",
+     "k": "SNOWSHOVEL",
+     "missing": true
+    },
+    {
+     "w": "Sticks",
+     "k": "STICKS",
+     "r": 3,
+     "c": 8,
+     "d": "SW"
+    },
+    {
+     "w": "Willow",
+     "k": "WILLOW",
+     "r": 5,
+     "c": 1,
+     "d": "NE"
+    }
+   ],
+   "missing": "Snow shovel",
+   "message": "I AM CERTAIN THE LAST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

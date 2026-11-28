@@ -1,0 +1,671 @@
+{
+ "date": "2026-11-17",
+ "number": 3,
+ "theme": "County fair",
+ "title": "The prize pumpkin",
+ "story": "Judge Harlan Pike was found dead behind the giant pumpkin tent, an hour before the blue ribbon was due. Eight people were on the fairground.",
+ "suspects": [
+  {
+   "name": "Abner",
+   "role": "a pumpkin grower"
+  },
+  {
+   "name": "Dolly",
+   "role": "the jam queen"
+  },
+  {
+   "name": "Rusty",
+   "role": "the ride operator"
+  },
+  {
+   "name": "Mae",
+   "role": "the fair secretary"
+  },
+  {
+   "name": "Gideon",
+   "role": "the auctioneer"
+  },
+  {
+   "name": "Josie",
+   "role": "a farm girl"
+  },
+  {
+   "name": "Earl",
+   "role": "the hog farmer"
+  },
+  {
+   "name": "Tilda",
+   "role": "the pie judge"
+  }
+ ],
+ "culprit": "Abner",
+ "ending": "Abner's pumpkin was nine pounds short of the record, and Judge Pike had said so out loud. Abner brewed dried foxglove from the hay barn into a jug of hot cider and offered the judge a cup in the pumpkin tent. When the judge fell ill, Abner hid the jug under the carousel on the midway. Josie found it while chasing a runaway goat, and it was still warm.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The pumpkin tent",
+   "grid": [
+    "SCALESRE",
+    "MLSPCEMH",
+    "BAETPORA",
+    "TNHWALRY",
+    "ETNAAKEN",
+    "MEEGHAES",
+    "SRTOHELS",
+    "ENTNTERR"
+   ],
+   "words": [
+    {
+     "w": "Apples",
+     "k": "APPLES",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Cider",
+     "k": "CIDER",
+     "missing": true
+    },
+    {
+     "w": "Corn",
+     "k": "CORN",
+     "r": 1,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Hay",
+     "k": "HAY",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Lantern",
+     "k": "LANTERN",
+     "r": 1,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Scales",
+     "k": "SCALES",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Stakes",
+     "k": "STAKES",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Wagon",
+     "k": "WAGON",
+     "r": 3,
+     "c": 3,
+     "d": "S"
+    }
+   ],
+   "missing": "Cider",
+   "message": "REMEMBER THE NAME HAS THE LETTER R",
+   "clue": {
+    "key": "has:R",
+    "text": "The name has the letter R."
+   },
+   "leftover": [
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The hay barn",
+   "grid": [
+    "IRESHOVEL",
+    "CAHGADEEF",
+    "LLAOTDHEH",
+    "NBYARADGM",
+    "ERLTHSULA",
+    "SIOSFOEIE",
+    "VDFERLEST",
+    "TLTTEKCUB",
+    "REDDALERS"
+   ],
+   "words": [
+    {
+     "w": "Bridle",
+     "k": "BRIDLE",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Bucket",
+     "k": "BUCKET",
+     "r": 7,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Feed",
+     "k": "FEED",
+     "r": 1,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Foxglove",
+     "k": "FOXGLOVE",
+     "missing": true
+    },
+    {
+     "w": "Goats",
+     "k": "GOATS",
+     "r": 1,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Hayloft",
+     "k": "HAYLOFT",
+     "r": 1,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Horses",
+     "k": "HORSES",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Ladder",
+     "k": "LADDER",
+     "r": 8,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Saddle",
+     "k": "SADDLE",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Shovel",
+     "k": "SHOVEL",
+     "r": 0,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Trough",
+     "k": "TROUGH",
+     "r": 7,
+     "c": 3,
+     "d": "NE"
+    }
+   ],
+   "missing": "Foxglove",
+   "message": "I RECALL THE NAME HAS FIVE LETTERS",
+   "clue": {
+    "key": "len:5",
+    "text": "The name has 5 letters."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The midway",
+   "grid": [
+    "PILEMONADE",
+    "RRFSGODTOH",
+    "ESRINGTOSS",
+    "TNTEDSCPAN",
+    "ZOLENDRLRT",
+    "EODWKILOHE",
+    "LLOUZCCENA",
+    "SLMECPIERH",
+    "CASAOKSTNO",
+    "LBEPTTSERT"
+   ],
+   "words": [
+    {
+     "w": "Balloons",
+     "k": "BALLOONS",
+     "r": 9,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Carousel",
+     "k": "CAROUSEL",
+     "missing": true
+    },
+    {
+     "w": "Clowns",
+     "k": "CLOWNS",
+     "r": 8,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Ducks",
+     "k": "DUCKS",
+     "r": 5,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Fiddler",
+     "k": "FIDDLER",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Hot dogs",
+     "k": "HOTDOGS",
+     "r": 1,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Lemonade",
+     "k": "LEMONADE",
+     "r": 0,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Popcorn",
+     "k": "POPCORN",
+     "r": 9,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Pretzels",
+     "k": "PRETZELS",
+     "r": 0,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Prizes",
+     "k": "PRIZES",
+     "r": 3,
+     "c": 7,
+     "d": "SW"
+    },
+    {
+     "w": "Ring toss",
+     "k": "RINGTOSS",
+     "r": 2,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Tickets",
+     "k": "TICKETS",
+     "r": 8,
+     "c": 7,
+     "d": "NW"
+    }
+   ],
+   "missing": "Carousel",
+   "message": "I RECALL THE NAME HAS NO LETTER T",
+   "clue": {
+    "key": "no:T",
+    "text": "The name has no letter T."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.3
+  }
+ ]
+}

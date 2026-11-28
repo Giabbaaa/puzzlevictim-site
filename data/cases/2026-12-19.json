@@ -1,0 +1,723 @@
+{
+ "date": "2026-12-19",
+ "number": 35,
+ "theme": "Holiday bakery",
+ "title": "The Yule log",
+ "story": "At four in the morning the ovens of Fontaine's Bakery were hot, but nobody was making bread. The owner, Gustave Fontaine, was found dead inside the walk-in freezer. Eight people had keys to the bakery.",
+ "suspects": [
+  {
+   "name": "Mireille",
+   "role": "his wife, the pastry chef"
+  },
+  {
+   "name": "Theo",
+   "role": "the apprentice"
+  },
+  {
+   "name": "Agathe",
+   "role": "the cashier"
+  },
+  {
+   "name": "Bastien",
+   "role": "a rival baker"
+  },
+  {
+   "name": "Corinne",
+   "role": "his daughter"
+  },
+  {
+   "name": "Didier",
+   "role": "the flour supplier"
+  },
+  {
+   "name": "Elodie",
+   "role": "a waitress"
+  },
+  {
+   "name": "Pascal",
+   "role": "the delivery driver"
+  }
+ ],
+ "culprit": "Mireille",
+ "ending": "For twenty years Gustave had sold Mireille's Yule log as his own recipe, and now he was selling it to a factory. At the bakery counter she told him the last Yule log had been put away in the walk-in freezer. In the kitchen she took away the doorstop that kept the freezer door from closing, and when he went inside she shut the door and closed the handle with a padlock from the storeroom. Theo found the padlock in the flour bin, still cold.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The bakery counter",
+   "grid": [
+    "IBAGELSA",
+    "MCTERTAI",
+    "NBDANISH",
+    "TRTCRHEN",
+    "AEOMATEH",
+    "AANLSKST",
+    "HDGELLEE",
+    "TTSERSLS"
+   ],
+   "words": [
+    {
+     "w": "Bagels",
+     "k": "BAGELS",
+     "r": 0,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Bread",
+     "k": "BREAD",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Cakes",
+     "k": "CAKES",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Danish",
+     "k": "DANISH",
+     "r": 2,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Rolls",
+     "k": "ROLLS",
+     "r": 3,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Tarts",
+     "k": "TARTS",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Tongs",
+     "k": "TONGS",
+     "r": 3,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Yule log",
+     "k": "YULELOG",
+     "missing": true
+    }
+   ],
+   "missing": "Yule log",
+   "message": "I AM CERTAIN THE NAME HAS THE LETTER L",
+   "clue": {
+    "key": "has:L",
+    "text": "The name has the letter L."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The kitchen",
+   "grid": [
+    "CALUTAPSI",
+    "HVDOUGHCN",
+    "OAOTICEID",
+    "CNPTOVENS",
+    "OIHRERRNR",
+    "LLEIOESAN",
+    "ALOSMNGMI",
+    "TANITUSOH",
+    "EETNSAMNE"
+   ],
+   "words": [
+    {
+     "w": "Aprons",
+     "k": "APRONS",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Chocolate",
+     "k": "CHOCOLATE",
+     "r": 0,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Cinnamon",
+     "k": "CINNAMON",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Doorstop",
+     "k": "DOORSTOP",
+     "missing": true
+    },
+    {
+     "w": "Dough",
+     "k": "DOUGH",
+     "r": 1,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Ovens",
+     "k": "OVENS",
+     "r": 3,
+     "c": 4,
+     "d": "E"
+    },
+    {
+     "w": "Spatula",
+     "k": "SPATULA",
+     "r": 0,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Sugar",
+     "k": "SUGAR",
+     "r": 8,
+     "c": 4,
+     "d": "NE"
+    },
+    {
+     "w": "Timer",
+     "k": "TIMER",
+     "r": 8,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Vanilla",
+     "k": "VANILLA",
+     "r": 1,
+     "c": 1,
+     "d": "S"
+    }
+   ],
+   "missing": "Doorstop",
+   "message": "I NOTICED THERE IS NO S IN THE NAME",
+   "clue": {
+    "key": "no:S",
+    "text": "The name has no letter S."
+   },
+   "leftover": [
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The storeroom",
+   "grid": [
+    "WRALMONDSI",
+    "SRAJMLTNET",
+    "HEIIAOISDO",
+    "WZNDCSOTHS",
+    "EEDRIECRFN",
+    "IERASTRCBO",
+    "RRRLLEAOTT",
+    "TFERISTCNR",
+    "STSEHCEOOA",
+    "TAVOWESALC"
+   ],
+   "words": [
+    {
+     "w": "Almonds",
+     "k": "ALMONDS",
+     "r": 0,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Broom",
+     "k": "BROOM",
+     "r": 5,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Cartons",
+     "k": "CARTONS",
+     "r": 9,
+     "c": 9,
+     "d": "N"
+    },
+    {
+     "w": "Chests",
+     "k": "CHESTS",
+     "r": 8,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Cocoa",
+     "k": "COCOA",
+     "r": 5,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Crates",
+     "k": "CRATES",
+     "r": 4,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Freezer",
+     "k": "FREEZER",
+     "r": 7,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Ice",
+     "k": "ICE",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Jars",
+     "k": "JARS",
+     "r": 1,
+     "c": 3,
+     "d": "W"
+    },
+    {
+     "w": "Ladder",
+     "k": "LADDER",
+     "r": 1,
+     "c": 5,
+     "d": "SW"
+    },
+    {
+     "w": "Lard",
+     "k": "LARD",
+     "r": 6,
+     "c": 3,
+     "d": "N"
+    },
+    {
+     "w": "Padlock",
+     "k": "PADLOCK",
+     "missing": true
+    },
+    {
+     "w": "Raisins",
+     "k": "RAISINS",
+     "r": 6,
+     "c": 2,
+     "d": "NE"
+    }
+   ],
+   "missing": "Padlock",
+   "message": "WRITE THIS DOWN THE FIRST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  }
+ ]
+}

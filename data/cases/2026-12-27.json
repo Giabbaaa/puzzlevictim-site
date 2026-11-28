@@ -1,0 +1,707 @@
+{
+ "date": "2026-12-27",
+ "number": 43,
+ "theme": "Chess club",
+ "title": "Checkmate",
+ "story": "In the final game of the Bishop Street Chess Club winter tournament, grandmaster Leopold Kraus said checkmate, smiled and fell forward onto the board. Eight players were in the hall.",
+ "suspects": [
+  {
+   "name": "Anatole",
+   "role": "his opponent"
+  },
+  {
+   "name": "Bela",
+   "role": "the club secretary"
+  },
+  {
+   "name": "Cosmo",
+   "role": "his student"
+  },
+  {
+   "name": "Dov",
+   "role": "the arbiter"
+  },
+  {
+   "name": "Esther",
+   "role": "his wife"
+  },
+  {
+   "name": "Franz",
+   "role": "an old rival"
+  },
+  {
+   "name": "Gisela",
+   "role": "the tea lady"
+  },
+  {
+   "name": "Hans",
+   "role": "the club president"
+  }
+ ],
+ "culprit": "Cosmo",
+ "ending": "Leopold was about to publish a book of chess openings that were all Cosmo's work, under his own name. Everyone knew that Leopold chewed the end of his pencil while he thought. In the tournament hall Cosmo gave him a fresh pencil, its end dipped in poison. In the club room he hid the little bottle in the box of the old pencil sharpener, and in the coat room he tucked the pencil into the band of his own fedora. Gisela found it when she brushed the snow off his hat.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The tournament hall",
+   "grid": [
+    "ICHAIRSA",
+    "MSCORESL",
+    "SRQURETA",
+    "HWOUBENM",
+    "AAMOEEEP",
+    "HTASKELS",
+    "TEHELSNL",
+    "ERTTEROS"
+   ],
+   "words": [
+    {
+     "w": "Bell",
+     "k": "BELL",
+     "r": 3,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Chairs",
+     "k": "CHAIRS",
+     "r": 0,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Lamps",
+     "k": "LAMPS",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Pencil",
+     "k": "PENCIL",
+     "missing": true
+    },
+    {
+     "w": "Queens",
+     "k": "QUEENS",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Rooks",
+     "k": "ROOKS",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Scores",
+     "k": "SCORES",
+     "r": 1,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Water",
+     "k": "WATER",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    }
+   ],
+   "missing": "Pencil",
+   "message": "I AM SURE THE NAME HAS THE LETTER O",
+   "clue": {
+    "key": "has:O",
+    "text": "The name has the letter O."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The club room",
+   "grid": [
+    "WPOSTERSR",
+    "ASHTRAYIT",
+    "ETHCILSDO",
+    "WNAFOSATH",
+    "ELANCFSMT",
+    "LEATLTFEP",
+    "WINDOWSER",
+    "PTEACUPSE",
+    "ISAVKOWEL"
+   ],
+   "words": [
+    {
+     "w": "Ashtray",
+     "k": "ASHTRAY",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 4,
+     "c": 4,
+     "d": "S"
+    },
+    {
+     "w": "Coffee",
+     "k": "COFFEE",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Lamp",
+     "k": "LAMP",
+     "r": 2,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Piano",
+     "k": "PIANO",
+     "r": 7,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Posters",
+     "k": "POSTERS",
+     "r": 0,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Sharpener",
+     "k": "SHARPENER",
+     "missing": true
+    },
+    {
+     "w": "Sofa",
+     "k": "SOFA",
+     "r": 3,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Teacups",
+     "k": "TEACUPS",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Windows",
+     "k": "WINDOWS",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    }
+   ],
+   "missing": "Sharpener",
+   "message": "WRITE THIS DOWN THE LAST LETTER IS A VOWEL",
+   "clue": {
+    "key": "end:vowel",
+    "text": "The name ends with a vowel."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The coat room",
+   "grid": [
+    "ISCRHAHNRT",
+    "ELKSEALOYO",
+    "UTUONLRSHE",
+    "MRRGORWHES",
+    "BIEIIHGOSE",
+    "NRTMONLEBV",
+    "SINTTHOHER",
+    "NCANESVOAA",
+    "STOOBNERMC",
+    "BERETSSNES"
+   ],
+   "words": [
+    {
+     "w": "Berets",
+     "k": "BERETS",
+     "r": 9,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Boots",
+     "k": "BOOTS",
+     "r": 8,
+     "c": 4,
+     "d": "W"
+    },
+    {
+     "w": "Bowler",
+     "k": "BOWLER",
+     "r": 5,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Brush",
+     "k": "BRUSH",
+     "r": 4,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Canes",
+     "k": "CANES",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Fedora",
+     "k": "FEDORA",
+     "missing": true
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 4,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Hangers",
+     "k": "HANGERS",
+     "r": 0,
+     "c": 6,
+     "d": "SW"
+    },
+    {
+     "w": "Hooks",
+     "k": "HOOKS",
+     "r": 4,
+     "c": 5,
+     "d": "NW"
+    },
+    {
+     "w": "Mirror",
+     "k": "MIRROR",
+     "r": 5,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Mittens",
+     "k": "MITTENS",
+     "r": 3,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Scarves",
+     "k": "SCARVES",
+     "r": 9,
+     "c": 9,
+     "d": "N"
+    },
+    {
+     "w": "Shoehorn",
+     "k": "SHOEHORN",
+     "r": 2,
+     "c": 7,
+     "d": "S"
+    }
+   ],
+   "missing": "Fedora",
+   "message": "I CAN TELL YOU THERE IS NO N IN THE NAME",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

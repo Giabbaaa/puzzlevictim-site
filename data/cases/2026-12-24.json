@@ -1,0 +1,691 @@
+{
+ "date": "2026-12-24",
+ "number": 40,
+ "theme": "Christmas Eve",
+ "title": "The night before Christmas",
+ "story": "On Christmas Eve, old Augustus Hartwell gathered his family at Hartwell Manor to read The Night Before Christmas aloud, as he did every year. Before midnight he was dead in his study. Eight people were in the house.",
+ "suspects": [
+  {
+   "name": "Beatrice",
+   "role": "his daughter"
+  },
+  {
+   "name": "Crispin",
+   "role": "his grandson"
+  },
+  {
+   "name": "Dorothy",
+   "role": "the housekeeper"
+  },
+  {
+   "name": "Edmund",
+   "role": "his son"
+  },
+  {
+   "name": "Felicity",
+   "role": "Edmund's wife"
+  },
+  {
+   "name": "Godfrey",
+   "role": "the butler"
+  },
+  {
+   "name": "Hettie",
+   "role": "the cook"
+  },
+  {
+   "name": "Ivo",
+   "role": "a family friend"
+  }
+ ],
+ "culprit": "Godfrey",
+ "ending": "After forty years Augustus had told Godfrey he would be dismissed in the new year, without the cottage he had always promised him. In the parlor Godfrey set out a plate of cookies for Santa, with one special cookie for the master, who always took the first. In the study he hid the rest of the poison in the toe of the old man's own stocking, hung by the fire. When Augustus was dead, Godfrey sent the plate down to the kitchen in the dumbwaiter on the back stairs. Hettie found one cookie with a single bite gone and a smell of bitter almonds.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The parlor",
+   "grid": [
+    "IAMCERTA",
+    "IRIBBONS",
+    "DCSNTHBE",
+    "RRLTMEEI",
+    "USAOAILN",
+    "MOINCRLT",
+    "SHENAKSK",
+    "MEHEARTH"
+   ],
+   "words": [
+    {
+     "w": "Bells",
+     "k": "BELLS",
+     "r": 2,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Cookies",
+     "k": "COOKIES",
+     "missing": true
+    },
+    {
+     "w": "Drums",
+     "k": "DRUMS",
+     "r": 2,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Hearth",
+     "k": "HEARTH",
+     "r": 7,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Milk",
+     "k": "MILK",
+     "r": 3,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Ribbons",
+     "k": "RIBBONS",
+     "r": 1,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Stars",
+     "k": "STARS",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    }
+   ],
+   "missing": "Cookies",
+   "message": "I AM CERTAIN THERE IS AN O IN THE NAME",
+   "clue": {
+    "key": "has:O",
+    "text": "The name has the letter O."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The study",
+   "grid": [
+    "TRLAESXAW",
+    "YDNARBULS",
+    "TMEAILQET",
+    "IPGSKOUTA",
+    "SIOSETITV",
+    "CEEKNTLEL",
+    "EDTTEELRE",
+    "GLOBERRSN",
+    "REGDELAME"
+   ],
+   "words": [
+    {
+     "w": "Blotter",
+     "k": "BLOTTER",
+     "r": 1,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Brandy",
+     "k": "BRANDY",
+     "r": 1,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Cigars",
+     "k": "CIGARS",
+     "r": 5,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Desk",
+     "k": "DESK",
+     "r": 6,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Globe",
+     "k": "GLOBE",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Ledger",
+     "k": "LEDGER",
+     "r": 8,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Letters",
+     "k": "LETTERS",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Poker",
+     "k": "POKER",
+     "r": 3,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Quill",
+     "k": "QUILL",
+     "r": 2,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Stocking",
+     "k": "STOCKING",
+     "missing": true
+    },
+    {
+     "w": "Wax seal",
+     "k": "WAXSEAL",
+     "r": 0,
+     "c": 8,
+     "d": "W"
+    }
+   ],
+   "missing": "Stocking",
+   "message": "TRUST ME IT IS A SEVEN LETTER NAME",
+   "clue": {
+    "key": "len:7",
+    "text": "The name has 7 letters."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The back stairs",
+   "grid": [
+    "WRBACKDOOR",
+    "IYRTNAPTES",
+    "TRHLISDOGW",
+    "CDBRALLECK",
+    "ONUSNNPNEO",
+    "AUCLLTTYES",
+    "LAKTAOREPT",
+    "BLEHEIOERR",
+    "ITTINNTTTN",
+    "NHEGNSAMSE"
+   ],
+   "words": [
+    {
+     "w": "Back door",
+     "k": "BACKDOOR",
+     "r": 0,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Bucket",
+     "k": "BUCKET",
+     "r": 3,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Cellar",
+     "k": "CELLAR",
+     "r": 3,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Coal bin",
+     "k": "COALBIN",
+     "r": 3,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Dumbwaiter",
+     "k": "DUMBWAITER",
+     "missing": true
+    },
+    {
+     "w": "Hat pegs",
+     "k": "HATPEGS",
+     "r": 7,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Keyring",
+     "k": "KEYRING",
+     "r": 3,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Lantern",
+     "k": "LANTERN",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Laundry",
+     "k": "LAUNDRY",
+     "r": 7,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Pantry",
+     "k": "PANTRY",
+     "r": 1,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Steps",
+     "k": "STEPS",
+     "r": 9,
+     "c": 5,
+     "d": "NE"
+    },
+    {
+     "w": "Stools",
+     "k": "STOOLS",
+     "r": 9,
+     "c": 8,
+     "d": "NW"
+    }
+   ],
+   "missing": "Dumbwaiter",
+   "message": "WRITE THIS DOWN NO LETTER T IN THE NAME",
+   "clue": {
+    "key": "no:T",
+    "text": "The name has no letter T."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

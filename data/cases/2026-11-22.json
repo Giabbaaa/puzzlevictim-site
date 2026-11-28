@@ -1,0 +1,722 @@
+{
+ "date": "2026-11-22",
+ "number": 8,
+ "theme": "Oyster festival",
+ "title": "A bad oyster",
+ "story": "At the Port Clare oyster festival, the harbor master, Captain Brody, swallowed one oyster, turned gray and collapsed on the pier. Eight people were close by.",
+ "suspects": [
+  {
+   "name": "Moira",
+   "role": "his ex-wife"
+  },
+  {
+   "name": "Angus",
+   "role": "a fisherman"
+  },
+  {
+   "name": "Nell",
+   "role": "the oyster shucker"
+  },
+  {
+   "name": "Dexter",
+   "role": "the mayor"
+  },
+  {
+   "name": "Faye",
+   "role": "a chef"
+  },
+  {
+   "name": "Liam",
+   "role": "a deckhand"
+  },
+  {
+   "name": "Sadie",
+   "role": "a reporter"
+  },
+  {
+   "name": "Otis",
+   "role": "the bait seller"
+  }
+ ],
+ "culprit": "Nell",
+ "ending": "Captain Brody was about to close Nell's oyster beds for good. At her stall she shook poison into the bottle of hot sauce that only the captain ever used and handed him the first oyster of the festival. Then she hid the bottle in an ice chest at the fish market and dropped the empty vial into Otis's bait bucket on the pier. Otis found it when he reached in for a worm.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The oyster stall",
+   "grid": [
+    "ISSHELLS",
+    "AMHTCERT",
+    "BAPRONAI",
+    "UNTLINHE",
+    "CNAMAMGE",
+    "KICEHTPS",
+    "EASTHEEL",
+    "TETTERES"
+   ],
+   "words": [
+    {
+     "w": "Apron",
+     "k": "APRON",
+     "r": 2,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Bucket",
+     "k": "BUCKET",
+     "r": 2,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Hot sauce",
+     "k": "HOTSAUCE",
+     "missing": true
+    },
+    {
+     "w": "Ice",
+     "k": "ICE",
+     "r": 5,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Plates",
+     "k": "PLATES",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Shells",
+     "k": "SHELLS",
+     "r": 0,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Shrimp",
+     "k": "SHRIMP",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Tongs",
+     "k": "TONGS",
+     "r": 1,
+     "c": 3,
+     "d": "SE"
+    }
+   ],
+   "missing": "Hot sauce",
+   "message": "I AM CERTAIN THE NAME HAS THE LETTER E",
+   "clue": {
+    "key": "has:E",
+    "text": "The name has the letter E."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The fish market",
+   "grid": [
+    "HICANSTES",
+    "LODLDCYOE",
+    "UOOIIATIA",
+    "CSUKALFOG",
+    "UQHOSESRU",
+    "SBOOTSLEL",
+    "PRICESTTL",
+    "ERSBARCNA",
+    "METUBILAH"
+   ],
+   "words": [
+    {
+     "w": "Boots",
+     "k": "BOOTS",
+     "r": 5,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Cod",
+     "k": "COD",
+     "r": 3,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Crabs",
+     "k": "CRABS",
+     "r": 7,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Halibut",
+     "k": "HALIBUT",
+     "r": 8,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Hooks",
+     "k": "HOOKS",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Hoses",
+     "k": "HOSES",
+     "r": 4,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Ice chest",
+     "k": "ICECHEST",
+     "missing": true
+    },
+    {
+     "w": "Prices",
+     "k": "PRICES",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Scales",
+     "k": "SCALES",
+     "r": 0,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Seagull",
+     "k": "SEAGULL",
+     "r": 0,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Squid",
+     "k": "SQUID",
+     "r": 5,
+     "c": 0,
+     "d": "NE"
+    }
+   ],
+   "missing": "Ice chest",
+   "message": "I CAN TELL YOU IT IS A FOUR LETTER NAME",
+   "clue": {
+    "key": "len:4",
+    "text": "The name has 4 letters."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The pier",
+   "grid": [
+    "TWINRETNAL",
+    "SAAWTOROPE",
+    "HVOATSHRTH",
+    "EENBGAECHM",
+    "PSDALDEANE",
+    "LNLIDIRDSA",
+    "AFSANBAWLI",
+    "NTLHOGASLC",
+    "KONRSOHNUA",
+    "SBUOYSNYGT"
+   ],
+   "words": [
+    {
+     "w": "Anchor",
+     "k": "ANCHOR",
+     "r": 5,
+     "c": 9,
+     "d": "NW"
+    },
+    {
+     "w": "Bait bucket",
+     "k": "BAITBUCKET",
+     "missing": true
+    },
+    {
+     "w": "Buoys",
+     "k": "BUOYS",
+     "r": 9,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Dinghy",
+     "k": "DINGHY",
+     "r": 4,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Flags",
+     "k": "FLAGS",
+     "r": 6,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Gulls",
+     "k": "GULLS",
+     "r": 9,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Harbor",
+     "k": "HARBOR",
+     "r": 3,
+     "c": 8,
+     "d": "SW"
+    },
+    {
+     "w": "Ladder",
+     "k": "LADDER",
+     "r": 7,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Lantern",
+     "k": "LANTERN",
+     "r": 0,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Planks",
+     "k": "PLANKS",
+     "r": 4,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Rope",
+     "k": "ROPE",
+     "r": 1,
+     "c": 6,
+     "d": "E"
+    },
+    {
+     "w": "Sailboat",
+     "k": "SAILBOAT",
+     "r": 7,
+     "c": 7,
+     "d": "NW"
+    },
+    {
+     "w": "Waves",
+     "k": "WAVES",
+     "r": 0,
+     "c": 1,
+     "d": "S"
+    }
+   ],
+   "missing": "Bait bucket",
+   "message": "I SAW THAT THE NAME ENDS WITH A CONSONANT",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

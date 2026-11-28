@@ -1,0 +1,309 @@
+{
+ "title": "Main Street Video",
+ "when": "Case Zero · Saturday, December 27, 1986",
+ "story": [
+  "Main Street Video rented tapes for two dollars a night. A name went in the book when a tape went out, and the tape came back rewound, the way the sticker on every box asked. Dwayne Kauffman, who owned the store, kept a rewinder under the counter for customers who saw it differently.",
+  "The Saturday after Christmas was the busiest night the store ever had. One of the last twelve names in the book belonged to no customer Dwayne could find, and the tape that went out under it did not come back on Sunday. On Monday morning he went over the shelf behind the counter.",
+  "A note by the register, in Pam Kohli's hand: “Dwayne, the line was out the door from 6:00 p.m. until close. People gave their names and I wrote them down. I didn't ask everybody for a card. Please keep this book when you start the new one. Pam”",
+  "Nobody was hurt at Main Street Video. This is the practice case from the start of the book. The suspects are the last twelve names in the rental book, and the clue is about first names only."
+ ],
+ "suspects": [
+  {
+   "name": "Debbie L.",
+   "role": ""
+  },
+  {
+   "name": "Keith M.",
+   "role": ""
+  },
+  {
+   "name": "Dale H.",
+   "role": ""
+  },
+  {
+   "name": "Renee A.",
+   "role": ""
+  },
+  {
+   "name": "Brent C.",
+   "role": ""
+  },
+  {
+   "name": "Wendy P.",
+   "role": ""
+  },
+  {
+   "name": "Steve R.",
+   "role": ""
+  },
+  {
+   "name": "Jason V.",
+   "role": ""
+  },
+  {
+   "name": "Shelley D.",
+   "role": ""
+  },
+  {
+   "name": "Marie T.",
+   "role": ""
+  },
+  {
+   "name": "Derek B.",
+   "role": ""
+  },
+  {
+   "name": "Tracey G.",
+   "role": ""
+  }
+ ],
+ "culprit": "Jason V.",
+ "ending": "The name was Jason V., and nobody named Jason has a card at Main Street Video. What went missing was the horror tape, the one with the hockey mask on the box. It came back through the return slot on Monday afternoon, and it had not been rewound. Dwayne was at the front window when it did. Gregory Edwards and Troy Augsburger paid the late fee out of their paper-route money.",
+ "chapters": [
+  {
+   "id": "zero",
+   "label": "Case Zero",
+   "size": 11,
+   "place": "The shelf behind the counter",
+   "grid": [
+    "IABOXCUTTER",
+    "MPCESTAPLER",
+    "CARTOONSWRR",
+    "ASPIWCTAEEI",
+    "MTCECIONSWT",
+    "CIHINENMTIE",
+    "OCNNSCGEENA",
+    "RKMKESIURDH",
+    "DEAPDNOLNEY",
+    "ERMARKERSRO",
+    "RSLDETTESRE"
+   ],
+   "words": [
+    {
+     "w": "Box cutter",
+     "k": "BOXCUTTER",
+     "r": 0,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Camcorder",
+     "k": "CAMCORDER",
+     "r": 2,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Cartoons",
+     "k": "CARTOONS",
+     "r": 2,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Comedy",
+     "k": "COMEDY",
+     "r": 3,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Horror",
+     "k": "HORROR",
+     "m": 1
+    },
+    {
+     "w": "Ink pad",
+     "k": "INKPAD",
+     "r": 5,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Markers",
+     "k": "MARKERS",
+     "r": 9,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Pencils",
+     "k": "PENCILS",
+     "r": 3,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Price gun",
+     "k": "PRICEGUN",
+     "r": 1,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Rewinder",
+     "k": "REWINDER",
+     "r": 2,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Scissors",
+     "k": "SCISSORS",
+     "r": 3,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Stapler",
+     "k": "STAPLER",
+     "r": 1,
+     "c": 4,
+     "d": "E"
+    },
+    {
+     "w": "Stickers",
+     "k": "STICKERS",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Twine",
+     "k": "TWINE",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Western",
+     "k": "WESTERN",
+     "r": 2,
+     "c": 8,
+     "d": "S"
+    }
+   ],
+   "missing": "Horror",
+   "message": "I AM CERTAIN THE NAME HAD NO LETTER E",
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     10
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     10
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     10,
+     2
+    ],
+    [
+     10,
+     4
+    ],
+    [
+     10,
+     5
+    ],
+    [
+     10,
+     6
+    ],
+    [
+     10,
+     7
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     10,
+     10
+    ]
+   ]
+  }
+ ],
+ "fonte": "Libro 1, 3_produzione/output/casi_v10/caso_zero.json + contenuti/pagine/caso_zero.txt (v4, 12/10/2026)"
+}

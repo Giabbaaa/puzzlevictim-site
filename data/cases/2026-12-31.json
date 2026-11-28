@@ -1,0 +1,727 @@
+{
+ "date": "2026-12-31",
+ "number": 47,
+ "theme": "New Year's Eve gala",
+ "title": "Auld lang syne",
+ "story": "At the Grand Hotel's New Year's Eve gala, film star Vivienne Sterling raised her glass at the stroke of midnight, sang the first line of Auld Lang Syne and fell to the ballroom floor. Eight guests had been at her table.",
+ "suspects": [
+  {
+   "name": "Alton",
+   "role": "her husband"
+  },
+  {
+   "name": "Blair",
+   "role": "a rival actress"
+  },
+  {
+   "name": "Chaz",
+   "role": "the band leader"
+  },
+  {
+   "name": "Mimi",
+   "role": "her maid"
+  },
+  {
+   "name": "Nigel",
+   "role": "her agent"
+  },
+  {
+   "name": "Odile",
+   "role": "the hotel owner"
+  },
+  {
+   "name": "Pierce",
+   "role": "her co-star"
+  },
+  {
+   "name": "Ramona",
+   "role": "a gossip columnist"
+  }
+ ],
+ "culprit": "Pierce",
+ "ending": "Vivienne's memoir, out in January, would tell the world that Pierce's famous war story was a lie. At the coat check he hid a tiny bottle in the band of his top hat. At the party table he blew his party horn so that everyone looked away, and poured the poison into her champagne. When the clock struck and the balloons and confetti came down over the ballroom, he dropped the bottle into the deepest drift of confetti by the band. Chaz found it while sweeping up at dawn.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The coat check",
+   "grid": [
+    "IAMCERWT",
+    "MUFFSARI",
+    "BCNTHCAP",
+    "EOACNOPU",
+    "AMWPAISR",
+    "EHALENSS",
+    "THELESEE",
+    "ETTERRES"
+   ],
+   "words": [
+    {
+     "w": "Bowler",
+     "k": "BOWLER",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Canes",
+     "k": "CANES",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Capes",
+     "k": "CAPES",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Coins",
+     "k": "COINS",
+     "r": 2,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Muffs",
+     "k": "MUFFS",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Purses",
+     "k": "PURSES",
+     "r": 2,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Top hat",
+     "k": "TOPHAT",
+     "missing": true
+    },
+    {
+     "w": "Wraps",
+     "k": "WRAPS",
+     "r": 0,
+     "c": 6,
+     "d": "S"
+    }
+   ],
+   "missing": "Top hat",
+   "message": "I AM CERTAIN THE NAME HAS THE LETTER E",
+   "clue": {
+    "key": "has:E",
+    "text": "The name has the letter E."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The party table",
+   "grid": [
+    "IABMCERTA",
+    "INUSILVER",
+    "TCCIHEKLA",
+    "SAKTCCLET",
+    "TNEEOEARI",
+    "SATLMASKS",
+    "APCAVIARE",
+    "SESORVOWE",
+    "LSSELTTAR"
+   ],
+   "words": [
+    {
+     "w": "Bucket",
+     "k": "BUCKET",
+     "r": 0,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Cake",
+     "k": "CAKE",
+     "r": 3,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Canapes",
+     "k": "CANAPES",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Caviar",
+     "k": "CAVIAR",
+     "r": 6,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 6,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Ice",
+     "k": "ICE",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Masks",
+     "k": "MASKS",
+     "r": 5,
+     "c": 4,
+     "d": "E"
+    },
+    {
+     "w": "Party horn",
+     "k": "PARTYHORN",
+     "missing": true
+    },
+    {
+     "w": "Rattles",
+     "k": "RATTLES",
+     "r": 8,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Roses",
+     "k": "ROSES",
+     "r": 7,
+     "c": 4,
+     "d": "W"
+    },
+    {
+     "w": "Silver",
+     "k": "SILVER",
+     "r": 1,
+     "c": 3,
+     "d": "E"
+    }
+   ],
+   "missing": "Party horn",
+   "message": "I AM CERTAIN THE LAST LETTER IS A VOWEL",
+   "clue": {
+    "key": "end:vowel",
+    "text": "The name ends with a vowel."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The ballroom",
+   "grid": [
+    "ISTEPMURTA",
+    "TMCOSLRAEP",
+    "HAYEDRTSAI",
+    "GSNINENTCA",
+    "IROGHWXOEN",
+    "NOCFOILURO",
+    "DRLGSUTLTE",
+    "IRATMWALTZ",
+    "MIBNTERISN",
+    "OMSTAVOWEL"
+   ],
+   "words": [
+    {
+     "w": "Balcony",
+     "k": "BALCONY",
+     "r": 8,
+     "c": 2,
+     "d": "N"
+    },
+    {
+     "w": "Columns",
+     "k": "COLUMNS",
+     "r": 3,
+     "c": 8,
+     "d": "SW"
+    },
+    {
+     "w": "Confetti",
+     "k": "CONFETTI",
+     "missing": true
+    },
+    {
+     "w": "Gowns",
+     "k": "GOWNS",
+     "r": 6,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Midnight",
+     "k": "MIDNIGHT",
+     "r": 8,
+     "c": 0,
+     "d": "N"
+    },
+    {
+     "w": "Mirrors",
+     "k": "MIRRORS",
+     "r": 9,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Pearls",
+     "k": "PEARLS",
+     "r": 1,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Piano",
+     "k": "PIANO",
+     "r": 1,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Tango",
+     "k": "TANGO",
+     "r": 1,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Trumpets",
+     "k": "TRUMPETS",
+     "r": 0,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Tuxedo",
+     "k": "TUXEDO",
+     "r": 6,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Waltz",
+     "k": "WALTZ",
+     "r": 7,
+     "c": 5,
+     "d": "E"
+    }
+   ],
+   "missing": "Confetti",
+   "message": "I AM CERTAIN THE FIRST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

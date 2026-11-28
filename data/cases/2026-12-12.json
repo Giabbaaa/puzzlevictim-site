@@ -1,0 +1,727 @@
+{
+ "date": "2026-12-12",
+ "number": 28,
+ "theme": "Christmas pageant",
+ "title": "The star of the show",
+ "story": "At the St. Agnes Christmas pageant, the big wooden star fell from above the stage and landed on the director, Cornelia Hatch, just before the angels were due to sing. Eight grown-ups were backstage.",
+ "suspects": [
+  {
+   "name": "Adele",
+   "role": "the music teacher"
+  },
+  {
+   "name": "Benny",
+   "role": "the janitor"
+  },
+  {
+   "name": "Myra",
+   "role": "a costume mother"
+  },
+  {
+   "name": "Dolores",
+   "role": "the principal"
+  },
+  {
+   "name": "Ernest",
+   "role": "a stage dad"
+  },
+  {
+   "name": "Flossie",
+   "role": "a shepherd's mother"
+  },
+  {
+   "name": "Gil",
+   "role": "the lighting man"
+  },
+  {
+   "name": "Hester",
+   "role": "the pianist"
+  }
+ ],
+ "culprit": "Flossie",
+ "ending": "For the fifth year in a row, Cornelia had given the part of Mary to someone other than Flossie's daughter. Flossie borrowed a shepherd's robe from the costume rack, climbed the ladder and cut the star's rope almost through with the costume scissors left on the stage. Then she slipped out by the fire escape in the back hallway and came back in through the front door, all smiles. Benny found the robe on the fire escape, with rope threads on the sleeve.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The costume rack",
+   "grid": [
+    "ICSANTES",
+    "GLLTYOUA",
+    "CLVMASKS",
+    "ATOEHREH",
+    "PNAVIMSE",
+    "EEEBELTS",
+    "SNDSWSSI",
+    "THAVOWEL"
+   ],
+   "words": [
+    {
+     "w": "Belts",
+     "k": "BELTS",
+     "r": 5,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Capes",
+     "k": "CAPES",
+     "r": 2,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 1,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Masks",
+     "k": "MASKS",
+     "r": 2,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Robe",
+     "k": "ROBE",
+     "missing": true
+    },
+    {
+     "w": "Sashes",
+     "k": "SASHES",
+     "r": 0,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Stars",
+     "k": "STARS",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Veils",
+     "k": "VEILS",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    }
+   ],
+   "missing": "Robe",
+   "message": "I CAN TELL YOU THE NAME ENDS WITH A VOWEL",
+   "clue": {
+    "key": "end:vowel",
+    "text": "The name ends with a vowel."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The stage",
+   "grid": [
+    "WREGNAMRI",
+    "TPIANOCET",
+    "ELBATSHSH",
+    "IRDSPDOTO",
+    "WNOOTHIEE",
+    "NARPNMRPE",
+    "HPASEKNSO",
+    "ANGELSELE",
+    "TTEHAYRYR"
+   ],
+   "words": [
+    {
+     "w": "Angels",
+     "k": "ANGELS",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Choir",
+     "k": "CHOIR",
+     "r": 1,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Donkey",
+     "k": "DONKEY",
+     "r": 3,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Hay",
+     "k": "HAY",
+     "r": 8,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Manger",
+     "k": "MANGER",
+     "r": 0,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Piano",
+     "k": "PIANO",
+     "r": 1,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Props",
+     "k": "PROPS",
+     "r": 6,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Ropes",
+     "k": "ROPES",
+     "r": 3,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Scissors",
+     "k": "SCISSORS",
+     "missing": true
+    },
+    {
+     "w": "Stable",
+     "k": "STABLE",
+     "r": 2,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Steps",
+     "k": "STEPS",
+     "r": 2,
+     "c": 7,
+     "d": "S"
+    }
+   ],
+   "missing": "Scissors",
+   "message": "WRITE THIS DOWN THE NAME HAS NO LETTER R",
+   "clue": {
+    "key": "no:R",
+    "text": "The name has no letter R."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The back hallway",
+   "grid": [
+    "SRIATSPIKN",
+    "OWLTHOESNR",
+    "AHMOSEESSA",
+    "TACTCRRTTD",
+    "TSETUKRAOI",
+    "WRITIOEMOA",
+    "STCHLWARBT",
+    "CIOLNSSOSO",
+    "POEWINDOWR",
+    "BROOMNADNT"
+   ],
+   "words": [
+    {
+     "w": "Boots",
+     "k": "BOOTS",
+     "r": 6,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Broom",
+     "k": "BROOM",
+     "r": 9,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Doormat",
+     "k": "DOORMAT",
+     "r": 9,
+     "c": 7,
+     "d": "N"
+    },
+    {
+     "w": "Fire escape",
+     "k": "FIREESCAPE",
+     "missing": true
+    },
+    {
+     "w": "Lockers",
+     "k": "LOCKERS",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Pictures",
+     "k": "PICTURES",
+     "r": 8,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Posters",
+     "k": "POSTERS",
+     "r": 0,
+     "c": 6,
+     "d": "SW"
+    },
+    {
+     "w": "Radiator",
+     "k": "RADIATOR",
+     "r": 1,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Stairs",
+     "k": "STAIRS",
+     "r": 0,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Stroller",
+     "k": "STROLLER",
+     "r": 2,
+     "c": 8,
+     "d": "SW"
+    },
+    {
+     "w": "Switch",
+     "k": "SWITCH",
+     "r": 7,
+     "c": 6,
+     "d": "NW"
+    },
+    {
+     "w": "Window",
+     "k": "WINDOW",
+     "r": 8,
+     "c": 3,
+     "d": "E"
+    }
+   ],
+   "missing": "Fire escape",
+   "message": "I KNOW THE NAME STARTS WITH A CONSONANT",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

@@ -1,0 +1,722 @@
+{
+ "date": "2026-11-29",
+ "number": 15,
+ "theme": "Christmas tree farm",
+ "title": "The perfect tree",
+ "story": "On opening day at Evergreen Acres, the farm's owner, Hollis Pratt, was found under a fallen spruce on the far hill. Eight people were on the farm.",
+ "suspects": [
+  {
+   "name": "Ginny",
+   "role": "his daughter"
+  },
+  {
+   "name": "Mort",
+   "role": "the farmhand"
+  },
+  {
+   "name": "Abigail",
+   "role": "a wreath maker"
+  },
+  {
+   "name": "Boone",
+   "role": "a rival farmer"
+  },
+  {
+   "name": "Celeste",
+   "role": "a customer"
+  },
+  {
+   "name": "Dewey",
+   "role": "the hayride driver"
+  },
+  {
+   "name": "Elsie",
+   "role": "the cocoa stand lady"
+  },
+  {
+   "name": "Fitz",
+   "role": "a lumber buyer"
+  }
+ ],
+ "culprit": "Boone",
+ "ending": "Boone wanted the Pratt land for his own trees, and Hollis would never sell. Before dawn he took the handsaw from the wreath shed and cut the big spruce on the far hill almost through, then sent word to Hollis that he had found the perfect tree. One push and it came down. Boone hauled the saw away on a sled, but he had left his mittens at the cocoa stand, sticky with sap. Elsie had them drying by the stove.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The cocoa stand",
+   "grid": [
+    "CILSTOVE",
+    "RTRAYAMC",
+    "EESCDRTA",
+    "ACIIOLNT",
+    "MUGSGCEH",
+    "EPLASNOT",
+    "LSETTERA",
+    "ISAVOWEL"
+   ],
+   "words": [
+    {
+     "w": "Cocoa",
+     "k": "COCOA",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Cream",
+     "k": "CREAM",
+     "r": 0,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Cups",
+     "k": "CUPS",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Ladle",
+     "k": "LADLE",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Mittens",
+     "k": "MITTENS",
+     "missing": true
+    },
+    {
+     "w": "Mugs",
+     "k": "MUGS",
+     "r": 4,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Sign",
+     "k": "SIGN",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Stove",
+     "k": "STOVE",
+     "r": 0,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Tray",
+     "k": "TRAY",
+     "r": 1,
+     "c": 1,
+     "d": "E"
+    }
+   ],
+   "missing": "Mittens",
+   "message": "I AM CERTAIN THE LAST LETTER IS A VOWEL",
+   "clue": {
+    "key": "end:vowel",
+    "text": "The name ends with a vowel."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The wreath shed",
+   "grid": [
+    "WRSEIRREB",
+    "IBUCKETTE",
+    "TPHYLLOHS",
+    "IRLSDBOLW",
+    "NIIIHOOKS",
+    "TBISEOAWF",
+    "IBVEPRLES",
+    "TOTSERSNA",
+    "MNSRAEHSE"
+   ],
+   "words": [
+    {
+     "w": "Berries",
+     "k": "BERRIES",
+     "r": 0,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Bows",
+     "k": "BOWS",
+     "r": 3,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Bucket",
+     "k": "BUCKET",
+     "r": 1,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Handsaw",
+     "k": "HANDSAW",
+     "missing": true
+    },
+    {
+     "w": "Holly",
+     "k": "HOLLY",
+     "r": 2,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Hooks",
+     "k": "HOOKS",
+     "r": 4,
+     "c": 4,
+     "d": "E"
+    },
+    {
+     "w": "Pliers",
+     "k": "PLIERS",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Ribbon",
+     "k": "RIBBON",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Shears",
+     "k": "SHEARS",
+     "r": 8,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Spools",
+     "k": "SPOOLS",
+     "r": 7,
+     "c": 3,
+     "d": "NE"
+    }
+   ],
+   "missing": "Handsaw",
+   "message": "WRITE THIS DOWN IT IS A FIVE LETTER NAME",
+   "clue": {
+    "key": "len:5",
+    "text": "The name has 5 letters."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The far hill",
+   "grid": [
+    "IKSTIBBARG",
+    "NSECURPSON",
+    "NSWTIDEERI",
+    "OTHDSHESTT",
+    "GRGOFPKIRT",
+    "AERSVCMTAE",
+    "WALEAETUCN",
+    "YMTRERLITS",
+    "ANTFENCEOS",
+    "HOTAVOWERL"
+   ],
+   "words": [
+    {
+     "w": "Bridge",
+     "k": "BRIDGE",
+     "r": 0,
+     "c": 6,
+     "d": "SW"
+    },
+    {
+     "w": "Deer",
+     "k": "DEER",
+     "r": 2,
+     "c": 5,
+     "d": "E"
+    },
+    {
+     "w": "Fence",
+     "k": "FENCE",
+     "r": 8,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Hay wagon",
+     "k": "HAYWAGON",
+     "r": 9,
+     "c": 0,
+     "d": "N"
+    },
+    {
+     "w": "Netting",
+     "k": "NETTING",
+     "r": 6,
+     "c": 9,
+     "d": "N"
+    },
+    {
+     "w": "Rabbits",
+     "k": "RABBITS",
+     "r": 0,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Shovel",
+     "k": "SHOVEL",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Sled",
+     "k": "SLED",
+     "missing": true
+    },
+    {
+     "w": "Spruces",
+     "k": "SPRUCES",
+     "r": 1,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Stream",
+     "k": "STREAM",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Stumps",
+     "k": "STUMPS",
+     "r": 8,
+     "c": 9,
+     "d": "NW"
+    },
+    {
+     "w": "Tracks",
+     "k": "TRACKS",
+     "r": 8,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Tractor",
+     "k": "TRACTOR",
+     "r": 3,
+     "c": 8,
+     "d": "S"
+    }
+   ],
+   "missing": "Sled",
+   "message": "I KNOW THE FIRST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

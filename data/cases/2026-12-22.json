@@ -1,0 +1,683 @@
+{
+ "date": "2026-12-22",
+ "number": 38,
+ "theme": "Bowling alley",
+ "title": "Strike",
+ "story": "Big Lou Kowalski, owner of Lucky Lanes, rolled a perfect strike in the Christmas tournament, raised both arms and fell flat on lane four. Eight bowlers and staff were in the building.",
+ "suspects": [
+  {
+   "name": "Arnie",
+   "role": "the league captain"
+  },
+  {
+   "name": "Bunny",
+   "role": "the waitress"
+  },
+  {
+   "name": "Chuck",
+   "role": "the shoe counter man"
+  },
+  {
+   "name": "Dee",
+   "role": "Lou's wife"
+  },
+  {
+   "name": "Eddie",
+   "role": "the lane mechanic"
+  },
+  {
+   "name": "Marvin",
+   "role": "a rival bowler"
+  },
+  {
+   "name": "Rocco",
+   "role": "Lou's brother"
+  },
+  {
+   "name": "Trixie",
+   "role": "the women's champion"
+  }
+ ],
+ "culprit": "Trixie",
+ "ending": "Lou had caught Trixie hiding lead weights in her bowling ball and was going to ban her from the league for life. At the shoe counter she had filled an old can of shoe spray with poison. At the snack bar she sprayed it into Lou's beer mug while Bunny poured the pitcher, and on the lanes she dropped the can into the ball return of lane nine. Eddie found it the next morning, jammed in the machine.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The snack bar",
+   "grid": [
+    "ONIONSLI",
+    "MKETCHUP",
+    "FUNACHOS",
+    "SRSCTENT",
+    "THITHENR",
+    "AMEEAICA",
+    "ONTASRPW",
+    "INSANIDS"
+   ],
+   "words": [
+    {
+     "w": "Beer mug",
+     "k": "BEERMUG",
+     "missing": true
+    },
+    {
+     "w": "Chips",
+     "k": "CHIPS",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Fries",
+     "k": "FRIES",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Ketchup",
+     "k": "KETCHUP",
+     "r": 1,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Mustard",
+     "k": "MUSTARD",
+     "r": 1,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Nachos",
+     "k": "NACHOS",
+     "r": 2,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Onions",
+     "k": "ONIONS",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Straws",
+     "k": "STRAWS",
+     "r": 2,
+     "c": 7,
+     "d": "S"
+    }
+   ],
+   "missing": "Beer mug",
+   "message": "LISTEN THE NAME CONTAINS AN I",
+   "clue": {
+    "key": "has:I",
+    "text": "The name has the letter I."
+   },
+   "leftover": [
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The shoe counter",
+   "grid": [
+    "NPOTSETSH",
+    "SEACTILTH",
+    "HNENHEZSA",
+    "ECMEWAEEH",
+    "LIAOSCLNS",
+    "VLTOALEKT",
+    "ESGLOVEST",
+    "SCASHBOXE",
+    "RSTEKCITN"
+   ],
+   "words": [
+    {
+     "w": "Cashbox",
+     "k": "CASHBOX",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Chalk",
+     "k": "CHALK",
+     "r": 1,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 6,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Laces",
+     "k": "LACES",
+     "r": 6,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Pencils",
+     "k": "PENCILS",
+     "r": 0,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 1,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Shoe spray",
+     "k": "SHOESPRAY",
+     "missing": true
+    },
+    {
+     "w": "Sizes",
+     "k": "SIZES",
+     "r": 0,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Tickets",
+     "k": "TICKETS",
+     "r": 8,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Towels",
+     "k": "TOWELS",
+     "r": 5,
+     "c": 2,
+     "d": "NE"
+    }
+   ],
+   "missing": "Shoe spray",
+   "message": "NOTE THAT THE NAME HAS NO LETTER N",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.2
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The lanes",
+   "grid": [
+    "ILREYEKRUT",
+    "CAILLSTSHE",
+    "LEAGUEPNAM",
+    "LESSHATLAR",
+    "ASSRRTTSIA",
+    "NTREWESIRT",
+    "ERAPMTTRHA",
+    "OIIMCAOTON",
+    "IKLUSWROUN",
+    "LESBSANFTG"
+   ],
+   "words": [
+    {
+     "w": "Arrows",
+     "k": "ARROWS",
+     "r": 4,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Ball return",
+     "k": "BALLRETURN",
+     "missing": true
+    },
+    {
+     "w": "Bumpers",
+     "k": "BUMPERS",
+     "r": 9,
+     "c": 3,
+     "d": "N"
+    },
+    {
+     "w": "Frames",
+     "k": "FRAMES",
+     "r": 9,
+     "c": 7,
+     "d": "NW"
+    },
+    {
+     "w": "Gutters",
+     "k": "GUTTERS",
+     "r": 9,
+     "c": 9,
+     "d": "NW"
+    },
+    {
+     "w": "Lane oil",
+     "k": "LANEOIL",
+     "r": 3,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "League",
+     "k": "LEAGUE",
+     "r": 2,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Lights",
+     "k": "LIGHTS",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Rails",
+     "k": "RAILS",
+     "r": 5,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Spare",
+     "k": "SPARE",
+     "r": 1,
+     "c": 7,
+     "d": "SW"
+    },
+    {
+     "w": "Split",
+     "k": "SPLIT",
+     "r": 1,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Strike",
+     "k": "STRIKE",
+     "r": 4,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Turkey",
+     "k": "TURKEY",
+     "r": 0,
+     "c": 9,
+     "d": "W"
+    }
+   ],
+   "missing": "Ball return",
+   "message": "I RECALL THE NAME STARTS WITH A CONSONANT",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

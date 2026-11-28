@@ -1,0 +1,704 @@
+{
+ "date": "2026-12-28",
+ "number": 44,
+ "theme": "Toy museum",
+ "title": "The Christmas exhibition",
+ "story": "Dr. Rupert Lowe, curator of the Ashford Toy Museum, was found dead in the vault the night before his famous Christmas exhibition opened. The museum's most precious toy was gone. Eight people had been in the museum after closing.",
+ "suspects": [
+  {
+   "name": "Archer",
+   "role": "a collector"
+  },
+  {
+   "name": "Blanche",
+   "role": "the assistant curator"
+  },
+  {
+   "name": "Cecily",
+   "role": "the gift shop manager"
+  },
+  {
+   "name": "Dexter",
+   "role": "the night guard"
+  },
+  {
+   "name": "Emory",
+   "role": "a restorer"
+  },
+  {
+   "name": "Florence",
+   "role": "a donor"
+  },
+  {
+   "name": "Grant",
+   "role": "the museum director"
+  },
+  {
+   "name": "Hilary",
+   "role": "an art student"
+  }
+ ],
+ "culprit": "Hilary",
+ "ending": "The antique snow globe had been Hilary's grandmother's gift to the museum, on the promise that it would never be sold, and Rupert had just sold it to Archer. Hilary hid in the gift shop until closing and carried an empty gift bag into the vault. When Rupert caught her taking the snow globe, she pushed him, and he struck his head on the safe. She ran out and dropped the bag into the frozen fountain in the courtyard, meaning to come back for it in spring. Dexter saw the snow falling inside the ice.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The gift shop",
+   "grid": [
+    "BYIAMCER",
+    "TOAPENSI",
+    "NYOKTHER",
+    "EOTKIISA",
+    "NSOMMTAI",
+    "NTTHUAEE",
+    "NAEMEGRS",
+    "POSTERSK"
+   ],
+   "words": [
+    {
+     "w": "Bookmark",
+     "k": "BOOKMARK",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Gift bag",
+     "k": "GIFTBAG",
+     "missing": true
+    },
+    {
+     "w": "Kites",
+     "k": "KITES",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Mugs",
+     "k": "MUGS",
+     "r": 4,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Pens",
+     "k": "PENS",
+     "r": 1,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Posters",
+     "k": "POSTERS",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Totes",
+     "k": "TOTES",
+     "r": 3,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Yo-yos",
+     "k": "YOYOS",
+     "r": 0,
+     "c": 1,
+     "d": "S"
+    }
+   ],
+   "missing": "Gift bag",
+   "message": "I AM CERTAIN THERE IS AN A IN THE NAME",
+   "clue": {
+    "key": "has:A",
+    "text": "The name has the letter A."
+   },
+   "leftover": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The vault",
+   "grid": [
+    "WLRIKCTET",
+    "HIECSRDOA",
+    "WGODNANSL",
+    "OLLEGTYTA",
+    "DOLLSETER",
+    "RVNIKSRNM",
+    "TEEUSSITH",
+    "ESNVELVET",
+    "AMLABELSE"
+   ],
+   "words": [
+    {
+     "w": "Alarm",
+     "k": "ALARM",
+     "r": 1,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Crates",
+     "k": "CRATES",
+     "r": 0,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Dolls",
+     "k": "DOLLS",
+     "r": 4,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Keys",
+     "k": "KEYS",
+     "r": 5,
+     "c": 4,
+     "d": "NE"
+    },
+    {
+     "w": "Labels",
+     "k": "LABELS",
+     "r": 8,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Ledger",
+     "k": "LEDGER",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Lock",
+     "k": "LOCK",
+     "r": 3,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Snow globe",
+     "k": "SNOWGLOBE",
+     "missing": true
+    },
+    {
+     "w": "Tissue",
+     "k": "TISSUE",
+     "r": 6,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Velvet",
+     "k": "VELVET",
+     "r": 7,
+     "c": 3,
+     "d": "E"
+    }
+   ],
+   "missing": "Snow globe",
+   "message": "WRITE THIS DOWN NO LETTER N IN THE NAME",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The courtyard",
+   "grid": [
+    "FLOWERBEDS",
+    "SELBBOCITK",
+    "SPIGEONSNG",
+    "UNOFWNOTAH",
+    "NERNIPCRAM",
+    "DESEPRGHTA",
+    "IRTMTOTSEW",
+    "AIAIYNTRHS",
+    "LLVLACAOEN",
+    "SYEONANLTE"
+   ],
+   "words": [
+    {
+     "w": "Benches",
+     "k": "BENCHES",
+     "r": 1,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Cobbles",
+     "k": "COBBLES",
+     "r": 1,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Fir tree",
+     "k": "FIRTREE",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Flowerbeds",
+     "k": "FLOWERBEDS",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Fountain",
+     "k": "FOUNTAIN",
+     "missing": true
+    },
+    {
+     "w": "Gargoyle",
+     "k": "GARGOYLE",
+     "r": 2,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Ivy",
+     "k": "IVY",
+     "r": 7,
+     "c": 3,
+     "d": "SW"
+    },
+    {
+     "w": "Lampposts",
+     "k": "LAMPPOSTS",
+     "r": 8,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Lanterns",
+     "k": "LANTERNS",
+     "r": 9,
+     "c": 7,
+     "d": "NW"
+    },
+    {
+     "w": "Pigeons",
+     "k": "PIGEONS",
+     "r": 2,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Sundial",
+     "k": "SUNDIAL",
+     "r": 2,
+     "c": 0,
+     "d": "S"
+    }
+   ],
+   "missing": "Fountain",
+   "message": "I KNOW THE NAME STARTS WITH A CONSONANT",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

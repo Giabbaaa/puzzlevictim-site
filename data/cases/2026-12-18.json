@@ -1,0 +1,722 @@
+{
+ "date": "2026-12-18",
+ "number": 34,
+ "theme": "Sleigh ride",
+ "title": "Jingle bells",
+ "story": "Wealthy widow Hortense Vane booked the whole sleigh ride at Birchwood Farm for her family. Halfway around the frozen meadow she gasped, clutched her throat and slumped under the blanket. Eight people were on the sleigh or at the farm.",
+ "suspects": [
+  {
+   "name": "Amos",
+   "role": "the farmer"
+  },
+  {
+   "name": "Belle",
+   "role": "her daughter"
+  },
+  {
+   "name": "Cyrus",
+   "role": "her lawyer"
+  },
+  {
+   "name": "Dixie",
+   "role": "the farmer's wife"
+  },
+  {
+   "name": "Edgar",
+   "role": "her son-in-law"
+  },
+  {
+   "name": "Flo",
+   "role": "her maid"
+  },
+  {
+   "name": "Gage",
+   "role": "the sleigh driver"
+  },
+  {
+   "name": "Percival",
+   "role": "her nephew"
+  }
+ ],
+ "culprit": "Percival",
+ "ending": "Aunt Hortense was changing her will after Christmas, and Percival knew he was out of it. In the farmhouse kitchen he ground peanuts into her cocoa, though the whole family knew she could not touch them. In the front hall he emptied her pill box and filled it with mints. On the sleigh he kept the cocoa warm by the foot warmer and poured it for her himself. Flo found the real pills hidden inside the foot warmer the next morning.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The farmhouse kitchen",
+   "grid": [
+    "REMEEMBC",
+    "ERTHGENR",
+    "STOVEGAE",
+    "MEEHNDSA",
+    "SJAMOHWM",
+    "IAPRONAT",
+    "HAICONEM",
+    "SOENANTY"
+   ],
+   "words": [
+    {
+     "w": "Apron",
+     "k": "APRON",
+     "r": 5,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Cream",
+     "k": "CREAM",
+     "r": 0,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Eggs",
+     "k": "EGGS",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Ham",
+     "k": "HAM",
+     "r": 4,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Honey",
+     "k": "HONEY",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Jam",
+     "k": "JAM",
+     "r": 4,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Peanuts",
+     "k": "PEANUTS",
+     "missing": true
+    },
+    {
+     "w": "Pie",
+     "k": "PIE",
+     "r": 5,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Stove",
+     "k": "STOVE",
+     "r": 2,
+     "c": 0,
+     "d": "E"
+    }
+   ],
+   "missing": "Peanuts",
+   "message": "REMEMBER THE NAME ENDS WITH A CONSONANT",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The front hall",
+   "grid": [
+    "SNETTIMLI",
+    "SDOORMATT",
+    "SUMBRELLA",
+    "MCEWNTSHE",
+    "ILANREASM",
+    "ROERVETHA",
+    "RCSOVOANO",
+    "OKLLOEETT",
+    "RGTBERSSH"
+   ],
+   "words": [
+    {
+     "w": "Boots",
+     "k": "BOOTS",
+     "r": 8,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Doormat",
+     "k": "DOORMAT",
+     "r": 1,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 8,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Mirror",
+     "k": "MIRROR",
+     "r": 3,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Mittens",
+     "k": "MITTENS",
+     "r": 0,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Pill box",
+     "k": "PILLBOX",
+     "missing": true
+    },
+    {
+     "w": "Scarves",
+     "k": "SCARVES",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Umbrella",
+     "k": "UMBRELLA",
+     "r": 2,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Wreath",
+     "k": "WREATH",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    }
+   ],
+   "missing": "Pill box",
+   "message": "LISTEN THE NAME HAS NO LETTER S",
+   "clue": {
+    "key": "no:S",
+    "text": "The name has no letter S."
+   },
+   "leftover": [
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.2
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The sleigh",
+   "grid": [
+    "TIAMCERTHW",
+    "HSHAINTHOE",
+    "ENCRFFINLR",
+    "RINSUUSSLT",
+    "MEELENREYT",
+    "ORBTQSNRER",
+    "SOIUSNREUO",
+    "TWIAVOWORG",
+    "BLANKETSHS",
+    "TSNOBBIREL"
+   ],
+   "words": [
+    {
+     "w": "Bench",
+     "k": "BENCH",
+     "r": 5,
+     "c": 2,
+     "d": "N"
+    },
+    {
+     "w": "Blankets",
+     "k": "BLANKETS",
+     "r": 8,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Foot warmer",
+     "k": "FOOTWARMER",
+     "missing": true
+    },
+    {
+     "w": "Fur rug",
+     "k": "FURRUG",
+     "r": 2,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Holly",
+     "k": "HOLLY",
+     "r": 0,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Horses",
+     "k": "HORSES",
+     "r": 8,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Owls",
+     "k": "OWLS",
+     "r": 6,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Quilt",
+     "k": "QUILT",
+     "r": 5,
+     "c": 4,
+     "d": "SW"
+    },
+    {
+     "w": "Reins",
+     "k": "REINS",
+     "r": 5,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Ribbons",
+     "k": "RIBBONS",
+     "r": 9,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Runners",
+     "k": "RUNNERS",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Snow",
+     "k": "SNOW",
+     "r": 3,
+     "c": 6,
+     "d": "NE"
+    },
+    {
+     "w": "Thermos",
+     "k": "THERMOS",
+     "r": 0,
+     "c": 0,
+     "d": "S"
+    }
+   ],
+   "missing": "Foot warmer",
+   "message": "I AM CERTAIN THE FIRST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.3
+  }
+ ]
+}

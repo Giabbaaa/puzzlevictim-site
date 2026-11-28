@@ -1,0 +1,694 @@
+{
+ "date": "2026-12-29",
+ "number": 45,
+ "theme": "Winter cabin",
+ "title": "Cabin fever",
+ "story": "Eight old friends spent the week after Christmas in a log cabin on Moose Lake, paid for by their rich friend Trent Barlow. On the third snowy night, Trent was found dead at the foot of the loft ladder.",
+ "suspects": [
+  {
+   "name": "Alec",
+   "role": "his best friend"
+  },
+  {
+   "name": "Brooke",
+   "role": "his ex-girlfriend"
+  },
+  {
+   "name": "Cal",
+   "role": "a lawyer"
+  },
+  {
+   "name": "Dana",
+   "role": "a nurse"
+  },
+  {
+   "name": "Emmy",
+   "role": "a photographer"
+  },
+  {
+   "name": "Jonah",
+   "role": "the cabin owner"
+  },
+  {
+   "name": "Kendra",
+   "role": "his business partner"
+  },
+  {
+   "name": "Wes",
+   "role": "a ski bum"
+  }
+ ],
+ "culprit": "Kendra",
+ "ending": "Trent was about to sell the company Kendra had built with him and leave her with nothing. At breakfast in the kitchen she mixed sleeping powder into the maple syrup on his pancakes. When he climbed to the loft for a nap, she had left his heavy backpack on the top rung, and he fell. Then she walked out to the lake and back in his snowshoes from the mud room, so it would look as if he had gone out alone. Wes noticed the snowshoe tracks were far too light for a man of Trent's size.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The kitchen",
+   "grid": [
+    "IAMBCERT",
+    "COCOAJAI",
+    "NTHHECAL",
+    "ASOETMOM",
+    "SINKGULN",
+    "ETETEGRI",
+    "SAYVOSSW",
+    "ECOFFEEL"
+   ],
+   "words": [
+    {
+     "w": "Bacon",
+     "k": "BACON",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Cocoa",
+     "k": "COCOA",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Coffee",
+     "k": "COFFEE",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Eggs",
+     "k": "EGGS",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Honey",
+     "k": "HONEY",
+     "r": 2,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Jam",
+     "k": "JAM",
+     "r": 1,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Mugs",
+     "k": "MUGS",
+     "r": 3,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Sink",
+     "k": "SINK",
+     "r": 4,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Syrup",
+     "k": "SYRUP",
+     "missing": true
+    }
+   ],
+   "missing": "Syrup",
+   "message": "I AM CERTAIN THE LAST LETTER IS A VOWEL",
+   "clue": {
+    "key": "end:vowel",
+    "text": "The name ends with a vowel."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The loft",
+   "grid": [
+    "CIAGAMESN",
+    "OATLICKEP",
+    "DTRHAOEMN",
+    "AMEDORAHA",
+    "STTBSLMHE",
+    "LOELADDER",
+    "TRTGUITAR",
+    "ECSTLIUQR",
+    "EHSAMAJAP"
+   ],
+   "words": [
+    {
+     "w": "Alarm",
+     "k": "ALARM",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Backpack",
+     "k": "BACKPACK",
+     "missing": true
+    },
+    {
+     "w": "Books",
+     "k": "BOOKS",
+     "r": 4,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Cards",
+     "k": "CARDS",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Games",
+     "k": "GAMES",
+     "r": 0,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Guitar",
+     "k": "GUITAR",
+     "r": 6,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Ladder",
+     "k": "LADDER",
+     "r": 5,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Lamp",
+     "k": "LAMP",
+     "r": 4,
+     "c": 5,
+     "d": "NE"
+    },
+    {
+     "w": "Pajamas",
+     "k": "PAJAMAS",
+     "r": 8,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Quilts",
+     "k": "QUILTS",
+     "r": 7,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Torch",
+     "k": "TORCH",
+     "r": 4,
+     "c": 1,
+     "d": "S"
+    }
+   ],
+   "missing": "Backpack",
+   "message": "I NOTICED THE NAME HAS THE LETTER E",
+   "clue": {
+    "key": "has:E",
+    "text": "The name has the letter E."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The mud room",
+   "grid": [
+    "NOTMBSETHA",
+    "TTNSIRTTHS",
+    "AERCRTOAEE",
+    "MIEASNTOHT",
+    "ROTROINEMA",
+    "OTNVHENANK",
+    "ORAEGNIARS",
+    "DMLSHOVELE",
+    "EFIREWOODC",
+    "XOBELKCATI"
+   ],
+   "words": [
+    {
+     "w": "Broom",
+     "k": "BROOM",
+     "r": 0,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Doormat",
+     "k": "DOORMAT",
+     "r": 7,
+     "c": 0,
+     "d": "N"
+    },
+    {
+     "w": "Firewood",
+     "k": "FIREWOOD",
+     "r": 8,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Hats",
+     "k": "HATS",
+     "r": 3,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Ice skates",
+     "k": "ICESKATES",
+     "r": 9,
+     "c": 9,
+     "d": "N"
+    },
+    {
+     "w": "Lantern",
+     "k": "LANTERN",
+     "r": 7,
+     "c": 2,
+     "d": "N"
+    },
+    {
+     "w": "Mittens",
+     "k": "MITTENS",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Rain gear",
+     "k": "RAINGEAR",
+     "r": 6,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Scarves",
+     "k": "SCARVES",
+     "r": 1,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Shovel",
+     "k": "SHOVEL",
+     "r": 7,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Snowshoes",
+     "k": "SNOWSHOES",
+     "missing": true
+    },
+    {
+     "w": "Tackle box",
+     "k": "TACKLEBOX",
+     "r": 9,
+     "c": 8,
+     "d": "W"
+    }
+   ],
+   "missing": "Snowshoes",
+   "message": "NOTE THAT THERE IS NO O IN THE NAME",
+   "clue": {
+    "key": "no:O",
+    "text": "The name has no letter O."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  }
+ ]
+}

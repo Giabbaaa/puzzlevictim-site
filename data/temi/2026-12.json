@@ -1,0 +1,777 @@
+{
+ "2026-12-01": {
+  "theme": "Chocolate shop",
+  "title": "The first window",
+  "story": "On the first of December, the town's beloved chocolatier, Henri Duval, unlocked his shop, ate the first chocolate of the season and fell behind his counter. Eight people had been in the shop the day before.",
+  "suspects": [
+   {"name": "Amelie", "role": "his apprentice"},
+   {"name": "Bruno", "role": "his brother"},
+   {"name": "Colette", "role": "the shop assistant"},
+   {"name": "Dorian", "role": "a food critic"},
+   {"name": "Estelle", "role": "his wife"},
+   {"name": "Gaston", "role": "the delivery man"},
+   {"name": "Josette", "role": "a regular customer"},
+   {"name": "Marcel", "role": "the landlord"}
+  ],
+  "culprit": "Bruno",
+  "chapters": [
+   {"place": "The shop counter", "missing": "Calendar",
+    "words": ["Truffles", "Ribbons", "Bonbons", "Pralines", "Fudge", "Cocoa", "Caramel", "Scale", "Tongs", "Doilies", "Register", "Bell", "Labels", "Tissue", "Nougat", "Toffee", "Mints", "Hazelnut", "Almonds", "Gift tag"]},
+   {"place": "The kitchen", "missing": "Syringe",
+    "words": ["Saucepan", "Whisk", "Molds", "Spatula", "Butter", "Cream", "Sugar", "Vanilla", "Ladle", "Apron", "Gloves", "Sieve", "Funnel", "Kettle", "Cinnamon", "Liqueur", "Cherries", "Oranges", "Copper pot", "Stove"]},
+   {"place": "The back step", "missing": "Snowman",
+    "words": ["Icicles", "Doormat", "Milk crates", "Bicycle", "Footprints", "Trash cans", "Sled", "Shovel", "Rock salt", "Carrot", "Scarf", "Lamppost", "Gutter", "Mailbox", "Garden hose", "Mittens", "Pigeons", "Snowdrift", "Boot brush", "Bird feeder", "Railing"]}
+  ],
+  "ending": "Bruno had made half of Henri's famous chocolates for thirty years, and Henri was about to sell the shop without him. The night before, Bruno took a syringe from the kitchen, filled the chocolate behind the first window of the advent calendar on the shop counter and sealed the paper again. On his way out he pushed the syringe deep into the snowman by the back step. Amelie found it two days later, when the sun melted the snowman's head."
+ },
+ "2026-12-02": {
+  "theme": "Ice rink",
+  "title": "Thin ice",
+  "story": "Coach Dagmar Volk had trained three champions at the Silver Lake Ice Rink. After the evening session she was found dead in the rental room. Eight people were still at the rink.",
+  "suspects": [
+   {"name": "Anya", "role": "a young skater"},
+   {"name": "Brett", "role": "the hockey coach"},
+   {"name": "Cleo", "role": "a skater's mother"},
+   {"name": "Duncan", "role": "the rink manager"},
+   {"name": "Elise", "role": "a former champion"},
+   {"name": "Gordy", "role": "the snack bar cook"},
+   {"name": "Ines", "role": "the choreographer"},
+   {"name": "Kurt", "role": "the skate sharpener"}
+  ],
+  "culprit": "Cleo",
+  "chapters": [
+   {"place": "The snack bar", "missing": "Thermos",
+    "words": ["Cocoa", "Pretzels", "Popcorn", "Nachos", "Hot dogs", "Mustard", "Napkins", "Straws", "Cups", "Coffee", "Chili", "Donuts", "Ketchup", "Candy", "Soda", "Tray", "Ladle", "Mugs", "Cookies", "Muffins"]},
+   {"place": "The rental room", "missing": "Skate bag",
+    "words": ["Helmets", "Laces", "Blades", "Lockers", "Benches", "Sharpener", "Shoe rack", "Socks", "Kneepads", "Towels", "Hangers", "Ticket", "Counter", "Rubber mat", "Whistle", "Earmuffs", "Scarves", "Gloves", "Mirror", "Stools"]},
+   {"place": "The ice", "missing": "Penalty box",
+    "words": ["Hockey net", "Goal posts", "Puck", "Sticks", "Boards", "Scoreboard", "Spotlight", "Bleachers", "Banners", "Referee", "Blue line", "Face-off", "Snow pile", "Medals", "Glass wall", "Organ", "Speakers", "Rink gate", "Jumps", "Laps"]}
+  ],
+  "ending": "Coach Dagmar had dropped Cleo's daughter from the team a week before the regional finals. Cleo poured poison into Dagmar's thermos at the snack bar, then waited in the rental room and slipped the empty bottle into her daughter's skate bag. She left the bag in the penalty box out on the ice, hoping the hockey team would get the blame. Kurt found it when he came in early to sharpen the morning skates."
+ },
+ "2026-12-03": {
+  "theme": "Toy shop",
+  "title": "Wind-up",
+  "story": "Old Mr. Pemberton had sold wind-up toys on Elm Street for fifty years. Two weeks before Christmas he was found dead in his workshop, a tin soldier still in his hand. Eight people had a key to the shop or a reason to visit.",
+  "suspects": [
+   {"name": "Alfie", "role": "his grandson"},
+   {"name": "Bridget", "role": "the shop assistant"},
+   {"name": "Cedric", "role": "a toy collector"},
+   {"name": "Della", "role": "the landlady"},
+   {"name": "Emmett", "role": "a rival toymaker"},
+   {"name": "Flora", "role": "the bookkeeper"},
+   {"name": "Grover", "role": "the delivery man"},
+   {"name": "Hazel", "role": "his niece, the doll maker"}
+  ],
+  "culprit": "Hazel",
+  "chapters": [
+   {"place": "The shop floor", "missing": "Ledger",
+    "words": ["Dolls", "Robots", "Kites", "Puzzles", "Yo-yos", "Teddies", "Marbles", "Trains", "Drums", "Blocks", "Puppets", "Rockets", "Jigsaws", "Wagon", "Crayons", "Balloons", "Dominoes", "Tea set", "Soldiers", "Register"]},
+   {"place": "The workshop", "missing": "Gas stove",
+    "words": ["Springs", "Gears", "Keys", "Screws", "Pliers", "Solder", "Tin cans", "Paints", "Brushes", "Glue pot", "Lathe", "Sawdust", "Tweezers", "Clockwork", "Lamp", "Workbench", "Drill", "Hammer", "Clamp", "Chisel"]},
+   {"place": "The attic", "missing": "Trunk",
+    "words": ["Cobwebs", "Rocker", "Photo album", "Mannequin", "Lanterns", "Suitcases", "Birdcage", "Paintings", "Quilts", "Letters", "Skylight", "Beams", "Dust sheet", "Music box", "Marionette", "Sewing kit", "Gramophone", "Trapdoor", "Mousetrap", "Mothballs"]}
+  ],
+  "ending": "Hazel wanted the shop, and her uncle had written in his ledger that it would go to Alfie. On the shop floor she tore that page out of the ledger. In the workshop she turned on the old gas stove without lighting it, closed the window and slipped away. She hid the torn page in the steamer trunk in the attic, where Flora found it while looking for Christmas ribbons."
+ },
+ "2026-12-04": {
+  "theme": "Christmas market",
+  "title": "Mulled wine",
+  "story": "Ludwig Bauer had sold hot wine at the Christmas market in the town square for thirty winters. On Friday night he drank a cup of his own wine and fell against the carousel. Eight stall keepers were close by.",
+  "suspects": [
+   {"name": "Anke", "role": "the ornament seller"},
+   {"name": "Bodo", "role": "the sausage man"},
+   {"name": "Clemens", "role": "his son-in-law"},
+   {"name": "Dora", "role": "the candle seller"},
+   {"name": "Erich", "role": "the carousel man"},
+   {"name": "Frieda", "role": "the woodcarver"},
+   {"name": "Heidi", "role": "the gingerbread lady"},
+   {"name": "Ingo", "role": "the market manager"}
+  ],
+  "culprit": "Frieda",
+  "chapters": [
+   {"place": "The ornament stall", "missing": "Bauble",
+    "words": ["Angels", "Stars", "Tinsel", "Garland", "Bells", "Glass", "Ribbons", "Snowmen", "Wreaths", "Candles", "Elves", "Hooks", "Price tag", "Lanterns", "Icicles", "Hearts", "Drums", "Robins", "Doves", "Tissue"]},
+   {"place": "The wine stall", "missing": "Tin mug",
+    "words": ["Cloves", "Oranges", "Cinnamon", "Lemons", "Sugar", "Kettle", "Barrel", "Cauldron", "Napkins", "Coins", "Sign", "Awning", "Heater", "Star anise", "Honey", "Cider", "Tokens", "Apron", "Brazier", "Benches"]},
+   {"place": "The carousel", "missing": "Reindeer",
+    "words": ["Horses", "Swans", "Sleigh", "Organ", "Mirrors", "Lights", "Poles", "Canopy", "Tickets", "Brass ring", "Music", "Giraffe", "Lions", "Ostrich", "Zebra", "Teacups", "Platform", "Ponies", "Gears", "Lever"]}
+  ],
+  "ending": "Frieda had wanted Ludwig's corner spot for years, and he had refused every offer. At the ornament stall she hid a little bottle of poison inside a hollow glass bauble. At the wine stall she tipped it into Ludwig's tin mug while he served the crowd, then dropped the bauble into the saddle of a painted reindeer on the carousel. Erich found it when the ride stopped for the night."
+ },
+ "2026-12-05": {
+  "theme": "Snowed-in inn",
+  "title": "No vacancy",
+  "story": "The snow closed every road to the Snowberry Inn, and by morning its owner, Thaddeus Grimm, was dead in the library. Eight guests had been snowed in with him.",
+  "suspects": [
+   {"name": "Annabel", "role": "his daughter"},
+   {"name": "Basil", "role": "the cook"},
+   {"name": "Cordelia", "role": "a novelist"},
+   {"name": "Damon", "role": "a ski instructor"},
+   {"name": "Eve", "role": "the maid"},
+   {"name": "Fletcher", "role": "a traveling salesman"},
+   {"name": "Gertie", "role": "a retired schoolteacher"},
+   {"name": "Horace", "role": "his brother"}
+  ],
+  "culprit": "Cordelia",
+  "chapters": [
+   {"place": "The kitchen", "missing": "Hemlock",
+    "words": ["Kettle", "Pantry", "Flour", "Ladle", "Apron", "Onions", "Carrots", "Parsley", "Thyme", "Stewpot", "Bread", "Butter", "Sieve", "Basket", "Herbs", "Garlic", "Pepper", "Cleaver", "Larder", "Sink"]},
+   {"place": "The library", "missing": "Decanter",
+    "words": ["Armchair", "Fireplace", "Bookcase", "Globe", "Atlas", "Portrait", "Footstool", "Brandy", "Glasses", "Chess set", "Ladder", "Lamp", "Rug", "Candles", "Clock", "Curtains", "Newspaper", "Logs", "Poker", "Tongs"]},
+   {"place": "The snowy yard", "missing": "Woodpile",
+    "words": ["Snowdrift", "Icicles", "Sled", "Shovel", "Axe", "Barn", "Henhouse", "Fence", "Well", "Footprints", "Bird feeder", "Lantern", "Snowman", "Sleigh", "Stable", "Horses", "Mailbox", "Gate", "Hayloft", "Water pump"]}
+  ],
+  "ending": "Thaddeus Grimm had won the inn from Cordelia's father in a crooked card game, and she had come back for it. In the kitchen she boiled dried hemlock into a syrup. In the library she poured it into the brandy decanter, which only Thaddeus ever touched. When he was dead, she buried the empty bottle in the woodpile in the snowy yard. Gertie found it when she went out for logs."
+ },
+ "2026-12-06": {
+  "theme": "Gingerbread contest",
+  "title": "The gingerbread mansion",
+  "story": "At the Hollyville gingerbread contest, head judge Prudence Marsh tasted the roof of the mansion everyone expected to win and fell across the judges' table. Eight bakers were in the hall.",
+  "suspects": [
+   {"name": "Abel", "role": "a baker"},
+   {"name": "Birdie", "role": "last year's champion"},
+   {"name": "Carlos", "role": "a pastry chef"},
+   {"name": "Dinah", "role": "a home baker"},
+   {"name": "Enzo", "role": "an architect who bakes"},
+   {"name": "Doris", "role": "the organizer"},
+   {"name": "Hector", "role": "a judge"},
+   {"name": "Jolene", "role": "a young baker"}
+  ],
+  "culprit": "Dinah",
+  "chapters": [
+   {"place": "The baking table", "missing": "Gumdrops",
+    "words": ["Icing", "Candy", "Molasses", "Ginger", "Cinnamon", "Cutters", "Wafers", "Pretzels", "Licorice", "Mints", "Frosting", "Sugar", "Flour", "Butter", "Eggs", "Nutmeg", "Cloves", "Raisins", "Lollipop", "Coconut"]},
+   {"place": "The judges' table", "missing": "Score card",
+    "words": ["Ribbons", "Pencils", "Clipboard", "Water jug", "Glasses", "Napkins", "Forks", "Plates", "Medals", "Rosettes", "Name tags", "Rulebook", "Bell", "Ruler", "Magnifier", "Stopwatch", "Doily", "Coffee", "Teacups", "Programs"]},
+   {"place": "The supply closet", "missing": "Icing bag",
+    "words": ["Mops", "Brooms", "Buckets", "Aprons", "Paper towel", "Flour sacks", "Ladder", "Light bulbs", "Mixing bowl", "Baking tray", "Cardboard", "Tape", "Twine", "Scissors", "Glue", "Stepstool", "Dustpan", "Sponges", "Oven mitts", "Spatulas"]}
+  ],
+  "ending": "Last year Prudence had caught Dinah entering a store-bought gingerbread house, and this year she had promised to tell the newspaper. While the bakers lined up at the baking table, Dinah piped poisoned icing onto the roof of Birdie's mansion and stuck the gumdrops back on. Then she slipped a note into Prudence's score card at the judges' table: taste the roof first. She hid the empty icing bag behind the flour sacks in the supply closet, where Doris found it."
+ },
+ "2026-12-07": {
+  "theme": "Christmas carolers",
+  "title": "Silent night",
+  "story": "The Maple Street carolers had sung Silent Night under every window in town when their lead tenor, Reginald Boyle, collapsed in the snow. Eight people were with him that night.",
+  "suspects": [
+   {"name": "Alma", "role": "the choir leader"},
+   {"name": "Bart", "role": "a bass"},
+   {"name": "Cass", "role": "a soprano"},
+   {"name": "Duke", "role": "the cocoa cart man"},
+   {"name": "Ellie", "role": "a young soprano"},
+   {"name": "Fergus", "role": "the organist"},
+   {"name": "Greer", "role": "an alto"},
+   {"name": "Hal", "role": "a baritone"}
+  ],
+  "culprit": "Ellie",
+  "chapters": [
+   {"place": "The vestry", "missing": "Lantern",
+    "words": ["Robes", "Hymnals", "Candles", "Music", "Scarves", "Mittens", "Coats", "Hats", "Bells", "Earmuffs", "Matches", "Kettle", "Biscuits", "Umbrella", "Bench", "Lockers", "Coat rack", "Gloves", "Folders", "Tea urn"]},
+   {"place": "The cocoa cart", "missing": "Candy cane",
+    "words": ["Cocoa", "Cream", "Mugs", "Cups", "Ladle", "Thermos", "Napkins", "Sprinkles", "Cinnamon", "Sugar", "Spoons", "Lids", "Straws", "Wheels", "Cookies", "Brownies", "Caramel", "Nutmeg", "Coins", "Tip jar"]},
+   {"place": "The bandstand", "missing": "Wreath",
+    "words": ["Snow", "Railings", "Steps", "Lamppost", "Benches", "Garland", "Lights", "Tuba", "Drum", "Trumpet", "Bunting", "Music stand", "Ribbons", "Holly", "Icicles", "Pillars", "Flag", "Snowman", "Fir tree", "Mistletoe"]}
+  ],
+  "ending": "For twenty years Reginald had taken every solo, and this year he had laughed at Ellie's audition in front of the whole choir. She carried the poison from the vestry hidden inside her lantern. At the cocoa cart she stirred it into his cup with a candy cane, and when he fell she pushed the candy cane into the wreath on the bandstand. Hal found it among the holly, still sticky."
+ },
+ "2026-12-08": {
+  "theme": "Office party",
+  "title": "Secret Santa",
+  "story": "At the Pickett and Sons Christmas party, the boss, Ogden Pickett, opened his Secret Santa gift, laughed, and an hour later was found dead in the copy room. Eight employees were at the party.",
+  "suspects": [
+   {"name": "Arlene", "role": "his secretary"},
+   {"name": "Boris", "role": "the accountant"},
+   {"name": "Carla", "role": "the receptionist"},
+   {"name": "Darren", "role": "the sales manager"},
+   {"name": "Edie", "role": "the bookkeeper"},
+   {"name": "Fred", "role": "the janitor"},
+   {"name": "Gina", "role": "an intern"},
+   {"name": "Howie", "role": "his nephew"}
+  ],
+  "culprit": "Arlene",
+  "chapters": [
+   {"place": "The reception desk", "missing": "Santa hat",
+    "words": ["Phone", "Stapler", "Notepad", "Calendar", "Pens", "Paper", "Envelope", "Mail", "Lamp", "Mints", "Plant", "Clock", "Tinsel", "Garland", "Candy", "Cards", "Folders", "Badges", "Keys", "Ribbons"]},
+   {"place": "The break room", "missing": "Fruitcake",
+    "words": ["Coffee", "Kettle", "Mugs", "Fridge", "Toaster", "Microwave", "Sugar", "Napkins", "Punch", "Cookies", "Lemonade", "Paper cups", "Donuts", "Sandwich", "Pretzels", "Cheese", "Crackers", "Popcorn", "Spoons", "Water"]},
+   {"place": "The copy room", "missing": "Shredder",
+    "words": ["Copier", "Toner", "Reams", "Staples", "Binders", "Envelopes", "Printer", "Labels", "Scissors", "Paper clips", "Rubber band", "Tape", "Glue", "Fax machine", "Cabinet", "Hole punch", "Ink", "Cartons", "Postage", "Stamps"]}
+  ],
+  "ending": "After thirty-one years, Ogden was going to let Arlene go a week before her pension. She made sure she drew his name for Secret Santa and wrapped a fruitcake soaked in poison. At the reception desk she put on her Santa hat and handed out the gifts herself. In the break room she cut him the first slice, and in the copy room she fed the wrapping and the gift tag into the shredder. Fred found the shredder jammed with red ribbon."
+ },
+ "2026-12-09": {
+  "theme": "Christmas ballet",
+  "title": "The Sugar Plum Fairy",
+  "story": "On opening night of the Christmas ballet at the Grand Opera House, prima ballerina Natalia Petrova danced the Sugar Plum Fairy, curtsied, and never came back for her second bow. She was found under the stage. Eight people were backstage.",
+  "suspects": [
+   {"name": "Anouk", "role": "her understudy"},
+   {"name": "Bogdan", "role": "her partner"},
+   {"name": "Cosima", "role": "the ballet mistress"},
+   {"name": "Dash", "role": "a stagehand"},
+   {"name": "Esme", "role": "the costume maker"},
+   {"name": "Felipe", "role": "the conductor"},
+   {"name": "Galina", "role": "her mother"},
+   {"name": "Hugh", "role": "the theater owner"}
+  ],
+  "culprit": "Anouk",
+  "chapters": [
+   {"place": "The rehearsal studio", "missing": "Leotard",
+    "words": ["Mirrors", "Barre", "Piano", "Rosin", "Ribbons", "Tights", "Tutus", "Shoes", "Towels", "Water", "Bench", "Records", "Chalk", "Fan", "Clock", "Mats", "Stool", "Window", "Posters", "Scarves"]},
+   {"place": "The dressing room", "missing": "Sugar bowl",
+    "words": ["Tiara", "Makeup", "Powder", "Lipstick", "Hairnet", "Brushes", "Flowers", "Cards", "Costume", "Wig", "Perfume", "Lamp", "Robe", "Slippers", "Teacup", "Kettle", "Hangers", "Telegram", "Sofa", "Vase"]},
+   {"place": "Under the stage", "missing": "Trapdoor",
+    "words": ["Ropes", "Pulleys", "Sandbags", "Cables", "Scenery", "Ladders", "Lanterns", "Props", "Crates", "Toolkit", "Cobwebs", "Fog machine", "Backdrops", "Nutcracker", "Mouse king", "Sleigh", "Snowflakes", "Fuse box", "Winch", "Spotlight"]}
+  ],
+  "ending": "Natalia had danced the Sugar Plum Fairy for nine years and had sworn that Anouk would never take the part. Before the show Anouk left her own leotard in the rehearsal studio, so that everyone would think she had gone home. In the dressing room she stirred sleeping powder into the sugar bowl Natalia used for her tea, and under the stage she pulled the bolt out of the trapdoor. When Natalia stepped onto it, dizzy after her curtsy, it opened. Dash found the bolt in Anouk's coat pocket."
+ },
+ "2026-12-10": {
+  "theme": "Ugly sweater party",
+  "title": "The ugliest sweater",
+  "story": "Every year Uncle Mortimer won the ugly sweater contest, and every year he gloated. This year he won again, drank a toast to himself and fell face first into the punch bowl. Eight relatives were at the party.",
+  "suspects": [
+   {"name": "Abby", "role": "his niece"},
+   {"name": "Bert", "role": "his brother"},
+   {"name": "Cindy", "role": "the hostess"},
+   {"name": "Elmer", "role": "a neighbor"},
+   {"name": "Fiona", "role": "his sister-in-law"},
+   {"name": "Glen", "role": "his son-in-law"},
+   {"name": "Holly", "role": "a cousin"},
+   {"name": "Ike", "role": "his grandson"}
+  ],
+  "culprit": "Glen",
+  "chapters": [
+   {"place": "The living room", "missing": "Eggnog",
+    "words": ["Sofa", "Tinsel", "Armchair", "Presents", "Garland", "Candles", "Hearth", "Popcorn", "Cushions", "Lamp", "Rug", "Records", "Piano", "Wreath", "Angel", "Ribbons", "Mantel", "Sweaters", "Cookies", "Lights"]},
+   {"place": "The kitchen", "missing": "Nutmeg",
+    "words": ["Kettle", "Oven mitt", "Whisk", "Bowls", "Ladle", "Sugar", "Cream", "Vanilla", "Cinnamon", "Brandy", "Milk", "Grater", "Spoons", "Cookie jar", "Fridge", "Toaster", "Pantry", "Dishes", "Apron", "Pie dish"]},
+   {"place": "The garage", "missing": "Toolbox",
+    "words": ["Workbench", "Hammer", "Ladder", "Snow tires", "Car jack", "Shovel", "Rake", "Hose", "Bicycle", "Paint cans", "Flashlight", "Sandpaper", "Sled", "Skis", "Snow chains", "Lawnmower", "Tarp", "Sawhorse", "Pliers", "Drill"]}
+  ],
+  "ending": "Uncle Mortimer was about to call in the loan that kept Glen's hardware store open. In the living room Glen offered to fetch everyone more eggnog. In the kitchen he grated nutmeg over the cups and added poison to Mortimer's, the one with the reindeer on it. Later he hid the little bottle in his old toolbox in the garage, where Ike found it while looking for a flashlight."
+ },
+ "2026-12-11": {
+  "theme": "Santa's grotto",
+  "title": "Naughty list",
+  "story": "At the Riverside Mall, Santa Bernard Flint said goodbye to his last child of the day, took his afternoon break and never got up from his golden chair. Eight people worked in Santa's grotto.",
+  "suspects": [
+   {"name": "Amber", "role": "an elf"},
+   {"name": "Brody", "role": "an elf"},
+   {"name": "Candace", "role": "the photographer"},
+   {"name": "Dino", "role": "the mall manager"},
+   {"name": "Effie", "role": "the cookie stand lady"},
+   {"name": "Fritz", "role": "the security guard"},
+   {"name": "Gail", "role": "Mrs. Claus"},
+   {"name": "Huey", "role": "the janitor"}
+  ],
+  "culprit": "Gail",
+  "chapters": [
+   {"place": "The grotto", "missing": "Milk",
+    "words": ["Throne", "Cookies", "Elves", "Candy", "Camera", "Lights", "Snow", "Tinsel", "Stars", "Sacks", "Bells", "Letters", "Ribbons", "Garland", "Toys", "Mittens", "Wreath", "Lollipop", "Angels", "Cushion"]},
+   {"place": "The elves' workshop", "missing": "Gift box",
+    "words": ["Paper", "Tape", "Bows", "Scissors", "Labels", "Glue", "Paint", "Brushes", "Hammers", "Dolls", "Trains", "Teddy bear", "Yo-yos", "Puzzles", "Wagons", "Kites", "Robots", "Workbench", "Sawdust", "Marbles"]},
+   {"place": "The loading dock", "missing": "Sleigh",
+    "words": ["Pallets", "Forklift", "Crates", "Trucks", "Hand truck", "Ramp", "Dumpster", "Cardboard", "Shrink wrap", "Snowplow", "Salt bags", "Ladder", "Tarp", "Clipboard", "Mail sacks", "Oil drum", "Rope", "Chains", "Barrels", "Bins"]}
+  ],
+  "ending": "Bernard had been stealing from the children's toy drive, and when Gail found out, he threatened to say she had done it. In the grotto she poured poison into his glass of milk. In the elves' workshop she wrapped the bottle in a gift box with a big red bow, and at the loading dock she hid the box inside the old parade sleigh. Fritz found it on his night round."
+ },
+ "2026-12-12": {
+  "theme": "Christmas pageant",
+  "title": "The star of the show",
+  "story": "At the St. Agnes Christmas pageant, the big wooden star fell from above the stage and landed on the director, Cornelia Hatch, just before the angels were due to sing. Eight grown-ups were backstage.",
+  "suspects": [
+   {"name": "Adele", "role": "the music teacher"},
+   {"name": "Benny", "role": "the janitor"},
+   {"name": "Myra", "role": "a costume mother"},
+   {"name": "Dolores", "role": "the principal"},
+   {"name": "Ernest", "role": "a stage dad"},
+   {"name": "Flossie", "role": "a shepherd's mother"},
+   {"name": "Gil", "role": "the lighting man"},
+   {"name": "Hester", "role": "the pianist"}
+  ],
+  "culprit": "Flossie",
+  "chapters": [
+   {"place": "The costume rack", "missing": "Robe",
+    "words": ["Halo", "Wings", "Crowns", "Tinsel", "Crooks", "Capes", "Beards", "Sandals", "Turbans", "Sashes", "Veils", "Hangers", "Stars", "Masks", "Gloves", "Tiaras", "Belts", "Scarves", "Bonnets", "Ribbons"]},
+   {"place": "The stage", "missing": "Scissors",
+    "words": ["Curtain", "Manger", "Hay", "Lanterns", "Stable", "Spotlight", "Donkey", "Camels", "Angels", "Piano", "Choir", "Benches", "Backdrop", "Ladder", "Props", "Sheep", "Speakers", "Candles", "Steps", "Ropes"]},
+   {"place": "The back hallway", "missing": "Fire escape",
+    "words": ["Lockers", "Coat hooks", "Posters", "Mop bucket", "Radiator", "Exit sign", "Window", "Doormat", "Switch", "Boots", "Umbrellas", "Raincoats", "Backpacks", "Clock", "Bell", "Stairs", "Floor wax", "Broom", "Pictures", "Stroller"]}
+  ],
+  "ending": "For the fifth year in a row, Cornelia had given the part of Mary to someone other than Flossie's daughter. Flossie borrowed a shepherd's robe from the costume rack, climbed the ladder and cut the star's rope almost through with the costume scissors left on the stage. Then she slipped out by the fire escape in the back hallway and came back in through the front door, all smiles. Benny found the robe on the fire escape, with rope threads on the sleeve."
+ },
+ "2026-12-13": {
+  "theme": "Candle shop",
+  "title": "Snuffed out",
+  "story": "Philippa Dunn made every candle sold at Wick and Wax by hand. On Sunday morning she was found dead in her workroom among the cooling molds. Eight people had been in the shop the day before.",
+  "suspects": [
+   {"name": "Alice", "role": "her sister"},
+   {"name": "Bram", "role": "the delivery man"},
+   {"name": "Clem", "role": "the landlord"},
+   {"name": "Daphne", "role": "a customer"},
+   {"name": "Ewan", "role": "her fiance"},
+   {"name": "Freya", "role": "the shop assistant"},
+   {"name": "Rhoda", "role": "a rival candle maker"},
+   {"name": "Sid", "role": "the beekeeper"}
+  ],
+  "culprit": "Rhoda",
+  "chapters": [
+   {"place": "The shelves", "missing": "Almond",
+    "words": ["Vanilla", "Lavender", "Cinnamon", "Cedar", "Rose", "Lemon", "Jasmine", "Coconut", "Honey", "Apple", "Clove", "Cherry", "Peach", "Mint", "Sage", "Orange", "Tapers", "Jars", "Matches", "Labels"]},
+   {"place": "The workroom", "missing": "Teacup",
+    "words": ["Molds", "Wax", "Wicks", "Dyes", "Pots", "Ladle", "Stove", "Scales", "Funnel", "Spoons", "Oils", "Apron", "Gloves", "Jugs", "Kettle", "Twine", "Stirrers", "Paraffin", "Boiler", "Workbench"]},
+   {"place": "The storeroom", "missing": "Beeswax",
+    "words": ["Crates", "Cartons", "Shelves", "Ladder", "Wick spools", "Glass jars", "Tissue", "Straw", "Invoices", "Order book", "Lanterns", "Tin lids", "Brooms", "Sacks", "Honeycomb", "String", "Trolley", "Bubble wrap", "Dust sheet", "Mousetrap"]}
+  ],
+  "ending": "Philippa had found out that Rhoda's prize-winning candles were made from her own stolen recipe, and she was going to say so at the Winter Fair. Rhoda came by with a gift of almond candles for the shelves, and while Philippa admired them she poured poison into her teacup in the workroom. Then she hid the little bottle inside a block of beeswax in the storeroom. Sid, who brings the wax, knew at once that the block was not his."
+ },
+ "2026-12-14": {
+  "theme": "Ski lodge",
+  "title": "Last run",
+  "story": "Ski champion Lars Engstrom took the last chair lift of the day at Snowcrest Lodge and never came down. They found him below the cliffs at dusk. Eight people at the lodge had reasons to wish him gone.",
+  "suspects": [
+   {"name": "Anders", "role": "his coach"},
+   {"name": "Brigit", "role": "his ex-wife"},
+   {"name": "Chip", "role": "a snowboarder"},
+   {"name": "Dagny", "role": "his business partner"},
+   {"name": "Erik", "role": "the ski patrol"},
+   {"name": "Frida", "role": "a reporter"},
+   {"name": "Gunnar", "role": "the lift operator"},
+   {"name": "Hanne", "role": "the ski instructor"}
+  ],
+  "culprit": "Dagny",
+  "chapters": [
+   {"place": "The lodge bar", "missing": "Hot toddy",
+    "words": ["Hearth", "Antlers", "Mugs", "Brandy", "Cider", "Lemons", "Honey", "Cloves", "Stools", "Logs", "Rug", "Barrels", "Napkins", "Pretzels", "Fondue", "Cheese", "Coasters", "Bell", "Glasses", "Photos"]},
+   {"place": "The ski room", "missing": "Wrench",
+    "words": ["Skis", "Poles", "Boots", "Goggles", "Helmets", "Wax", "Bindings", "Racks", "Gloves", "Scarves", "Lockers", "Benches", "Mittens", "Hats", "Sleds", "Snowboard", "Lift pass", "Heater", "Towels", "Socks"]},
+   {"place": "The mountain top", "missing": "Trail map",
+    "words": ["Chair lift", "Gondola", "Fir trees", "Snowdrift", "Ski patrol", "Flags", "Signpost", "Cliffs", "Ice", "Rocks", "Snow fence", "Warming hut", "Radio", "Toboggan", "Avalanche", "Summit", "Ravens", "Moguls", "Telescope", "Bench"]}
+  ],
+  "ending": "Lars was about to sell his half of Snowcrest Lodge to a hotel chain, and Dagny would have lost everything. At the lodge bar she made him a hot toddy strong enough to blur his eyes. In the ski room she loosened his bindings with a wrench. At the mountain top she taped a new arrow on the trail map by the lift, pointing to the closed run above the cliffs. Gunnar found the fresh tape the next morning."
+ },
+ "2026-12-15": {
+  "theme": "Post office rush",
+  "title": "Return to sender",
+  "story": "Ten days before Christmas, with a line out the door, postmaster Elwood Finch was found in the sorting room under a fallen shelf of parcels. Eight people were behind the counter or in line.",
+  "suspects": [
+   {"name": "Cecil", "role": "a mail carrier"},
+   {"name": "Delphine", "role": "the clerk"},
+   {"name": "Imogen", "role": "the assistant postmaster"},
+   {"name": "Jasper", "role": "a customer"},
+   {"name": "Kenneth", "role": "the truck driver"},
+   {"name": "Lottie", "role": "a stamp collector"},
+   {"name": "Murray", "role": "a mail carrier"},
+   {"name": "Neville", "role": "the mayor"}
+  ],
+  "culprit": "Imogen",
+  "chapters": [
+   {"place": "The front counter", "missing": "Stamps",
+    "words": ["Scale", "Envelope", "Postcard", "Ink pad", "String", "Tape", "Labels", "Forms", "Pens", "Bell", "Ledger", "Coins", "Receipts", "Stickers", "Calendar", "Clock", "Twine", "Glue", "Lamp", "Cards"]},
+   {"place": "The sorting room", "missing": "Mailbag",
+    "words": ["Parcels", "Letters", "Shelves", "Cubbies", "Bins", "Carts", "Trolley", "Crates", "Ladder", "Bundles", "Rope", "Scales", "Lamps", "Clipboard", "Zip codes", "Postmarks", "Tags", "Cartons", "Stools", "Coffee"]},
+   {"place": "The loading yard", "missing": "Mail truck",
+    "words": ["Snowbank", "Ice", "Salt", "Shovel", "Fence", "Gate", "Lamppost", "Tire tracks", "Oil stain", "Puddles", "Trash cans", "Gas pump", "Bicycle", "Rain barrel", "Pigeons", "Crows", "Sleet", "Gravel", "Hand truck", "Flagpole"]}
+  ],
+  "ending": "Elwood had found out that Imogen was opening Christmas cards and keeping the money inside. She let the front counter run out of stamps on purpose, so that Elwood would go to the sorting room for more. There she pulled the tall shelf of parcels down on him and stuffed the stolen money into a mailbag. She drove it away in the mail truck from the loading yard, and Kenneth noticed that his truck was parked facing the wrong way."
+ },
+ "2026-12-16": {
+  "theme": "Wreath-making class",
+  "title": "Holly and ivy",
+  "story": "Every December, Ophelia Grange taught the town to make Christmas wreaths in her greenhouse. On the last night of class she drank a cup of hot cider, said her tongue felt strange and died among the poinsettias. Eight students were in the class.",
+  "suspects": [
+   {"name": "Beryl", "role": "her sister"},
+   {"name": "Coral", "role": "a student"},
+   {"name": "Dulcie", "role": "the florist"},
+   {"name": "Eileen", "role": "a neighbor"},
+   {"name": "Flint", "role": "the gardener"},
+   {"name": "Gemma", "role": "her niece"},
+   {"name": "Harvey", "role": "her husband"},
+   {"name": "Petra", "role": "her business partner"}
+  ],
+  "culprit": "Petra",
+  "chapters": [
+   {"place": "The greenhouse", "missing": "Mortar",
+    "words": ["Ferns", "Orchids", "Seeds", "Pots", "Trowel", "Hose", "Shears", "Gloves", "Benches", "Soil", "Moss", "Twine", "Lilies", "Roses", "Bulbs", "Sprayer", "Cactus", "Ivy", "Heater", "Labels"]},
+   {"place": "The work table", "missing": "Mistletoe",
+    "words": ["Holly", "Ribbons", "Wire", "Pliers", "Bows", "Berries", "Cones", "Glue gun", "Rings", "Spruce", "Cedar", "Rosemary", "Bells", "Twigs", "Clippers", "Hooks", "Velvet", "Cinnamon", "Oranges", "Lavender"]},
+   {"place": "The yard", "missing": "Compost bin",
+    "words": ["Barrow", "Rake", "Shovel", "Fence", "Gate", "Bird table", "Firewood", "Sundial", "Scarecrow", "Snow", "Frost", "Shed", "Hose reel", "Trellis", "Bench", "Gnome", "Leaves", "Pumpkins", "Flagstones", "Lantern"]}
+  ],
+  "ending": "Ophelia was about to buy Petra out of their flower shop for almost nothing. In the greenhouse Petra crushed white mistletoe berries in Ophelia's own mortar, and at the work table she stirred the juice into Ophelia's cider while everyone was tying bows. After class she threw the rest of the berries into the compost bin in the yard. Beryl found the mortar beside it, still sticky and smelling of cider."
+ },
+ "2026-12-17": {
+  "theme": "Radio station",
+  "title": "Dead air",
+  "story": "At three minutes past midnight, radio station WBRK went silent in the middle of a Christmas song. The night host, Smooth Sam Delaney, was found below the station's roof. Eight people were in the building.",
+  "suspects": [
+   {"name": "Arlo", "role": "the engineer"},
+   {"name": "Bianca", "role": "the news reader"},
+   {"name": "Chet", "role": "the morning host"},
+   {"name": "Dina", "role": "the receptionist"},
+   {"name": "Evan", "role": "an intern"},
+   {"name": "Fay", "role": "the station owner"},
+   {"name": "Garth", "role": "the weatherman"},
+   {"name": "Hope", "role": "a prize winner"}
+  ],
+  "culprit": "Chet",
+  "chapters": [
+   {"place": "The studio", "missing": "Water jug",
+    "words": ["Records", "Headset", "Mixer", "Knobs", "Faders", "Cables", "Lamp", "Clock", "Chair", "Script", "Coffee", "Jingles", "Tapes", "Reels", "Dials", "Switches", "Speaker", "Phone", "Mic", "Notes"]},
+   {"place": "The control room", "missing": "Pliers",
+    "words": ["Monitors", "Wires", "Fuses", "Meters", "Gauges", "Buttons", "Levers", "Racks", "Lights", "Logbook", "Fan", "Tape deck", "Amplifier", "Solder", "Toolkit", "Torch", "Coils", "Plugs", "Schedule", "Ashtray"]},
+   {"place": "The roof", "missing": "Gutter",
+    "words": ["Satellite", "Chimney", "Pigeons", "Railing", "Snow", "Ice", "Ladder", "Skylight", "Vent", "Pipes", "Water tank", "Tar paper", "Shingles", "Wind vane", "Hatch", "Flagpole", "Birds nest", "Tower", "Stars", "Moon"]}
+  ],
+  "ending": "Fay had just told Chet that Sam would take over his morning show. While Sam was in the hall, Chet emptied the studio water jug into the back of the old mixer, and the music stopped. He had already hidden the station's only pliers from the control room, so Sam would have to climb to the roof and fix the antenna by hand. Up there Sam leaned on the gutter as he always did, and Chet had loosened its bolts. Arlo found the pliers in Chet's coat."
+ },
+ "2026-12-18": {
+  "theme": "Sleigh ride",
+  "title": "Jingle bells",
+  "story": "Wealthy widow Hortense Vane booked the whole sleigh ride at Birchwood Farm for her family. Halfway around the frozen meadow she gasped, clutched her throat and slumped under the blanket. Eight people were on the sleigh or at the farm.",
+  "suspects": [
+   {"name": "Amos", "role": "the farmer"},
+   {"name": "Belle", "role": "her daughter"},
+   {"name": "Cyrus", "role": "her lawyer"},
+   {"name": "Dixie", "role": "the farmer's wife"},
+   {"name": "Edgar", "role": "her son-in-law"},
+   {"name": "Flo", "role": "her maid"},
+   {"name": "Gage", "role": "the sleigh driver"},
+   {"name": "Percival", "role": "her nephew"}
+  ],
+  "culprit": "Percival",
+  "chapters": [
+   {"place": "The farmhouse kitchen", "missing": "Peanuts",
+    "words": ["Kettle", "Cookies", "Biscuits", "Gravy", "Jam", "Butter", "Honey", "Molasses", "Pie", "Apron", "Stove", "Pantry", "Cream", "Ham", "Muffins", "Pickles", "Bacon", "Eggs", "Flour", "Ladle"]},
+   {"place": "The front hall", "missing": "Pill box",
+    "words": ["Coat rack", "Mirror", "Umbrella", "Boots", "Scarves", "Hat stand", "Doormat", "Clock", "Staircase", "Portrait", "Wreath", "Lamp", "Bench", "Gloves", "Mittens", "Rug", "Banister", "Telephone", "Vase", "Key hooks"]},
+   {"place": "The sleigh", "missing": "Foot warmer",
+    "words": ["Reins", "Harness", "Sleigh bell", "Blankets", "Runners", "Lanterns", "Horses", "Whip", "Bench", "Thermos", "Snow", "Birch trees", "Quilt", "Fur rug", "Earmuffs", "Hay", "Holly", "Ribbons", "Cushions", "Owls"]}
+  ],
+  "ending": "Aunt Hortense was changing her will after Christmas, and Percival knew he was out of it. In the farmhouse kitchen he ground peanuts into her cocoa, though the whole family knew she could not touch them. In the front hall he emptied her pill box and filled it with mints. On the sleigh he kept the cocoa warm by the foot warmer and poured it for her himself. Flo found the real pills hidden inside the foot warmer the next morning."
+ },
+ "2026-12-19": {
+  "theme": "Holiday bakery",
+  "title": "The Yule log",
+  "story": "At four in the morning the ovens of Fontaine's Bakery were hot, but nobody was making bread. The owner, Gustave Fontaine, was found dead inside the walk-in freezer. Eight people had keys to the bakery.",
+  "suspects": [
+   {"name": "Mireille", "role": "his wife, the pastry chef"},
+   {"name": "Theo", "role": "the apprentice"},
+   {"name": "Agathe", "role": "the cashier"},
+   {"name": "Bastien", "role": "a rival baker"},
+   {"name": "Corinne", "role": "his daughter"},
+   {"name": "Didier", "role": "the flour supplier"},
+   {"name": "Elodie", "role": "a waitress"},
+   {"name": "Pascal", "role": "the delivery driver"}
+  ],
+  "culprit": "Mireille",
+  "chapters": [
+   {"place": "The bakery counter", "missing": "Yule log",
+    "words": ["Brioche", "Baguette", "Eclairs", "Macarons", "Tarts", "Muffins", "Scones", "Bread", "Rolls", "Bagels", "Cakes", "Tongs", "Napkins", "Doilies", "Bell", "Register", "Ribbons", "Cookies", "Danish", "Strudel"]},
+   {"place": "The kitchen", "missing": "Doorstop",
+    "words": ["Ovens", "Mixer", "Dough", "Flour", "Yeast", "Butter", "Whisk", "Sugar", "Trays", "Scales", "Timer", "Aprons", "Spatula", "Racks", "Cinnamon", "Chocolate", "Vanilla", "Sieve", "Molds", "Ladle"]},
+   {"place": "The storeroom", "missing": "Padlock",
+    "words": ["Flour sacks", "Sugar bags", "Shelves", "Crates", "Cartons", "Ladder", "Freezer", "Ice", "Lard", "Chests", "Jars", "Almonds", "Raisins", "Cherries", "Cocoa", "Hand truck", "Mousetrap", "Broom", "Thermostat", "Light bulb"]}
+  ],
+  "ending": "For twenty years Gustave had sold Mireille's Yule log as his own recipe, and now he was selling it to a factory. At the bakery counter she told him the last Yule log had been put away in the walk-in freezer. In the kitchen she took away the doorstop that kept the freezer door from closing, and when he went inside she shut the door and closed the handle with a padlock from the storeroom. Theo found the padlock in the flour bin, still cold."
+ },
+ "2026-12-20": {
+  "theme": "Ice fishing",
+  "title": "Through the ice",
+  "story": "Every winter old Jeb Morrow set up his ice shanty on Loon Lake and caught more fish than anyone. On the morning of the fishing derby he was found dead in his shanty, his line still in the water. Eight people were fishing on the lake that night.",
+  "suspects": [
+   {"name": "Abe", "role": "a fisherman"},
+   {"name": "Clint", "role": "the derby judge"},
+   {"name": "Doreen", "role": "his daughter"},
+   {"name": "Elroy", "role": "his fishing partner"},
+   {"name": "Frannie", "role": "the game warden"},
+   {"name": "Hank", "role": "a trapper"},
+   {"name": "Rollo", "role": "a fisherman"},
+   {"name": "Wilma", "role": "the bait shop owner"}
+  ],
+  "culprit": "Wilma",
+  "chapters": [
+   {"place": "The bait shop", "missing": "Minnows",
+    "words": ["Worms", "Hooks", "Sinkers", "Bobbers", "Lures", "Tackle", "Reels", "Line", "Nets", "Augers", "Buckets", "Decoys", "Leeches", "Jigs", "Floats", "Snacks", "Donuts", "Register", "Gloves", "License"]},
+   {"place": "Jeb's ice shanty", "missing": "Coffee pot",
+    "words": ["Stove", "Stovepipe", "Bench", "Lantern", "Rods", "Tip-ups", "Sonar", "Bucket", "Ice holes", "Radio", "Blanket", "Skimmer", "Cooler", "Matches", "Firewood", "Tackle box", "Mugs", "Heater", "Rope", "Window"]},
+   {"place": "The frozen lake", "missing": "Dish towel",
+    "words": ["Snowmobile", "Shanties", "Snowdrift", "Ice ridge", "Flags", "Sled", "Pickup", "Tracks", "Fox", "Ravens", "Eagle", "Cattails", "Dock", "Boathouse", "Island", "Lanterns", "Bonfire", "Cracks", "Moonlight", "Wind"]}
+  ],
+  "ending": "Jeb had won the Loon Lake derby eleven years in a row, and Wilma had bet her bait shop that he would not win a twelfth. At the bait shop she sold him his minnows and promised to bring him coffee later. In Jeb's ice shanty she poured poison into his coffee pot while he checked his lines. On her way back across the frozen lake she wiped her hands on a dish towel and pushed it down a fishing hole. By morning it had frozen into the ice, and Rollo saw the red checks shining through."
+ },
+ "2026-12-21": {
+  "theme": "Winter solstice",
+  "title": "The longest night",
+  "story": "On the longest night of the year, the Starlight Astronomy Club met at the old observatory to watch the sky. When the moon rose, their president, Professor Lionel Quint, was found dead beneath the great telescope. Eight members were in the building.",
+  "suspects": [
+   {"name": "Augusta", "role": "the club secretary"},
+   {"name": "Barney", "role": "the caretaker"},
+   {"name": "Celia", "role": "a student"},
+   {"name": "Dudley", "role": "a retired sailor"},
+   {"name": "Enid", "role": "the treasurer"},
+   {"name": "Frank", "role": "a schoolteacher"},
+   {"name": "Osgood", "role": "his old rival"},
+   {"name": "Wren", "role": "his assistant"}
+  ],
+  "culprit": "Wren",
+  "chapters": [
+   {"place": "The club room", "missing": "Flask",
+    "words": ["Charts", "Maps", "Books", "Armchair", "Lamp", "Kettle", "Biscuits", "Sofa", "Rug", "Clock", "Calendar", "Notebook", "Pencils", "Teacups", "Sweaters", "Candles", "Blankets", "Radio", "Hearth", "Mittens"]},
+   {"place": "The library", "missing": "Star globe",
+    "words": ["Atlas", "Bookcase", "Ladder", "Almanac", "Compass", "Quadrant", "Telescope", "Orrery", "Magnifier", "Journals", "Inkwell", "Quill", "Scrolls", "Diagrams", "Prism", "Lens", "Hourglass", "Portrait", "Chair", "Bust"]},
+   {"place": "The dome", "missing": "Logbook",
+    "words": ["Moon", "Comet", "Planets", "Mirror", "Eyepiece", "Tripod", "Shutters", "Gears", "Crank", "Steps", "Railing", "Red lamp", "Clock", "Camera", "Saturn", "Jupiter", "Orion", "Meteors", "Night sky", "Pulley"]}
+  ],
+  "ending": "Professor Quint was about to tell the world that Wren's comet was his own discovery. In the club room she filled his little silver flask with brandy and poison. In the library she unscrewed the old star globe and hid the bottle inside it. In the dome, after he drank and fell, she tore the page about the comet out of his logbook, but she forgot the marks pressed into the page below. Celia rubbed a pencil over them and read the date."
+ },
+ "2026-12-22": {
+  "theme": "Bowling alley",
+  "title": "Strike",
+  "story": "Big Lou Kowalski, owner of Lucky Lanes, rolled a perfect strike in the Christmas tournament, raised both arms and fell flat on lane four. Eight bowlers and staff were in the building.",
+  "suspects": [
+   {"name": "Arnie", "role": "the league captain"},
+   {"name": "Bunny", "role": "the waitress"},
+   {"name": "Chuck", "role": "the shoe counter man"},
+   {"name": "Dee", "role": "Lou's wife"},
+   {"name": "Eddie", "role": "the lane mechanic"},
+   {"name": "Marvin", "role": "a rival bowler"},
+   {"name": "Rocco", "role": "Lou's brother"},
+   {"name": "Trixie", "role": "the women's champion"}
+  ],
+  "culprit": "Trixie",
+  "chapters": [
+   {"place": "The snack bar", "missing": "Beer mug",
+    "words": ["Pitcher", "Nachos", "Pretzels", "Hot dogs", "Fries", "Popcorn", "Ketchup", "Mustard", "Napkins", "Pickles", "Soda", "Straws", "Pizza", "Chili", "Onions", "Cashews", "Burgers", "Coasters", "Cups", "Chips"]},
+   {"place": "The shoe counter", "missing": "Shoe spray",
+    "words": ["Laces", "Sizes", "Cubbies", "Socks", "Counter", "Register", "Pencils", "Lockers", "Wristband", "Towels", "Rosin", "Chalk", "Gloves", "Shelves", "Tickets", "Keys", "Bell", "Cashbox", "Clipboard", "Radio"]},
+   {"place": "The lanes", "missing": "Ball return",
+    "words": ["Gutters", "Arrows", "Approach", "Foul line", "Scoreboard", "Strike", "Spare", "Split", "Lane oil", "Benches", "Turkey", "Hook", "Score sheet", "Dots", "Lights", "Rails", "Bumpers", "Hand dryer", "Frames", "League"]}
+  ],
+  "ending": "Lou had caught Trixie hiding lead weights in her bowling ball and was going to ban her from the league for life. At the shoe counter she had filled an old can of shoe spray with poison. At the snack bar she sprayed it into Lou's beer mug while Bunny poured the pitcher, and on the lanes she dropped the can into the ball return of lane nine. Eddie found it the next morning, jammed in the machine."
+ },
+ "2026-12-23": {
+  "theme": "All-night diner",
+  "title": "Bottomless coffee",
+  "story": "The Starlite Diner never closes. At three in the morning the night cook, Mack Mahoney, was found face down on the counter next to his tenth cup of coffee. Eight people were in the diner.",
+  "suspects": [
+   {"name": "Ace", "role": "a trucker"},
+   {"name": "Babs", "role": "the day waitress"},
+   {"name": "Cliff", "role": "the owner"},
+   {"name": "Darlene", "role": "the night waitress"},
+   {"name": "Elmo", "role": "a regular"},
+   {"name": "Lola", "role": "a lounge singer"},
+   {"name": "Hap", "role": "the dishwasher"},
+   {"name": "Iris", "role": "a night nurse"}
+  ],
+  "culprit": "Darlene",
+  "chapters": [
+   {"place": "The counter", "missing": "Sugar jar",
+    "words": ["Coffee", "Mugs", "Stools", "Napkins", "Ketchup", "Mustard", "Menus", "Pie case", "Donuts", "Creamer", "Salt", "Pepper", "Spoons", "Forks", "Straws", "Register", "Toast", "Syrup", "Bell", "Waffles"]},
+   {"place": "The kitchen", "missing": "Recipe box",
+    "words": ["Griddle", "Spatula", "Fryer", "Grill", "Bacon", "Eggs", "Hash brown", "Pancakes", "Sausages", "Ladle", "Tickets", "Fridge", "Toaster", "Burgers", "Onions", "Pickles", "Aprons", "Hairnet", "Dish rack", "Mop"]},
+   {"place": "The booths", "missing": "Jukebox",
+    "words": ["Neon sign", "Windows", "Blinds", "Milkshakes", "Sundaes", "Records", "Quarters", "Placemats", "Crayons", "Highchair", "Coat hooks", "Telephone", "Truckers", "Headlights", "Parking", "Moon", "Clock", "Lamps", "Curtains", "Songs"]}
+  ],
+  "ending": "Mack had lost Darlene's life savings betting on horses, and he laughed about it. At the counter she swapped his sugar jar for one she had filled at home, sugar and poison, knowing he took four spoons in every cup. In the kitchen she hid the little bottle in Mack's own recipe box, behind the card for meatloaf. When the police came, she played his favorite song on the jukebox in the booths and cried louder than anyone. Hap found the bottle when he looked up the meatloaf."
+ },
+ "2026-12-24": {
+  "theme": "Christmas Eve",
+  "title": "The night before Christmas",
+  "story": "On Christmas Eve, old Augustus Hartwell gathered his family at Hartwell Manor to read The Night Before Christmas aloud, as he did every year. Before midnight he was dead in his study. Eight people were in the house.",
+  "suspects": [
+   {"name": "Beatrice", "role": "his daughter"},
+   {"name": "Crispin", "role": "his grandson"},
+   {"name": "Dorothy", "role": "the housekeeper"},
+   {"name": "Edmund", "role": "his son"},
+   {"name": "Felicity", "role": "Edmund's wife"},
+   {"name": "Godfrey", "role": "the butler"},
+   {"name": "Hettie", "role": "the cook"},
+   {"name": "Ivo", "role": "a family friend"}
+  ],
+  "culprit": "Godfrey",
+  "chapters": [
+   {"place": "The parlor", "missing": "Cookies",
+    "words": ["Tree", "Tinsel", "Angel", "Candles", "Presents", "Garland", "Piano", "Sofa", "Hearth", "Rug", "Ribbons", "Bells", "Stars", "Wreath", "Milk", "Drums", "Mantel", "Clock", "Holly", "Carrots"]},
+   {"place": "The study", "missing": "Stocking",
+    "words": ["Desk", "Ledger", "Inkwell", "Quill", "Letters", "Safe", "Globe", "Portrait", "Armchair", "Brandy", "Cigars", "Bookshelf", "Lamp", "Fireplace", "Poker", "Will", "Envelope", "Glasses", "Blotter", "Wax seal"]},
+   {"place": "The back stairs", "missing": "Dumbwaiter",
+    "words": ["Steps", "Handrail", "Bellpull", "Lantern", "Laundry", "Coal bin", "Trays", "Mop", "Bucket", "Brooms", "Pantry", "Larder", "Keyring", "Wine rack", "Back door", "Boot room", "Cellar", "Stools", "Sacks", "Hat pegs"]}
+  ],
+  "ending": "After forty years Augustus had told Godfrey he would be dismissed in the new year, without the cottage he had always promised him. In the parlor Godfrey set out a plate of cookies for Santa, with one special cookie for the master, who always took the first. In the study he hid the rest of the poison in the toe of the old man's own stocking, hung by the fire. When Augustus was dead, Godfrey sent the plate down to the kitchen in the dumbwaiter on the back stairs. Hettie found one cookie with a single bite gone and a smell of bitter almonds."
+ },
+ "2026-12-25": {
+  "theme": "Christmas morning",
+  "title": "Unwrapped",
+  "story": "Every Christmas morning, grumpy Uncle Rufus skated alone on the farm pond before breakfast. This year the family found a dark hole in the ice, and Uncle Rufus beneath it. Eight people were staying at the farm.",
+  "suspects": [
+   {"name": "Avery", "role": "his niece"},
+   {"name": "Blake", "role": "his nephew"},
+   {"name": "Clayton", "role": "his son-in-law"},
+   {"name": "Daisy", "role": "his granddaughter"},
+   {"name": "Eben", "role": "the farmhand"},
+   {"name": "Gilda", "role": "his sister"},
+   {"name": "Mona", "role": "his daughter"},
+   {"name": "Winnie", "role": "the neighbor"}
+  ],
+  "culprit": "Clayton",
+  "chapters": [
+   {"place": "The living room", "missing": "Skates",
+    "words": ["Presents", "Tinsel", "Ribbons", "Bows", "Tree", "Candy", "Cocoa", "Paper", "Gift tags", "Sweaters", "Slippers", "Train set", "Doll", "Puzzle", "Books", "Teddy", "Robe", "Scarf", "Angel", "Lights"]},
+   {"place": "The barn", "missing": "Ice saw",
+    "words": ["Hay", "Horses", "Cows", "Goats", "Lantern", "Pitchfork", "Saddle", "Bridle", "Trough", "Ladder", "Sleigh", "Feed", "Buckets", "Rope", "Tractor", "Rake", "Bales", "Oats", "Hens", "Milk pail"]},
+   {"place": "The pond", "missing": "Snow shovel",
+    "words": ["Ice", "Cattails", "Reeds", "Willow", "Bench", "Dock", "Rowboat", "Footprints", "Snowbank", "Ducks", "Geese", "Frost", "Fence", "Sled", "Sticks", "Bonfire", "Cracks", "Rocks", "Birch", "Muskrat"]}
+  ],
+  "ending": "Uncle Rufus had found out that Clayton had sold half of the farm's land behind his back. Clayton gave him a new pair of skates and made sure he unwrapped them first, at dawn. In the night Clayton had taken the old ice saw from the barn and cut a thin square in the ice where Rufus always skated, then hidden the cut under fresh snow with the snow shovel from the pond. Eben found the shovel by the dock with ice still frozen to the blade."
+ },
+ "2026-12-26": {
+  "theme": "Returns line",
+  "title": "No receipt",
+  "story": "The day after Christmas, the returns line at Kessler's Hardware reached the door. By noon old Mr. Kessler was dead in the back room under a fallen shelf. Eight people were in the store.",
+  "suspects": [
+   {"name": "Alvin", "role": "his son"},
+   {"name": "Corky", "role": "a clerk"},
+   {"name": "Ellen", "role": "the bookkeeper"},
+   {"name": "Lorna", "role": "a customer"},
+   {"name": "Merle", "role": "the store manager"},
+   {"name": "Ned", "role": "the delivery boy"},
+   {"name": "Olga", "role": "his wife"},
+   {"name": "Vern", "role": "a builder"}
+  ],
+  "culprit": "Merle",
+  "chapters": [
+   {"place": "The front counter", "missing": "Receipt",
+    "words": ["Register", "Keys", "Nails", "Screws", "Bolts", "Washers", "Hinges", "Locks", "Tape", "Glue", "Fuses", "Bulbs", "Gloves", "Hooks", "Twine", "Rope", "Chains", "Bell", "Calendar", "Tags"]},
+   {"place": "The paint counter", "missing": "Paint can",
+    "words": ["Brushes", "Rollers", "Trays", "Stirrers", "Swatches", "Thinner", "Primer", "Varnish", "Stain", "Putty", "Sandpaper", "Shaker", "Lids", "Rags", "Buckets", "Ladder", "Tints", "Spatula", "Aprons", "Colors"]},
+   {"place": "The back room", "missing": "Drop cloth",
+    "words": ["Shelves", "Crates", "Cartons", "Lumber", "Pipes", "Faucets", "Lawnmower", "Snowblower", "Ladders", "Hand truck", "Rakes", "Shovels", "Hoses", "Sawdust", "Invoices", "Clipboard", "Heater", "Safe", "Workbench", "Rock salt"]}
+  ],
+  "ending": "For two years Merle had been giving cash refunds to friends who returned things they had never bought, and old Mr. Kessler had finally noticed. At the front counter Merle tore up the one receipt that proved it. In the back room he pushed the heavy shelf over on the old man and threw a drop cloth over the mess, as if it had fallen in the night. But a paint can from the paint counter had burst in the fall, and Corky saw the same blue on the sole of Merle's boot."
+ },
+ "2026-12-27": {
+  "theme": "Chess club",
+  "title": "Checkmate",
+  "story": "In the final game of the Bishop Street Chess Club winter tournament, grandmaster Leopold Kraus said checkmate, smiled and fell forward onto the board. Eight players were in the hall.",
+  "suspects": [
+   {"name": "Anatole", "role": "his opponent"},
+   {"name": "Bela", "role": "the club secretary"},
+   {"name": "Cosmo", "role": "his student"},
+   {"name": "Dov", "role": "the arbiter"},
+   {"name": "Esther", "role": "his wife"},
+   {"name": "Franz", "role": "an old rival"},
+   {"name": "Gisela", "role": "the tea lady"},
+   {"name": "Hans", "role": "the club president"}
+  ],
+  "culprit": "Cosmo",
+  "chapters": [
+   {"place": "The tournament hall", "missing": "Pencil",
+    "words": ["Clocks", "Kings", "Queens", "Rooks", "Knights", "Bishops", "Pawns", "Tables", "Chairs", "Scores", "Notebook", "Water", "Glasses", "Flags", "Banner", "Lamps", "Arbiter", "Bell", "Silence", "Boards"]},
+   {"place": "The club room", "missing": "Sharpener",
+    "words": ["Armchairs", "Fireplace", "Portraits", "Books", "Magazines", "Coffee", "Teacups", "Biscuits", "Ashtray", "Rug", "Piano", "Posters", "Lamp", "Clock", "Windows", "Curtains", "Radiator", "Chessmen", "Pipe", "Sofa"]},
+   {"place": "The coat room", "missing": "Fedora",
+    "words": ["Overcoats", "Scarves", "Gloves", "Umbrellas", "Galoshes", "Hangers", "Hooks", "Canes", "Bowler", "Berets", "Earmuffs", "Mittens", "Raincoats", "Boots", "Mirror", "Shoehorn", "Brush", "Briefcase", "Newspaper", "Coat stand"]}
+  ],
+  "ending": "Leopold was about to publish a book of chess openings that were all Cosmo's work, under his own name. Everyone knew that Leopold chewed the end of his pencil while he thought. In the tournament hall Cosmo gave him a fresh pencil, its end dipped in poison. In the club room he hid the little bottle in the box of the old pencil sharpener, and in the coat room he tucked the pencil into the band of his own fedora. Gisela found it when she brushed the snow off his hat."
+ },
+ "2026-12-28": {
+  "theme": "Toy museum",
+  "title": "The Christmas exhibition",
+  "story": "Dr. Rupert Lowe, curator of the Ashford Toy Museum, was found dead in the vault the night before his famous Christmas exhibition opened. The museum's most precious toy was gone. Eight people had been in the museum after closing.",
+  "suspects": [
+   {"name": "Archer", "role": "a collector"},
+   {"name": "Blanche", "role": "the assistant curator"},
+   {"name": "Cecily", "role": "the gift shop manager"},
+   {"name": "Dexter", "role": "the night guard"},
+   {"name": "Emory", "role": "a restorer"},
+   {"name": "Florence", "role": "a donor"},
+   {"name": "Grant", "role": "the museum director"},
+   {"name": "Hilary", "role": "an art student"}
+  ],
+  "culprit": "Hilary",
+  "chapters": [
+   {"place": "The gift shop", "missing": "Gift bag",
+    "words": ["Postcard", "Puzzles", "Magnets", "Posters", "Bookmark", "Teddies", "Marbles", "Kites", "Pens", "Mugs", "Calendar", "Totes", "Pencils", "Erasers", "Stickers", "Keychain", "Tin toys", "Crayons", "Yo-yos", "Register"]},
+   {"place": "The vault", "missing": "Snow globe",
+    "words": ["Safe", "Shelves", "Velvet", "Gloves", "Ledger", "Dolls", "Music box", "Soldiers", "Train set", "Puppets", "Teddy bear", "Lock", "Alarm", "Labels", "Tissue", "Crates", "Magnifier", "Catalog", "Keys", "Dollhouse"]},
+   {"place": "The courtyard", "missing": "Fountain",
+    "words": ["Statues", "Benches", "Lampposts", "Cobbles", "Snowman", "Pigeons", "Ivy", "Archway", "Gate", "Wreath", "Flowerbeds", "Sundial", "Holly", "Bicycle", "Fir tree", "Lanterns", "Icicles", "Bell tower", "Gargoyle", "Steps"]}
+  ],
+  "ending": "The antique snow globe had been Hilary's grandmother's gift to the museum, on the promise that it would never be sold, and Rupert had just sold it to Archer. Hilary hid in the gift shop until closing and carried an empty gift bag into the vault. When Rupert caught her taking the snow globe, she pushed him, and he struck his head on the safe. She ran out and dropped the bag into the frozen fountain in the courtyard, meaning to come back for it in spring. Dexter saw the snow falling inside the ice."
+ },
+ "2026-12-29": {
+  "theme": "Winter cabin",
+  "title": "Cabin fever",
+  "story": "Eight old friends spent the week after Christmas in a log cabin on Moose Lake, paid for by their rich friend Trent Barlow. On the third snowy night, Trent was found dead at the foot of the loft ladder.",
+  "suspects": [
+   {"name": "Alec", "role": "his best friend"},
+   {"name": "Brooke", "role": "his ex-girlfriend"},
+   {"name": "Cal", "role": "a lawyer"},
+   {"name": "Dana", "role": "a nurse"},
+   {"name": "Emmy", "role": "a photographer"},
+   {"name": "Jonah", "role": "the cabin owner"},
+   {"name": "Kendra", "role": "his business partner"},
+   {"name": "Wes", "role": "a ski bum"}
+  ],
+  "culprit": "Kendra",
+  "chapters": [
+   {"place": "The kitchen", "missing": "Syrup",
+    "words": ["Pancakes", "Waffles", "Bacon", "Coffee", "Eggs", "Butter", "Toast", "Kettle", "Griddle", "Fridge", "Mugs", "Spatula", "Oatmeal", "Jam", "Toaster", "Dishes", "Sink", "Cocoa", "Bagels", "Honey"]},
+   {"place": "The loft", "missing": "Backpack",
+    "words": ["Bunk beds", "Quilts", "Pillows", "Ladder", "Skylight", "Lamp", "Books", "Games", "Guitar", "Blankets", "Duffel", "Torch", "Slippers", "Pajamas", "Sweaters", "Alarm", "Cards", "Puzzle", "Telescope", "Rafters"]},
+   {"place": "The mud room", "missing": "Snowshoes",
+    "words": ["Boots", "Parkas", "Mittens", "Hats", "Scarves", "Skis", "Poles", "Sled", "Ice skates", "Firewood", "Axe", "Shovel", "Bench", "Hooks", "Doormat", "Rain gear", "Fishing rod", "Lantern", "Broom", "Tackle box"]}
+  ],
+  "ending": "Trent was about to sell the company Kendra had built with him and leave her with nothing. At breakfast in the kitchen she mixed sleeping powder into the maple syrup on his pancakes. When he climbed to the loft for a nap, she had left his heavy backpack on the top rung, and he fell. Then she walked out to the lake and back in his snowshoes from the mud room, so it would look as if he had gone out alone. Wes noticed the snowshoe tracks were far too light for a man of Trent's size."
+ },
+ "2026-12-30": {
+  "theme": "Clock tower",
+  "title": "Thirteen chimes",
+  "story": "At midnight the clock on the town hall tower struck thirteen times. In the morning the old clock keeper, Barnabas Hollow, was found dead in the clock room beneath the great bell. Eight people had keys to the town hall.",
+  "suspects": [
+   {"name": "Ansel", "role": "his apprentice"},
+   {"name": "Bettina", "role": "the town clerk"},
+   {"name": "Corbin", "role": "the town treasurer"},
+   {"name": "Dorcas", "role": "his sister"},
+   {"name": "Elias", "role": "the bell ringer"},
+   {"name": "Fenwick", "role": "a councilman"},
+   {"name": "Gwen", "role": "a schoolteacher"},
+   {"name": "Horatio", "role": "the jeweler"}
+  ],
+  "culprit": "Corbin",
+  "chapters": [
+   {"place": "The clerk's office", "missing": "Mint tin",
+    "words": ["Ledgers", "Stamps", "Ink", "Files", "Forms", "Desk", "Lamp", "Keys", "Seals", "Calendar", "Maps", "Pens", "Folders", "Paper", "Envelope", "Archive", "Records", "Licenses", "Deeds", "Bell"]},
+   {"place": "The town square", "missing": "Bandstand",
+    "words": ["Statue", "Benches", "Lampposts", "Fir tree", "Lights", "Snow", "Carolers", "Market", "Stalls", "Pigeons", "Cobbles", "Church", "Bakery", "Wreaths", "Sleigh", "Banners", "Bunting", "Flagpole", "Mailbox", "Ice rink"]},
+   {"place": "The clock room", "missing": "Count wheel",
+    "words": ["Gears", "Pendulum", "Weights", "Cogs", "Springs", "Hammer", "Chains", "Clock face", "Hands", "Dial", "Oil can", "Ladder", "Winding key", "Escapement", "Ratchet", "Axle", "Pulleys", "Ropes", "Beams", "Lantern"]}
+  ],
+  "ending": "Barnabas had found out that Corbin, the town treasurer, had spent the money meant for the clock's repair. In the clerk's office Corbin filled the old man's mint tin with poisoned mints, knowing he took one every hour. That night he waited on the bandstand in the town square until the tower window went dark. Then he climbed up and filed a notch in the count wheel in the clock room, so the clock would strike thirteen and the town would think the old man had lost his mind. Ansel saw the fresh brass filings on the floor."
+ },
+ "2026-12-31": {
+  "theme": "New Year's Eve gala",
+  "title": "Auld lang syne",
+  "story": "At the Grand Hotel's New Year's Eve gala, film star Vivienne Sterling raised her glass at the stroke of midnight, sang the first line of Auld Lang Syne and fell to the ballroom floor. Eight guests had been at her table.",
+  "suspects": [
+   {"name": "Alton", "role": "her husband"},
+   {"name": "Blair", "role": "a rival actress"},
+   {"name": "Chaz", "role": "the band leader"},
+   {"name": "Mimi", "role": "her maid"},
+   {"name": "Nigel", "role": "her agent"},
+   {"name": "Odile", "role": "the hotel owner"},
+   {"name": "Pierce", "role": "her co-star"},
+   {"name": "Ramona", "role": "a gossip columnist"}
+  ],
+  "culprit": "Pierce",
+  "chapters": [
+   {"place": "The coat check", "missing": "Top hat",
+    "words": ["Fur coat", "Capes", "Scarves", "Gloves", "Shawls", "Canes", "Hangers", "Tickets", "Umbrella", "Galoshes", "Muffs", "Mirror", "Counter", "Bowler", "Purses", "Feathers", "Velvet", "Wraps", "Coins", "Bell"]},
+   {"place": "The party table", "missing": "Party horn",
+    "words": ["Champagne", "Caviar", "Canapes", "Glasses", "Napkins", "Candles", "Streamers", "Balloons", "Rattles", "Masks", "Crackers", "Cake", "Cherries", "Truffles", "Place card", "Silver", "Bucket", "Ice", "Clock", "Roses"]},
+   {"place": "The ballroom", "missing": "Confetti",
+    "words": ["Chandelier", "Orchestra", "Dance floor", "Piano", "Saxophone", "Trumpets", "Drums", "Mirrors", "Curtains", "Balcony", "Spotlight", "Tuxedo", "Gowns", "Pearls", "Diamonds", "Waltz", "Tango", "Midnight", "Fireworks", "Columns"]}
+  ],
+  "ending": "Vivienne's memoir, out in January, would tell the world that Pierce's famous war story was a lie. At the coat check he hid a tiny bottle in the band of his top hat. At the party table he blew his party horn so that everyone looked away, and poured the poison into her champagne. When the clock struck and the balloons and confetti came down over the ballroom, he dropped the bottle into the deepest drift of confetti by the band. Chaz found it while sweeping up at dawn."
+ }
+}
