@@ -33,7 +33,7 @@ Ogni mattina (05:17 ora italiana d'inverno, con un secondo giro di riserva alle 
 
 1. genera i casi che mancano dai temi (`tools/casi.py`);
 2. ricostruisce `site/` con i casi fino a domani (`tools/build.py`);
-3. salva tutto nel repository: Cloudflare Pages vede il commit e mette online `site/`;
+3. salva tutto nel repository: Cloudflare vede il commit e mette online `site/`;
 4. controlla che restino almeno 7 casi pronti. Se no, l'azione fallisce e GitHub manda una mail:
    è il segnale che bisogna scrivere i temi del mese dopo.
 
@@ -63,17 +63,16 @@ python3 -m http.server 8000 -d site
 Poi aprire http://localhost:8000. Prima di fare commit, ricostruire normalmente con `python3 tools/build.py`
 (senza `--fino`), altrimenti finiscono online casi futuri.
 
-## Cloudflare Pages (una volta sola)
+## Cloudflare (fatto il 28/11/2026)
 
-1. Cloudflare → **Workers & Pages** → **Create** → **Pages** → **Connect to Git** → questo repository.
-2. Branch `main`, Framework preset **None**, Build command **vuoto**, Build output directory **`site`**.
-3. Dopo il primo deploy: **Custom domains** → `puzzlevictim.com` e `www.puzzlevictim.com`.
-4. **Rules** → **Redirect Rules** → modello *Redirect from WWW to root* (www → puzzlevictim.com).
-5. Nel progetto Pages: **Metrics** → **Web Analytics** → attiva (statistiche senza cookie).
-6. **Email Routing** del dominio: `hello@puzzlevictim.com` inoltrata alla casella personale (è l'indirizzo
-   scritto nella pagina Privacy).
-7. Google Search Console: proprietà di tipo dominio `puzzlevictim.com`, verifica tramite Cloudflare, poi
-   **Sitemaps** → `https://puzzlevictim.com/sitemap.xml`.
+Il sito gira come **Cloudflare Worker con file statici** (`wrangler.jsonc`): Workers & Pages → progetto
+`puzzlevictim-site`, collegato a questo repository, Build command vuoto, Deploy command `npx wrangler deploy`.
+Ogni commit su `main` (anche quello automatico di ogni mattina) viene messo online da solo.
+Domini: `puzzlevictim.com` e `www.puzzlevictim.com`, con Redirect Rule "Redirect from WWW to root" (301).
+Gli indirizzi di prova `*.workers.dev` sono spenti (`workers_dev: false`).
+
+Ancora da fare: Web Analytics (senza cookie), Email Routing per `hello@puzzlevictim.com`, Google Search Console
+(proprietà dominio + sitemap `https://puzzlevictim.com/sitemap.xml`).
 
 ## SEO
 
