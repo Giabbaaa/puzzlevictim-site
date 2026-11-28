@@ -71,8 +71,8 @@ Ogni commit su `main` (anche quello automatico di ogni mattina) viene messo onli
 Domini: `puzzlevictim.com` e `www.puzzlevictim.com`, con Redirect Rule "Redirect from WWW to root" (301).
 Gli indirizzi di prova `*.workers.dev` sono spenti (`workers_dev: false`).
 
-Ancora da fare: Web Analytics (senza cookie), Email Routing per `hello@puzzlevictim.com`, Google Search Console
-(proprietà dominio + sitemap `https://puzzlevictim.com/sitemap.xml`).
+Fatti anche: Web Analytics (senza cookie), Email Routing `hello@puzzlevictim.com` (inoltro provato), Google Search
+Console (proprietà dominio + sitemap `https://puzzlevictim.com/sitemap.xml`).
 
 ## SEO
 
