@@ -1,0 +1,753 @@
+{
+ "date": "2027-01-31",
+ "number": 78,
+ "theme": "Seed catalog office",
+ "title": "Spring promise",
+ "story": "On the last day of January, the owner of Bloomfield Seeds, Opal Winters, was found dead among stacks of seed catalogs. Spring orders were due. Eight people worked in the office.",
+ "suspects": [
+  {
+   "name": "Alwin",
+   "role": "the clerk"
+  },
+  {
+   "name": "Bryn",
+   "role": "a grower"
+  },
+  {
+   "name": "Cato",
+   "role": "a printer"
+  },
+  {
+   "name": "Dulcie",
+   "role": "a designer"
+  },
+  {
+   "name": "Ewart",
+   "role": "a packer"
+  },
+  {
+   "name": "Fenn",
+   "role": "a driver"
+  },
+  {
+   "name": "Gilda",
+   "role": "the accountant"
+  },
+  {
+   "name": "Heron",
+   "role": "an investor"
+  }
+ ],
+ "culprit": "Heron",
+ "ending": "Opal had discovered that Heron's investment was a scheme to buy the company cheaply and sell its land. He took a packet of seeds from the packing floor, laced it with poison, left his proof sheet in the print room and planted a seedling in the greenhouse to look innocent. Bryn recognized the odd seeds.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The packing floor",
+   "grid": [
+    "GTSHENAM",
+    "LSCCEHAS",
+    "OCTROLLS",
+    "VAWAAOFI",
+    "ELIVMTPE",
+    "SENLEPES",
+    "TSETERSS",
+    "PACKETSS"
+   ],
+   "words": [
+    {
+     "w": "Crates",
+     "k": "CRATES",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 0,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Packets",
+     "k": "PACKETS",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Rolls",
+     "k": "ROLLS",
+     "r": 2,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Scales",
+     "k": "SCALES",
+     "r": 1,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Scoops",
+     "k": "SCOOPS",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Seeds",
+     "k": "SEEDS",
+     "missing": true
+    },
+    {
+     "w": "Stamps",
+     "k": "STAMPS",
+     "r": 1,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Twine",
+     "k": "TWINE",
+     "r": 2,
+     "c": 2,
+     "d": "S"
+    }
+   ],
+   "missing": "Seeds",
+   "message": "THE NAME HAS FIVE LETTERS",
+   "clue": {
+    "key": "len:5",
+    "text": "The name has 5 letters."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The print room",
+   "grid": [
+    "WRITPETHI",
+    "EDGESASDS",
+    "OWNDRTGRH",
+    "EFLNAAEEM",
+    "EOENDVCSS",
+    "FNWIOTHKA",
+    "STACKSCOS",
+    "NSROLOCSO",
+    "NANPAPERT"
+   ],
+   "words": [
+    {
+     "w": "Colors",
+     "k": "COLORS",
+     "r": 7,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Covers",
+     "k": "COVERS",
+     "r": 6,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Edges",
+     "k": "EDGES",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Folds",
+     "k": "FOLDS",
+     "r": 5,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Fonts",
+     "k": "FONTS",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Pages",
+     "k": "PAGES",
+     "r": 0,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Paper",
+     "k": "PAPER",
+     "r": 8,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Proof",
+     "k": "PROOF",
+     "missing": true
+    },
+    {
+     "w": "Racks",
+     "k": "RACKS",
+     "r": 2,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Stacks",
+     "k": "STACKS",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    }
+   ],
+   "missing": "Proof",
+   "message": "WRITE THIS DOWN THE NAME ENDS WITH A CONSONANT",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The greenhouse",
+   "grid": [
+    "WRITSETSHI",
+    "WATERTSEDG",
+    "MISTORWVLN",
+    "ROOTSATASH",
+    "HENTAYSEPM",
+    "ESNTASRLMT",
+    "SEVLEHSSAW",
+    "VNSMETSILT",
+    "HAASPROUTS",
+    "CONFSONANT"
+   ],
+   "words": [
+    {
+     "w": "Fans",
+     "k": "FANS",
+     "r": 9,
+     "c": 3,
+     "d": "NW"
+    },
+    {
+     "w": "Glass",
+     "k": "GLASS",
+     "r": 1,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Hoses",
+     "k": "HOSES",
+     "r": 4,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Lamps",
+     "k": "LAMPS",
+     "r": 7,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Leaves",
+     "k": "LEAVES",
+     "r": 5,
+     "c": 7,
+     "d": "N"
+    },
+    {
+     "w": "Mist",
+     "k": "MIST",
+     "r": 2,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Roots",
+     "k": "ROOTS",
+     "r": 3,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Seedling",
+     "k": "SEEDLING",
+     "missing": true
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 6,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Sprouts",
+     "k": "SPROUTS",
+     "r": 8,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Stems",
+     "k": "STEMS",
+     "r": 7,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Trays",
+     "k": "TRAYS",
+     "r": 1,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Vents",
+     "k": "VENTS",
+     "r": 7,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Water",
+     "k": "WATER",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    }
+   ],
+   "missing": "Seedling",
+   "message": "WRITE THIS DOWN THE NAME STARTS WITH A CONSONANT",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

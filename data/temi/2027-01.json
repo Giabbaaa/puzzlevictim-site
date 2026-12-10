@@ -1,0 +1,3724 @@
+{
+  "2027-01-01": {
+    "theme": "Parade float barn",
+    "title": "Paper roses",
+    "story": "On New Year's morning, Walt Brandt, the man who built the town's parade floats, was found in the float barn with a paper rose in his hand. The parade was due to start in two hours. Eight people had worked through the night.",
+    "suspects": [
+      {
+        "name": "Ada",
+        "role": "his assistant"
+      },
+      {
+        "name": "Boyd",
+        "role": "the parade marshal"
+      },
+      {
+        "name": "Cora",
+        "role": "a rival float maker"
+      },
+      {
+        "name": "Dale",
+        "role": "the band leader"
+      },
+      {
+        "name": "Edith",
+        "role": "his sister"
+      },
+      {
+        "name": "Fritz",
+        "role": "the forklift driver"
+      },
+      {
+        "name": "Gwen",
+        "role": "the mayor's aide"
+      },
+      {
+        "name": "Hank",
+        "role": "the paint supplier"
+      }
+    ],
+    "culprit": "Edith",
+    "chapters": [
+      {
+        "place": "The workshop table",
+        "missing": "Stencil",
+        "words": [
+          "Glitter",
+          "Tissue",
+          "Wire",
+          "Paint",
+          "Brushes",
+          "Scissors",
+          "Tape",
+          "Staples",
+          "Ribbon",
+          "Feathers",
+          "Sequins",
+          "Foam",
+          "Balloons",
+          "Stickers",
+          "Pencils",
+          "Rulers",
+          "Sponge",
+          "Confetti",
+          "Chalk"
+        ]
+      },
+      {
+        "place": "The paint corner",
+        "missing": "Solvent",
+        "words": [
+          "Buckets",
+          "Rollers",
+          "Drop cloth",
+          "Primer",
+          "Varnish",
+          "Lacquer",
+          "Gloves",
+          "Rags",
+          "Funnel",
+          "Ladder",
+          "Masks",
+          "Stirrers",
+          "Cans",
+          "Lids",
+          "Trays",
+          "Overalls",
+          "Thinner",
+          "Palette",
+          "Easel",
+          "Hammer"
+        ]
+      },
+      {
+        "place": "The hayloft",
+        "missing": "Tuba case",
+        "words": [
+          "Straw",
+          "Pitchfork",
+          "Rafters",
+          "Pulley",
+          "Lantern",
+          "Ropes",
+          "Sacks",
+          "Cobwebs",
+          "Owls",
+          "Beams",
+          "Trapdoor",
+          "Ladders",
+          "Hooks",
+          "Bales",
+          "Dust",
+          "Sparrows",
+          "Shutters",
+          "Feed bins",
+          "Oats"
+        ]
+      }
+    ],
+    "ending": "Walt had refused to sell the barn that Edith's husband wanted for a car lot. At the workshop table she cut a stencil of Walt's own handwriting, then stirred solvent from the paint corner into his coffee flask. She hid the flask in the old tuba case up in the hayloft, where Dale found it while looking for a spare mouthpiece."
+  },
+  "2027-01-02": {
+    "theme": "Polar bear plunge",
+    "title": "Cold water",
+    "story": "Every January 2nd the Lakeside Polar Bear Club holds its plunge. This year Captain Gus Orlov, who had led it for thirty years, was pulled from the lake and found to be beyond help. Eight people had been standing on the dock.",
+    "suspects": [
+      {
+        "name": "Aldo",
+        "role": "the lifeguard"
+      },
+      {
+        "name": "Brynn",
+        "role": "a rookie swimmer"
+      },
+      {
+        "name": "Cyrus",
+        "role": "the club treasurer"
+      },
+      {
+        "name": "Dena",
+        "role": "the photographer"
+      },
+      {
+        "name": "Earl",
+        "role": "an old swimmer"
+      },
+      {
+        "name": "Fern",
+        "role": "the cocoa seller"
+      },
+      {
+        "name": "Glenn",
+        "role": "the radio host"
+      },
+      {
+        "name": "Hilda",
+        "role": "his niece"
+      }
+    ],
+    "culprit": "Cyrus",
+    "chapters": [
+      {
+        "place": "The dock",
+        "missing": "Whistle",
+        "words": [
+          "Towels",
+          "Robes",
+          "Slippers",
+          "Flags",
+          "Cones",
+          "Banners",
+          "Buckets",
+          "Cameras",
+          "Thermos",
+          "Blankets",
+          "Mittens",
+          "Scarves",
+          "Boots",
+          "Ropes",
+          "Ladder",
+          "Planks",
+          "Pilings",
+          "Gulls",
+          "Starter"
+        ]
+      },
+      {
+        "place": "The changing tent",
+        "missing": "Ledger",
+        "words": [
+          "Zippers",
+          "Hangers",
+          "Benches",
+          "Mats",
+          "Lockers",
+          "Shampoo",
+          "Combs",
+          "Hats",
+          "Socks",
+          "Flasks",
+          "Goggles",
+          "Trunks",
+          "Sweaters",
+          "Rugs",
+          "Tarp",
+          "Poles",
+          "Pegs",
+          "Rope",
+          "Heater",
+          "Shoes"
+        ]
+      },
+      {
+        "place": "The ice hut",
+        "missing": "Hot sauce",
+        "words": [
+          "Auger",
+          "Bait",
+          "Bucket",
+          "Stool",
+          "Floats",
+          "Tackle",
+          "Hooks",
+          "Sleds",
+          "Perch",
+          "Walleye",
+          "Cooler",
+          "Stove",
+          "Reel",
+          "Lantern",
+          "Cleats",
+          "Chains",
+          "Skis",
+          "Crackers",
+          "Kettle",
+          "Blanket"
+        ]
+      }
+    ],
+    "ending": "Gus had found that Cyrus was taking money from the club treasury, and he had asked to see the ledger after the plunge. Cyrus took the starter's whistle from the dock so no one would call for help in time, then locked the ledger in the changing tent. He hid the empty vial in a bottle of hot sauce in the ice hut, where Fern found it when she went looking for something to warm up the soup."
+  },
+  "2027-01-03": {
+    "theme": "Snowplow depot",
+    "title": "Plow blade",
+    "story": "After the longest storm in twenty years, Foreman Duke Mercer of the county snowplow depot was found at the end of his shift, slumped in the driver's seat of Plow Number Four. Eight people had been at the depot all night.",
+    "suspects": [
+      {
+        "name": "Abby",
+        "role": "the dispatcher"
+      },
+      {
+        "name": "Barry",
+        "role": "a night driver"
+      },
+      {
+        "name": "Clare",
+        "role": "the mechanic"
+      },
+      {
+        "name": "Doyle",
+        "role": "the county clerk"
+      },
+      {
+        "name": "Otis",
+        "role": "the salt supplier"
+      },
+      {
+        "name": "Frieda",
+        "role": "the cook"
+      },
+      {
+        "name": "Garth",
+        "role": "a rival foreman"
+      },
+      {
+        "name": "Hettie",
+        "role": "his daughter"
+      }
+    ],
+    "culprit": "Garth",
+    "chapters": [
+      {
+        "place": "The dispatch office",
+        "missing": "Radio",
+        "words": [
+          "Maps",
+          "Phones",
+          "Pencils",
+          "Schedule",
+          "Coffee",
+          "Logbook",
+          "Stapler",
+          "Calendar",
+          "Desk",
+          "Forms",
+          "Chart",
+          "Stamps",
+          "Binder",
+          "Folders",
+          "Heater",
+          "Kettle",
+          "Siren"
+        ]
+      },
+      {
+        "place": "The salt barn",
+        "missing": "Shovel",
+        "words": [
+          "Salt",
+          "Sand",
+          "Gravel",
+          "Loader",
+          "Pile",
+          "Tarps",
+          "Dust",
+          "Scale",
+          "Gauge",
+          "Cinders",
+          "Brine",
+          "Grit",
+          "Bags",
+          "Chute",
+          "Trucks",
+          "Rafters",
+          "Hoppers",
+          "Dozer",
+          "Conveyor",
+          "Sacks"
+        ]
+      },
+      {
+        "place": "The wash bay",
+        "missing": "Heater",
+        "words": [
+          "Hoses",
+          "Brushes",
+          "Soap",
+          "Drain",
+          "Bucket",
+          "Squeegee",
+          "Sponge",
+          "Foam",
+          "Rinse",
+          "Towels",
+          "Wax",
+          "Wheels",
+          "Chains",
+          "Fenders",
+          "Floor",
+          "Sprayer",
+          "Pump",
+          "Valve",
+          "Tires",
+          "Mirror"
+        ]
+      }
+    ],
+    "ending": "Garth had wanted Duke's job for ten years and knew Duke was about to be given the new depot. In the dispatch office he turned off the radio so Duke's last call for help went nowhere. He then carried the heater from the wash bay into Plow Number Four and closed the doors tight. The salt shovel Hettie found leaning against the cab had Garth's name scratched on the handle."
+  },
+  "2027-01-04": {
+    "theme": "Curling club",
+    "title": "Last stone",
+    "story": "The Maple Leaf Curling Rink was holding its season final when Skip Ruth Halloran, who had won the title six times, was found in the warm room after her last stone. Eight people had been at the rink that evening.",
+    "suspects": [
+      {
+        "name": "Ames",
+        "role": "the ice maker"
+      },
+      {
+        "name": "Bess",
+        "role": "her vice skip"
+      },
+      {
+        "name": "Colin",
+        "role": "a young curler"
+      },
+      {
+        "name": "Dilys",
+        "role": "the club secretary"
+      },
+      {
+        "name": "Eben",
+        "role": "a rival skip"
+      },
+      {
+        "name": "Flora",
+        "role": "the scorekeeper"
+      },
+      {
+        "name": "Gabe",
+        "role": "the bartender"
+      },
+      {
+        "name": "Hugh",
+        "role": "her husband"
+      }
+    ],
+    "culprit": "Dilys",
+    "chapters": [
+      {
+        "place": "The ice sheet",
+        "missing": "Stone",
+        "words": [
+          "Brooms",
+          "Sliders",
+          "Hacks",
+          "Rings",
+          "Button",
+          "Hogline",
+          "Pebbles",
+          "Frost",
+          "Banners",
+          "Sweepers",
+          "Skips",
+          "Handle",
+          "Granite",
+          "Gripper",
+          "Lanes",
+          "Sheet",
+          "Houses",
+          "Chalk",
+          "Pads"
+        ]
+      },
+      {
+        "place": "The warm room",
+        "missing": "Thermos",
+        "words": [
+          "Benches",
+          "Chairs",
+          "Windows",
+          "Heater",
+          "Mugs",
+          "Cocoa",
+          "Chili",
+          "Coats",
+          "Toques",
+          "Photos",
+          "Plaques",
+          "Fireplace",
+          "Clock",
+          "Radiator",
+          "Table",
+          "Cups",
+          "Napkins",
+          "Trays",
+          "Lamps",
+          "Curtains"
+        ]
+      },
+      {
+        "place": "The equipment shed",
+        "missing": "Broom bag",
+        "words": [
+          "Brooms",
+          "Shelves",
+          "Hoses",
+          "Pebbler",
+          "Cart",
+          "Paint",
+          "Nozzle",
+          "Bucket",
+          "Tarps",
+          "Ladder",
+          "Pumps",
+          "Gloves",
+          "Boots",
+          "Rags",
+          "Locker",
+          "Lamps",
+          "Hooks",
+          "Sweepers",
+          "Dolly"
+        ]
+      }
+    ],
+    "ending": "Ruth had found out that Dilys was selling the club's old trophies and keeping the money. Dilys slipped a sleeping powder into Ruth's thermos in the warm room, and Ruth, who always kept her last stone for luck, was gone before anyone realized the lights had been left on over the ice. Dilys threw the thermos into a broom bag in the equipment shed, where Colin found it on Monday while looking for a pebbler."
+  },
+  "2027-01-05": {
+    "theme": "Ice sculpture festival",
+    "title": "Melting alibi",
+    "story": "At the Frostfield Ice Sculpture Festival the judge, Madame Ingrid Voss, was found beside the grand prize sculpture, a swan carved from a single block of ice. Eight sculptors and helpers had been working nearby.",
+    "suspects": [
+      {
+        "name": "Alva",
+        "role": "the festival organizer"
+      },
+      {
+        "name": "Bram",
+        "role": "a sculptor"
+      },
+      {
+        "name": "Cleo",
+        "role": "an apprentice"
+      },
+      {
+        "name": "Dirk",
+        "role": "the ice supplier"
+      },
+      {
+        "name": "Elin",
+        "role": "a rival judge"
+      },
+      {
+        "name": "Floyd",
+        "role": "the security guard"
+      },
+      {
+        "name": "Greta",
+        "role": "a vendor"
+      },
+      {
+        "name": "Hans",
+        "role": "the chainsaw carver"
+      }
+    ],
+    "culprit": "Floyd",
+    "chapters": [
+      {
+        "place": "The carving tent",
+        "missing": "Chisel",
+        "words": [
+          "Blocks",
+          "Saws",
+          "Chips",
+          "Drills",
+          "Goggles",
+          "Aprons",
+          "Gloves",
+          "Frost",
+          "Molds",
+          "Rulers",
+          "Sketches",
+          "Stands",
+          "Tarps",
+          "Lamps",
+          "Heaters",
+          "Pencils",
+          "Shavings",
+          "Stencils",
+          "Planks"
+        ]
+      },
+      {
+        "place": "The judges table",
+        "missing": "Scorecard",
+        "words": [
+          "Ribbons",
+          "Clipboard",
+          "Pencils",
+          "Cups",
+          "Coffee",
+          "Napkins",
+          "Binder",
+          "Tickets",
+          "Badges",
+          "Chairs",
+          "Folders",
+          "Papers",
+          "Medals",
+          "Stamps",
+          "Trays",
+          "Cocoa",
+          "Menus",
+          "Flowers",
+          "Laptop",
+          "Pitcher"
+        ]
+      },
+      {
+        "place": "The cold room",
+        "missing": "Freezer",
+        "words": [
+          "Shelves",
+          "Crates",
+          "Trolley",
+          "Tongs",
+          "Hooks",
+          "Chains",
+          "Sacks",
+          "Gauges",
+          "Fans",
+          "Lights",
+          "Pallets",
+          "Racks",
+          "Barrels",
+          "Doors",
+          "Frost",
+          "Tubs",
+          "Buckets",
+          "Cart",
+          "Hoses",
+          "Steps"
+        ]
+      }
+    ],
+    "ending": "Madame Voss had found that Floyd was selling tickets to the ice storage room to tourists for his own pocket. Floyd followed her to the judges table, took her scorecard so she could not report him and used the chisel from the carving tent. He locked the scorecard in the cold room freezer, where Greta found it a week later when she went to fetch ice for her lemonade."
+  },
+  "2027-01-06": {
+    "theme": "Twelfth Night play",
+    "title": "Epiphany",
+    "story": "On Twelfth Night, the Elmwood Players were rehearsing their winter play when the director, Julian Frost, was found in the prop room. Opening night was the next evening. Eight people had been in the theater.",
+    "suspects": [
+      {
+        "name": "Abe",
+        "role": "the stage manager"
+      },
+      {
+        "name": "Bianca",
+        "role": "the lead actress"
+      },
+      {
+        "name": "Carlo",
+        "role": "a supporting actor"
+      },
+      {
+        "name": "Dolly",
+        "role": "the costume maker"
+      },
+      {
+        "name": "Edmund",
+        "role": "the playwright"
+      },
+      {
+        "name": "Fiona",
+        "role": "the lighting girl"
+      },
+      {
+        "name": "Gil",
+        "role": "the stagehand"
+      },
+      {
+        "name": "Hester",
+        "role": "the prompter"
+      }
+    ],
+    "culprit": "Edmund",
+    "chapters": [
+      {
+        "place": "The stage",
+        "missing": "Curtain",
+        "words": [
+          "Ropes",
+          "Pulleys",
+          "Sandbags",
+          "Boards",
+          "Wings",
+          "Props",
+          "Set",
+          "Floor",
+          "Mark",
+          "Cue",
+          "Script",
+          "Rail",
+          "Flats",
+          "Pedals",
+          "Chairs",
+          "Lamp",
+          "Platform"
+        ]
+      },
+      {
+        "place": "The costume closet",
+        "missing": "Ribbon",
+        "words": [
+          "Hangers",
+          "Hats",
+          "Capes",
+          "Wigs",
+          "Gowns",
+          "Boots",
+          "Gloves",
+          "Masks",
+          "Tunic",
+          "Corset",
+          "Buttons",
+          "Thread",
+          "Sleeves",
+          "Collars",
+          "Belts",
+          "Scarves",
+          "Pockets",
+          "Shawls",
+          "Crowns",
+          "Cuffs"
+        ]
+      },
+      {
+        "place": "The prop room",
+        "missing": "Prop crown",
+        "words": [
+          "Swords",
+          "Goblets",
+          "Candles",
+          "Letters",
+          "Chests",
+          "Clocks",
+          "Banners",
+          "Cloaks",
+          "Lanterns",
+          "Daggers",
+          "Quills",
+          "Maps",
+          "Scrolls",
+          "Trunks",
+          "Vases",
+          "Globes",
+          "Statues",
+          "Harp",
+          "Throne",
+          "Shields"
+        ]
+      }
+    ],
+    "ending": "Julian had told Edmund he would cut the playwright's best scene on opening night. Edmund waited until the stage was empty, dropped the heavy curtain on Julian and tied it with a ribbon from the costume closet to make it look like an accident. He put his marked script inside the prop crown, where Gil found it while setting out the props for the last act."
+  },
+  "2027-01-07": {
+    "theme": "Gym in January",
+    "title": "New year resolutions",
+    "story": "The Iron Peak Gym was packed with New Year's resolutions when its owner, Brock Dalton, was found in the sauna after closing time. Eight people had keys, or had been there late.",
+    "suspects": [
+      {
+        "name": "Anita",
+        "role": "the yoga teacher"
+      },
+      {
+        "name": "Barney",
+        "role": "the personal trainer"
+      },
+      {
+        "name": "Cass",
+        "role": "a new member"
+      },
+      {
+        "name": "Derek",
+        "role": "the juice bar owner"
+      },
+      {
+        "name": "Otis",
+        "role": "the receptionist"
+      },
+      {
+        "name": "Fabio",
+        "role": "a bodybuilder"
+      },
+      {
+        "name": "Gerda",
+        "role": "the cleaner"
+      },
+      {
+        "name": "Hollis",
+        "role": "the landlord"
+      }
+    ],
+    "culprit": "Hollis",
+    "chapters": [
+      {
+        "place": "The front desk",
+        "missing": "Keycard",
+        "words": [
+          "Passes",
+          "Forms",
+          "Phones",
+          "Stamps",
+          "Pens",
+          "Posters",
+          "Mints",
+          "Lanyards",
+          "Badges",
+          "Towels",
+          "Lockers",
+          "Locks",
+          "Receipts",
+          "Flyers",
+          "Cards",
+          "Lobby",
+          "Coupons",
+          "Magnets"
+        ]
+      },
+      {
+        "place": "The juice bar",
+        "missing": "Blender",
+        "words": [
+          "Kale",
+          "Carrots",
+          "Ginger",
+          "Apples",
+          "Oranges",
+          "Straws",
+          "Cups",
+          "Lids",
+          "Mango",
+          "Celery",
+          "Beets",
+          "Protein",
+          "Berries",
+          "Banana",
+          "Ice",
+          "Cocoa",
+          "Honey",
+          "Lemons",
+          "Sugar"
+        ]
+      },
+      {
+        "place": "The sauna",
+        "missing": "Towel rack",
+        "words": [
+          "Benches",
+          "Cedar",
+          "Steam",
+          "Stones",
+          "Ladle",
+          "Heater",
+          "Timer",
+          "Hooks",
+          "Buckets",
+          "Slats",
+          "Robes",
+          "Door",
+          "Floor",
+          "Mats",
+          "Lamp",
+          "Vents",
+          "Planks",
+          "Shelf",
+          "Sandals"
+        ]
+      }
+    ],
+    "ending": "Hollis was about to lose the building's lease to a bigger gym, and Brock had refused to move out. Hollis used a copy of the front desk keycard to get in after hours, switched the juice bar blender into a sauna heater timer and jammed the door with the towel rack. Gerda found the broken lock the next morning when she came to mop."
+  },
+  "2027-01-08": {
+    "theme": "Winter farmers market",
+    "title": "Root cellar",
+    "story": "At the Saturday indoor farmers market, Orchard Row's oldest apple grower, Amos Pickett, was found behind his stall. Eight vendors and shoppers had been near his table.",
+    "suspects": [
+      {
+        "name": "Agatha",
+        "role": "a jam maker"
+      },
+      {
+        "name": "Barton",
+        "role": "a cheese seller"
+      },
+      {
+        "name": "Cecily",
+        "role": "a shopper"
+      },
+      {
+        "name": "Dewey",
+        "role": "a honey seller"
+      },
+      {
+        "name": "Esther",
+        "role": "his rival grower"
+      },
+      {
+        "name": "Felix",
+        "role": "the market manager"
+      },
+      {
+        "name": "Gladys",
+        "role": "a baker"
+      },
+      {
+        "name": "Horace",
+        "role": "his nephew"
+      }
+    ],
+    "culprit": "Gladys",
+    "chapters": [
+      {
+        "place": "The cheese stall",
+        "missing": "Rind",
+        "words": [
+          "Cheddar",
+          "Brie",
+          "Gouda",
+          "Wheels",
+          "Wedges",
+          "Cloths",
+          "Knives",
+          "Boards",
+          "Labels",
+          "Samples",
+          "Crackers",
+          "Olives",
+          "Wax",
+          "Stilton",
+          "Curds",
+          "Whey",
+          "Ricotta",
+          "Swiss",
+          "Cooler"
+        ]
+      },
+      {
+        "place": "The bakery counter",
+        "missing": "Whisk",
+        "words": [
+          "Loaves",
+          "Rolls",
+          "Buns",
+          "Scones",
+          "Muffins",
+          "Flour",
+          "Yeast",
+          "Dough",
+          "Crust",
+          "Apron",
+          "Tongs",
+          "Trays",
+          "Pretzels",
+          "Bagels",
+          "Biscuits",
+          "Pies",
+          "Tarts",
+          "Cakes",
+          "Crumbs",
+          "Cookies"
+        ]
+      },
+      {
+        "place": "The root cellar",
+        "missing": "Cider jug",
+        "words": [
+          "Potatoes",
+          "Turnips",
+          "Carrots",
+          "Beets",
+          "Onions",
+          "Squash",
+          "Barrels",
+          "Baskets",
+          "Shelves",
+          "Straw",
+          "Ropes",
+          "Jars",
+          "Pickles",
+          "Crates",
+          "Sacks",
+          "Shovel",
+          "Lantern",
+          "Apples",
+          "Mice",
+          "Cobwebs"
+        ]
+      }
+    ],
+    "ending": "Amos had told the market manager that Gladys was selling store-bought pies as her own. Gladys followed him from the cheese stall, where she swiped a piece of rind, then used a whisk from the bakery counter. She hid a cider jug with his name on it in the root cellar, where Horace found it two days later."
+  },
+  "2027-01-09": {
+    "theme": "Tax preparation office",
+    "title": "Deductions",
+    "story": "In the busy first weeks of tax season, accountant Leo Marsh was found dead in his locked office above the bakery. His clients were still waiting downstairs. Eight people had been in and out all morning.",
+    "suspects": [
+      {
+        "name": "Alma",
+        "role": "the receptionist"
+      },
+      {
+        "name": "Boris",
+        "role": "a nervous client"
+      },
+      {
+        "name": "Carys",
+        "role": "the junior accountant"
+      },
+      {
+        "name": "Dino",
+        "role": "the baker below"
+      },
+      {
+        "name": "Edda",
+        "role": "a retired client"
+      },
+      {
+        "name": "Fox",
+        "role": "the courier"
+      },
+      {
+        "name": "Greer",
+        "role": "the landlady"
+      },
+      {
+        "name": "Hugo",
+        "role": "his business partner"
+      }
+    ],
+    "culprit": "Hugo",
+    "chapters": [
+      {
+        "place": "The waiting room",
+        "missing": "Ticket",
+        "words": [
+          "Chairs",
+          "Forms",
+          "Pens",
+          "Clock",
+          "Plant",
+          "Rug",
+          "Lamp",
+          "Table",
+          "Coffee",
+          "Mints",
+          "Window",
+          "Desk",
+          "Door",
+          "Bell",
+          "Folder",
+          "Stamp",
+          "Tray",
+          "Mug",
+          "Couch",
+          "Coats",
+          "Boots"
+        ]
+      },
+      {
+        "place": "The filing room",
+        "missing": "Ledger",
+        "words": [
+          "Drawers",
+          "Cabinets",
+          "Folders",
+          "Labels",
+          "Shelves",
+          "Binders",
+          "Files",
+          "Index",
+          "Stapler",
+          "Clips",
+          "Ladder",
+          "Cart",
+          "Dust",
+          "Keys",
+          "Locks",
+          "Papers",
+          "Tabs",
+          "Records",
+          "Stamps",
+          "Tape"
+        ]
+      },
+      {
+        "place": "The back stairs",
+        "missing": "Receipt",
+        "words": [
+          "Steps",
+          "Railing",
+          "Landing",
+          "Door",
+          "Bakery",
+          "Flour",
+          "Rolls",
+          "Crumbs",
+          "Lights",
+          "Mat",
+          "Mop",
+          "Bucket",
+          "Broom",
+          "Coats",
+          "Hooks",
+          "Shadow",
+          "Echo",
+          "Creak",
+          "Window",
+          "Smell",
+          "Alley"
+        ]
+      }
+    ],
+    "ending": "Leo had found that Hugo was hiding money in false deductions and meant to tell the tax office. Hugo took a ticket from the waiting room to look like a client, then followed Leo through the filing room, where Leo's ledger lay open. Hugo left in a rush by the back stairs and dropped a receipt from the bakery, which Dino picked up at once."
+  },
+  "2027-01-10": {
+    "theme": "School snow day",
+    "title": "Closed today",
+    "story": "On a snow day the Pinecrest school was meant to be empty, but custodian Walter Penn was found in the boiler room. Eight people had a reason to be inside the building.",
+    "suspects": [
+      {
+        "name": "Anya",
+        "role": "a teacher"
+      },
+      {
+        "name": "Bruno",
+        "role": "the principal"
+      },
+      {
+        "name": "Cate",
+        "role": "a parent"
+      },
+      {
+        "name": "Denny",
+        "role": "a student"
+      },
+      {
+        "name": "Edwin",
+        "role": "the bus driver"
+      },
+      {
+        "name": "Faye",
+        "role": "the lunch lady"
+      },
+      {
+        "name": "Gareth",
+        "role": "a substitute"
+      },
+      {
+        "name": "Hanna",
+        "role": "the nurse"
+      }
+    ],
+    "culprit": "Faye",
+    "chapters": [
+      {
+        "place": "The gym",
+        "missing": "Whistle",
+        "words": [
+          "Mats",
+          "Hoops",
+          "Balls",
+          "Ropes",
+          "Floor",
+          "Nets",
+          "Cones",
+          "Benches",
+          "Banners",
+          "Lines",
+          "Clock",
+          "Locker",
+          "Towels",
+          "Pads",
+          "Rings",
+          "Bells",
+          "Stage",
+          "Lights",
+          "Fans",
+          "Scores"
+        ]
+      },
+      {
+        "place": "The cafeteria",
+        "missing": "Ladle",
+        "words": [
+          "Trays",
+          "Tables",
+          "Soup",
+          "Milk",
+          "Bread",
+          "Rolls",
+          "Apples",
+          "Forks",
+          "Plates",
+          "Napkins",
+          "Cups",
+          "Bowls",
+          "Menu",
+          "Stove",
+          "Pots",
+          "Pans",
+          "Fridge",
+          "Lids",
+          "Aprons",
+          "Lunch",
+          "Bins"
+        ]
+      },
+      {
+        "place": "The boiler room",
+        "missing": "Valve",
+        "words": [
+          "Pipes",
+          "Gauges",
+          "Dials",
+          "Fuel",
+          "Pumps",
+          "Tanks",
+          "Steam",
+          "Heat",
+          "Flame",
+          "Coal",
+          "Wrench",
+          "Cogs",
+          "Levers",
+          "Hatch",
+          "Cellar",
+          "Lamps",
+          "Vents",
+          "Floor",
+          "Soot",
+          "Grease",
+          "Rust"
+        ]
+      }
+    ],
+    "ending": "Walter had caught Faye selling the school's winter food stores to a restaurant. She took the whistle from the gym to call him down, struck him with the soup ladle from the cafeteria and turned the valve in the boiler room to hide the noise. Denny found the ladle under the stairs, still warm."
+  },
+  "2027-01-11": {
+    "theme": "Sledding hill",
+    "title": "Downhill",
+    "story": "Cooper Hill is the town's favorite sledding slope. On a bright Sunday, hill warden Miles Dray was found at the bottom beside a broken sled. Eight people had been on the hill.",
+    "suspects": [
+      {
+        "name": "Otis",
+        "role": "a parent"
+      },
+      {
+        "name": "Bert",
+        "role": "the cocoa seller"
+      },
+      {
+        "name": "Cora",
+        "role": "a teenager"
+      },
+      {
+        "name": "Dean",
+        "role": "a snowboarder"
+      },
+      {
+        "name": "Elsa",
+        "role": "a ski patroller"
+      },
+      {
+        "name": "Finn",
+        "role": "a young boy"
+      },
+      {
+        "name": "Gail",
+        "role": "the park ranger"
+      },
+      {
+        "name": "Hector",
+        "role": "his brother"
+      }
+    ],
+    "culprit": "Gail",
+    "chapters": [
+      {
+        "place": "The top of the hill",
+        "missing": "Sled",
+        "words": [
+          "Snow",
+          "Wind",
+          "Hat",
+          "Gloves",
+          "Boots",
+          "Scarf",
+          "Slope",
+          "Fence",
+          "Bench",
+          "Flag",
+          "Tracks",
+          "Trees",
+          "Sign",
+          "Rope",
+          "Mittens",
+          "Crowd",
+          "Sky",
+          "Ridge",
+          "Path",
+          "Lift",
+          "Lodge"
+        ]
+      },
+      {
+        "place": "The cocoa stand",
+        "missing": "Sprinkles",
+        "words": [
+          "Cups",
+          "Lids",
+          "Kettle",
+          "Cocoa",
+          "Milk",
+          "Sugar",
+          "Stirrers",
+          "Napkins",
+          "Tray",
+          "Stove",
+          "Menu",
+          "Bell",
+          "Coins",
+          "Table",
+          "Awning",
+          "Spoons",
+          "Cream",
+          "Mugs",
+          "Steam",
+          "Cash"
+        ]
+      },
+      {
+        "place": "The warming hut",
+        "missing": "Radio",
+        "words": [
+          "Stove",
+          "Logs",
+          "Bench",
+          "Hooks",
+          "Coats",
+          "Table",
+          "Cards",
+          "Games",
+          "Kettle",
+          "Rug",
+          "Window",
+          "Door",
+          "Lamp",
+          "Shelf",
+          "Clock",
+          "Blanket",
+          "Stairs",
+          "Chairs",
+          "Candles",
+          "Boards",
+          "Mugs"
+        ]
+      }
+    ],
+    "ending": "Miles had seen Gail clearing trees from the protected forest for her cousin's building lot. She pushed his sled from the top of the hill, bribed the cocoa seller to say he had been drinking, and used the warming hut radio to say it was an accident. The sprinkles tin in her pocket gave her away."
+  },
+  "2027-01-12": {
+    "theme": "Book club in the snow",
+    "title": "Chapter eleven",
+    "story": "The Winter Readers Club was meeting in a farmhouse when its founder, Dorothea Plum, was found in the library. The roads were closed by snow. Eight members could not leave.",
+    "suspects": [
+      {
+        "name": "Alder",
+        "role": "a retired judge"
+      },
+      {
+        "name": "Birdie",
+        "role": "the host"
+      },
+      {
+        "name": "Clyde",
+        "role": "a poet"
+      },
+      {
+        "name": "Daria",
+        "role": "a librarian"
+      },
+      {
+        "name": "Emil",
+        "role": "a student"
+      },
+      {
+        "name": "Fern",
+        "role": "a baker"
+      },
+      {
+        "name": "Gus",
+        "role": "a farmer"
+      },
+      {
+        "name": "Hope",
+        "role": "a novelist"
+      }
+    ],
+    "culprit": "Hope",
+    "chapters": [
+      {
+        "place": "The parlor",
+        "missing": "Teacup",
+        "words": [
+          "Sofa",
+          "Chairs",
+          "Fire",
+          "Rug",
+          "Lamp",
+          "Clock",
+          "Books",
+          "Shelf",
+          "Mantel",
+          "Tea",
+          "Cake",
+          "Cookies",
+          "Window",
+          "Curtain",
+          "Piano",
+          "Candle",
+          "Table",
+          "Vase",
+          "Hearth",
+          "Quilt"
+        ]
+      },
+      {
+        "place": "The library",
+        "missing": "Bookmark",
+        "words": [
+          "Novels",
+          "Poems",
+          "Atlas",
+          "Ladder",
+          "Desk",
+          "Globe",
+          "Paper",
+          "Ink",
+          "Pens",
+          "Dust",
+          "Covers",
+          "Pages",
+          "Titles",
+          "Maps",
+          "Cards",
+          "Rows",
+          "Stacks",
+          "Lamp",
+          "Order"
+        ]
+      },
+      {
+        "place": "The cellar",
+        "missing": "Lantern",
+        "words": [
+          "Jars",
+          "Crates",
+          "Barrels",
+          "Stairs",
+          "Shelf",
+          "Cobwebs",
+          "Cider",
+          "Wine",
+          "Beans",
+          "Pickles",
+          "Sacks",
+          "Rope",
+          "Shovel",
+          "Mice",
+          "Dust",
+          "Bricks",
+          "Door",
+          "Latch",
+          "Chill",
+          "Potatoes"
+        ]
+      }
+    ],
+    "ending": "Dorothea had discovered that Hope's famous novel was copied from an unpublished manuscript. Hope slipped poison into the teacup in the parlor and chased her into the library, where Dorothea scribbled a clue on a bookmark. Hope took the bookmark and hid it with her lantern in the cellar, but Gus found it while fetching potatoes."
+  },
+  "2027-01-13": {
+    "theme": "Hot springs resort",
+    "title": "Steaming pool",
+    "story": "At the Cedar Hot Springs resort, guest Leona Hale was found floating in the steaming pool at dawn. The snow outside was untouched. Eight people were staying at the resort.",
+    "suspects": [
+      {
+        "name": "Arlo",
+        "role": "the owner"
+      },
+      {
+        "name": "Bree",
+        "role": "a masseuse"
+      },
+      {
+        "name": "Caleb",
+        "role": "a honeymooner"
+      },
+      {
+        "name": "Dora",
+        "role": "the cook"
+      },
+      {
+        "name": "Enzo",
+        "role": "a pool boy"
+      },
+      {
+        "name": "Fay",
+        "role": "an heiress"
+      },
+      {
+        "name": "Gwen",
+        "role": "a writer"
+      },
+      {
+        "name": "Hale",
+        "role": "her nephew"
+      }
+    ],
+    "culprit": "Caleb",
+    "chapters": [
+      {
+        "place": "The spa",
+        "missing": "Robe",
+        "words": [
+          "Towels",
+          "Oils",
+          "Candles",
+          "Stones",
+          "Mats",
+          "Steam",
+          "Bench",
+          "Tub",
+          "Soap",
+          "Salt",
+          "Mist",
+          "Herbs",
+          "Lotion",
+          "Sheets",
+          "Music",
+          "Chimes",
+          "Slippers",
+          "Table",
+          "Tiles",
+          "Flowers"
+        ]
+      },
+      {
+        "place": "The kitchen",
+        "missing": "Whisk",
+        "words": [
+          "Soup",
+          "Bread",
+          "Eggs",
+          "Ovens",
+          "Pots",
+          "Pans",
+          "Spoons",
+          "Flour",
+          "Salt",
+          "Bowls",
+          "Plates",
+          "Knives",
+          "Fridge",
+          "Steam",
+          "Sink",
+          "Apron",
+          "Stove",
+          "Oil",
+          "Tea",
+          "Racks"
+        ]
+      },
+      {
+        "place": "The pool house",
+        "missing": "Thermos",
+        "words": [
+          "Steam",
+          "Rocks",
+          "Water",
+          "Tiles",
+          "Rails",
+          "Lamps",
+          "Benches",
+          "Pumps",
+          "Lockers",
+          "Hooks",
+          "Floor",
+          "Steps",
+          "Drain",
+          "Mist",
+          "Roof",
+          "Sauna",
+          "Vents",
+          "Heat",
+          "Clock",
+          "Door"
+        ]
+      }
+    ],
+    "ending": "Leona had recognized Caleb as the man who had cheated her family years ago, and he was no honeymooner at all. He took her robe from the spa, put a sleeping drug in her tea with a whisk from the kitchen and carried her to the pool in the dark. Gwen found the empty thermos in the pool house, still smelling of almonds."
+  },
+  "2027-01-14": {
+    "theme": "Tea house",
+    "title": "Cold leaves",
+    "story": "In a small tea house on Maple Street, owner Chen Wu was found behind the counter with a cooling cup of green tea. The shop was full of regulars. Eight of them had been there since opening.",
+    "suspects": [
+      {
+        "name": "Otis",
+        "role": "a delivery man"
+      },
+      {
+        "name": "Bonny",
+        "role": "a student"
+      },
+      {
+        "name": "Cissy",
+        "role": "the waitress"
+      },
+      {
+        "name": "Dax",
+        "role": "a food critic"
+      },
+      {
+        "name": "Elton",
+        "role": "a banker"
+      },
+      {
+        "name": "Fiona",
+        "role": "a neighbor"
+      },
+      {
+        "name": "Gilda",
+        "role": "a tea supplier"
+      },
+      {
+        "name": "Hobbs",
+        "role": "a poet"
+      }
+    ],
+    "culprit": "Gilda",
+    "chapters": [
+      {
+        "place": "The counter",
+        "missing": "Kettle",
+        "words": [
+          "Cups",
+          "Spoons",
+          "Saucers",
+          "Bell",
+          "Register",
+          "Menu",
+          "Jars",
+          "Scoops",
+          "Sugar",
+          "Honey",
+          "Lemon",
+          "Biscuits",
+          "Tongs",
+          "Tray",
+          "Napkins",
+          "Coins",
+          "Scale",
+          "Cloth",
+          "Pots",
+          "Mugs"
+        ]
+      },
+      {
+        "place": "The back room",
+        "missing": "Scales",
+        "words": [
+          "Tea",
+          "Crates",
+          "Tins",
+          "Labels",
+          "Bags",
+          "Leaves",
+          "Shelves",
+          "Sacks",
+          "Twine",
+          "Stamps",
+          "Papers",
+          "Dust",
+          "Ladder",
+          "Cases",
+          "Lids",
+          "Jars",
+          "Scoops",
+          "Barrels",
+          "Steam"
+        ]
+      },
+      {
+        "place": "The garden",
+        "missing": "Samovar",
+        "words": [
+          "Bamboo",
+          "Snow",
+          "Pond",
+          "Stones",
+          "Bench",
+          "Lantern",
+          "Path",
+          "Moss",
+          "Fence",
+          "Gate",
+          "Bridge",
+          "Koi",
+          "Roots",
+          "Gravel",
+          "Shrub",
+          "Twigs",
+          "Rake",
+          "Lotus",
+          "Frost",
+          "Wind"
+        ]
+      }
+    ],
+    "ending": "Chen had discovered that Gilda was mixing cheap leaves into her expensive teas. Gilda poisoned the green tea with the kettle at the counter, weighed the evidence away on the scales in the back room and buried the cracked samovar in the snowy garden. Cissy spotted the freshly turned earth."
+  },
+  "2027-01-15": {
+    "theme": "Pottery studio",
+    "title": "Cracked glaze",
+    "story": "At the Clay & Kiln pottery studio, instructor Mabel Rhodes was found by her wheel with her hands still wet. Eight students and helpers had been working that evening.",
+    "suspects": [
+      {
+        "name": "Lars",
+        "role": "a beginner"
+      },
+      {
+        "name": "Bess",
+        "role": "the studio assistant"
+      },
+      {
+        "name": "Colm",
+        "role": "a sculptor"
+      },
+      {
+        "name": "Dee",
+        "role": "a retired teacher"
+      },
+      {
+        "name": "Ezra",
+        "role": "a kiln technician"
+      },
+      {
+        "name": "Flo",
+        "role": "a gallery owner"
+      },
+      {
+        "name": "Glen",
+        "role": "a student"
+      },
+      {
+        "name": "Hazel",
+        "role": "her sister"
+      }
+    ],
+    "culprit": "Ezra",
+    "chapters": [
+      {
+        "place": "The wheel room",
+        "missing": "Sponge",
+        "words": [
+          "Clay",
+          "Wheels",
+          "Water",
+          "Slip",
+          "Tools",
+          "Aprons",
+          "Towels",
+          "Pots",
+          "Bowls",
+          "Cups",
+          "Plates",
+          "Jugs",
+          "Shelves",
+          "Boards",
+          "Wires",
+          "Ribs",
+          "Buckets",
+          "Stools",
+          "Lamps"
+        ]
+      },
+      {
+        "place": "The glaze room",
+        "missing": "Brush",
+        "words": [
+          "Glaze",
+          "Powder",
+          "Jars",
+          "Scales",
+          "Masks",
+          "Gloves",
+          "Spoons",
+          "Sieve",
+          "Colors",
+          "Oxide",
+          "Cobalt",
+          "Copper",
+          "Labels",
+          "Bottles",
+          "Tubs",
+          "Funnels",
+          "Whisk",
+          "Trays",
+          "Bowls",
+          "Sink"
+        ]
+      },
+      {
+        "place": "The kiln room",
+        "missing": "Padlock",
+        "words": [
+          "Kiln",
+          "Heat",
+          "Bricks",
+          "Shelves",
+          "Posts",
+          "Cones",
+          "Vents",
+          "Fire",
+          "Switch",
+          "Timer",
+          "Gauge",
+          "Door",
+          "Floor",
+          "Pipes",
+          "Dials",
+          "Tiles",
+          "Gloves",
+          "Props",
+          "Ash",
+          "Smoke"
+        ]
+      }
+    ],
+    "ending": "Mabel had found that Ezra was selling studio pots as his own and had threatened to dismiss him. He caught her at the wheel room, wiped his hands on her sponge, and mixed poisonous cobalt powder using a brush from the glaze room. He locked the evidence behind a padlock in the kiln room, but Hazel had a spare key."
+  },
+  "2027-01-16": {
+    "theme": "Dog sled race",
+    "title": "Mush",
+    "story": "Moments after the finish of the Northern Lights Sled Dog Race, champion musher Karl Sorensen was found at the kennels. Eight people had been near his team.",
+    "suspects": [
+      {
+        "name": "Aino",
+        "role": "the race vet"
+      },
+      {
+        "name": "Bjorn",
+        "role": "a rival musher"
+      },
+      {
+        "name": "Chloe",
+        "role": "a reporter"
+      },
+      {
+        "name": "Dag",
+        "role": "a handler"
+      },
+      {
+        "name": "Elke",
+        "role": "the race marshal"
+      },
+      {
+        "name": "Frode",
+        "role": "a sponsor"
+      },
+      {
+        "name": "Greta",
+        "role": "his wife"
+      },
+      {
+        "name": "Hakon",
+        "role": "a young musher"
+      }
+    ],
+    "culprit": "Frode",
+    "chapters": [
+      {
+        "place": "The starting line",
+        "missing": "Harness",
+        "words": [
+          "Banners",
+          "Flags",
+          "Gates",
+          "Snow",
+          "Sleds",
+          "Dogs",
+          "Ropes",
+          "Cones",
+          "Crowd",
+          "Radio",
+          "Clock",
+          "Bibs",
+          "Numbers",
+          "Poles",
+          "Bells",
+          "Lines",
+          "Tape",
+          "Horns",
+          "Tents",
+          "Boots"
+        ]
+      },
+      {
+        "place": "The kennels",
+        "missing": "Collar",
+        "words": [
+          "Straw",
+          "Bowls",
+          "Kibble",
+          "Chains",
+          "Houses",
+          "Water",
+          "Brushes",
+          "Leads",
+          "Bones",
+          "Blankets",
+          "Fences",
+          "Gates",
+          "Boots",
+          "Lamps",
+          "Buckets",
+          "Tags",
+          "Toys",
+          "Bark",
+          "Fur",
+          "Paws"
+        ]
+      },
+      {
+        "place": "The sponsor tent",
+        "missing": "Contract",
+        "words": [
+          "Heaters",
+          "Banners",
+          "Tables",
+          "Coffee",
+          "Cookies",
+          "Logos",
+          "Posters",
+          "Pens",
+          "Chairs",
+          "Cards",
+          "Mugs",
+          "Hats",
+          "Prizes",
+          "Cups",
+          "Folders",
+          "Cameras",
+          "Lights",
+          "Flyers",
+          "Speeches",
+          "Plaques"
+        ]
+      }
+    ],
+    "ending": "Karl had told Frode he would not sign the new contract and would expose a cheating deal. Frode took a spare harness from the starting line, approached the kennels with a poisoned treat for the lead dog's collar and left the sponsor tent with the torn contract still in his coat pocket."
+  },
+  "2027-01-17": {
+    "theme": "Maple sugar shack",
+    "title": "Sap run",
+    "story": "In the sugar shack at the edge of town, farmer Elias Boone was found beside the evaporator, which was bubbling with fresh syrup. Eight people had come to help with the early sap run.",
+    "suspects": [
+      {
+        "name": "Ada",
+        "role": "a neighbor"
+      },
+      {
+        "name": "Bram",
+        "role": "a trucker"
+      },
+      {
+        "name": "Cleo",
+        "role": "a food blogger"
+      },
+      {
+        "name": "Dale",
+        "role": "the farmhand"
+      },
+      {
+        "name": "Ella",
+        "role": "his daughter"
+      },
+      {
+        "name": "Fritz",
+        "role": "a buyer"
+      },
+      {
+        "name": "Gwyn",
+        "role": "a tourist"
+      },
+      {
+        "name": "Heath",
+        "role": "his rival"
+      }
+    ],
+    "culprit": "Heath",
+    "chapters": [
+      {
+        "place": "The sugar bush",
+        "missing": "Bucket",
+        "words": [
+          "Maples",
+          "Taps",
+          "Sap",
+          "Spiles",
+          "Snow",
+          "Sleds",
+          "Horses",
+          "Ropes",
+          "Boots",
+          "Paths",
+          "Trunks",
+          "Bark",
+          "Branches",
+          "Hooks",
+          "Drip",
+          "Lines",
+          "Tubing",
+          "Crows",
+          "Sticks",
+          "Wind"
+        ]
+      },
+      {
+        "place": "The evaporator room",
+        "missing": "Ladle",
+        "words": [
+          "Steam",
+          "Pans",
+          "Fire",
+          "Logs",
+          "Syrup",
+          "Flue",
+          "Gauges",
+          "Filters",
+          "Cans",
+          "Funnels",
+          "Heat",
+          "Foam",
+          "Float",
+          "Tank",
+          "Valves",
+          "Bricks",
+          "Pipes",
+          "Doors",
+          "Smoke",
+          "Coals"
+        ]
+      },
+      {
+        "place": "The tasting room",
+        "missing": "Pancakes",
+        "words": [
+          "Syrup",
+          "Plates",
+          "Forks",
+          "Butter",
+          "Cream",
+          "Jugs",
+          "Jars",
+          "Candy",
+          "Sugar",
+          "Maple",
+          "Waffles",
+          "Toast",
+          "Tables",
+          "Menus",
+          "Napkins",
+          "Tickets",
+          "Bells",
+          "Shelves",
+          "Labels",
+          "Cups"
+        ]
+      }
+    ],
+    "ending": "Elias had refused to sell his sugar bush to Heath, who needed it for a rival label. Heath hung a poisoned bucket in the sugar bush, then went to the evaporator room and used the ladle to pour it into Elias's syrup. A tourist's plate of pancakes in the tasting room proved the syrup had been tampered with."
+  },
+  "2027-01-18": {
+    "theme": "Winter carnival",
+    "title": "Frozen fun",
+    "story": "The Frostbite Winter Carnival was in full swing when the ringmaster, Barnaby Quill, was found in his wagon. The Ferris wheel was still turning. Eight people had been with him that day.",
+    "suspects": [
+      {
+        "name": "Alice",
+        "role": "the fortune teller"
+      },
+      {
+        "name": "Brock",
+        "role": "the strongman"
+      },
+      {
+        "name": "Cinda",
+        "role": "a juggler"
+      },
+      {
+        "name": "Dmitri",
+        "role": "the clown"
+      },
+      {
+        "name": "Eden",
+        "role": "the ticket seller"
+      },
+      {
+        "name": "Fabian",
+        "role": "the mechanic"
+      },
+      {
+        "name": "Gigi",
+        "role": "a trapeze artist"
+      },
+      {
+        "name": "Harlan",
+        "role": "a snowman sculptor"
+      }
+    ],
+    "culprit": "Dmitri",
+    "chapters": [
+      {
+        "place": "The ticket booth",
+        "missing": "Coin",
+        "words": [
+          "Tickets",
+          "Stubs",
+          "Cash",
+          "Window",
+          "Roll",
+          "Stamp",
+          "Sign",
+          "Bell",
+          "Counter",
+          "Stool",
+          "Heater",
+          "Lines",
+          "Prices",
+          "Rope",
+          "Gate",
+          "Banner",
+          "Drawer",
+          "Change",
+          "Clock",
+          "Posters"
+        ]
+      },
+      {
+        "place": "The big top",
+        "missing": "Spotlight",
+        "words": [
+          "Ring",
+          "Seats",
+          "Poles",
+          "Ropes",
+          "Sawdust",
+          "Drums",
+          "Lights",
+          "Net",
+          "Swing",
+          "Cannon",
+          "Hoops",
+          "Whips",
+          "Stage",
+          "Curtain",
+          "Flags",
+          "Stilts",
+          "Props",
+          "Flames",
+          "Horn",
+          "Tent"
+        ]
+      },
+      {
+        "place": "The wagon",
+        "missing": "Makeup kit",
+        "words": [
+          "Bed",
+          "Trunk",
+          "Mirror",
+          "Wigs",
+          "Shoes",
+          "Quilt",
+          "Stove",
+          "Lamp",
+          "Table",
+          "Hooks",
+          "Cups",
+          "Coats",
+          "Wheels",
+          "Door",
+          "Shelf",
+          "Costumes",
+          "Latch",
+          "Steps",
+          "Paper",
+          "Candle"
+        ]
+      }
+    ],
+    "ending": "Barnaby had decided to replace the clown and give the starring act to a newcomer. Dmitri left a coin on the ticket booth counter to mark the night, pushed Barnaby when the big top spotlight fell and hid his makeup kit in the wagon."
+  },
+  "2027-01-19": {
+    "theme": "Blizzard bus station",
+    "title": "No buses",
+    "story": "A blizzard stranded eight travelers in the Greyhawk bus station. By morning ticket agent Roy Fenn was found dead behind his window. No bus had left all night.",
+    "suspects": [
+      {
+        "name": "Abel",
+        "role": "a student"
+      },
+      {
+        "name": "Berta",
+        "role": "a nurse"
+      },
+      {
+        "name": "Corey",
+        "role": "a salesman"
+      },
+      {
+        "name": "Dinah",
+        "role": "an old woman"
+      },
+      {
+        "name": "Eli",
+        "role": "a musician"
+      },
+      {
+        "name": "Fern",
+        "role": "a mother"
+      },
+      {
+        "name": "Gil",
+        "role": "the janitor"
+      },
+      {
+        "name": "Hadley",
+        "role": "a lawyer"
+      }
+    ],
+    "culprit": "Corey",
+    "chapters": [
+      {
+        "place": "The ticket window",
+        "missing": "Schedule",
+        "words": [
+          "Tickets",
+          "Glass",
+          "Slot",
+          "Drawer",
+          "Stamp",
+          "Phone",
+          "Bell",
+          "Cash",
+          "Desk",
+          "Chair",
+          "Lamp",
+          "Map",
+          "Sign",
+          "Clock",
+          "Pen",
+          "Fare",
+          "Stool",
+          "Receipts",
+          "Tray",
+          "Counter"
+        ]
+      },
+      {
+        "place": "The waiting hall",
+        "missing": "Suitcase",
+        "words": [
+          "Benches",
+          "Floor",
+          "Clock",
+          "Posters",
+          "Signs",
+          "Doors",
+          "Radio",
+          "Heater",
+          "Vending",
+          "Coffee",
+          "Coats",
+          "Bags",
+          "Hats",
+          "Boards",
+          "Lights",
+          "Lockers",
+          "Aisle",
+          "Plants",
+          "Stairs",
+          "Candy"
+        ]
+      },
+      {
+        "place": "The luggage room",
+        "missing": "Duffel bag",
+        "words": [
+          "Trunks",
+          "Cases",
+          "Racks",
+          "Tags",
+          "Straps",
+          "Shelves",
+          "Carts",
+          "Ropes",
+          "Locks",
+          "Labels",
+          "Dust",
+          "Chains",
+          "Lights",
+          "Hooks",
+          "Scale",
+          "Door",
+          "Numbers",
+          "Ledger",
+          "Handles"
+        ]
+      }
+    ],
+    "ending": "Roy had noticed that Corey was carrying a stolen suitcase and was about to call the sheriff. Corey strangled him at the ticket window, tore the schedule from the wall to cover the marks and left a suitcase stuffed with cash in the luggage room, inside a duffel bag. Gil spotted the cash when he swept the room."
+  },
+  "2027-01-20": {
+    "theme": "Heating oil company",
+    "title": "Cold house",
+    "story": "In the worst cold of winter, the owner of Blackthorn Heating Oil, Silas Crane, was found in his depot. Eight people with grudges had been on the premises.",
+    "suspects": [
+      {
+        "name": "Alma",
+        "role": "a driver"
+      },
+      {
+        "name": "Brandt",
+        "role": "a customer"
+      },
+      {
+        "name": "Cyndi",
+        "role": "the bookkeeper"
+      },
+      {
+        "name": "Doug",
+        "role": "a mechanic"
+      },
+      {
+        "name": "Eloise",
+        "role": "a widow"
+      },
+      {
+        "name": "Floyd",
+        "role": "a rival dealer"
+      },
+      {
+        "name": "Gita",
+        "role": "a clerk"
+      },
+      {
+        "name": "Hollis",
+        "role": "his cousin"
+      }
+    ],
+    "culprit": "Cyndi",
+    "chapters": [
+      {
+        "place": "The dispatch desk",
+        "missing": "Invoice",
+        "words": [
+          "Phone",
+          "Maps",
+          "Orders",
+          "Radio",
+          "Clock",
+          "Stamps",
+          "Forms",
+          "Pencils",
+          "Tape",
+          "Mug",
+          "Heater",
+          "Chair",
+          "Calendar",
+          "Binder",
+          "Shelf",
+          "Light",
+          "Cards",
+          "Bell",
+          "Pad",
+          "Route"
+        ]
+      },
+      {
+        "place": "The tank yard",
+        "missing": "Nozzle",
+        "words": [
+          "Tanks",
+          "Pumps",
+          "Hoses",
+          "Fuel",
+          "Gauges",
+          "Valves",
+          "Fence",
+          "Snow",
+          "Ladders",
+          "Trucks",
+          "Gates",
+          "Lights",
+          "Drums",
+          "Pipes",
+          "Meters",
+          "Signs",
+          "Rust",
+          "Cap",
+          "Fumes",
+          "Gravel"
+        ]
+      },
+      {
+        "place": "The garage",
+        "missing": "Wrench",
+        "words": [
+          "Trucks",
+          "Tires",
+          "Jack",
+          "Oil",
+          "Rags",
+          "Bench",
+          "Vise",
+          "Drill",
+          "Lights",
+          "Ramp",
+          "Hood",
+          "Bolts",
+          "Cables",
+          "Tools",
+          "Wheels",
+          "Hoist",
+          "Cans",
+          "Doors",
+          "Greases",
+          "Pits"
+        ]
+      }
+    ],
+    "ending": "Silas had found that Cyndi was forging invoices from the dispatch desk and keeping the difference. She took the nozzle from the tank yard, locked Silas in the garage and left him with a leaking pipe wrench-marked valve, so the fumes would do the rest. Hollis found the forged invoices in her bag."
+  },
+  "2027-01-21": {
+    "theme": "Thrift store",
+    "title": "Secondhand",
+    "story": "At the Second Chance thrift store, volunteer manager Beatrice Lund was found among the coat racks after closing. Every donation that week had been sorted by hand. Eight people had keys or errands.",
+    "suspects": [
+      {
+        "name": "Aldis",
+        "role": "a volunteer"
+      },
+      {
+        "name": "Bonnie",
+        "role": "a regular shopper"
+      },
+      {
+        "name": "Curt",
+        "role": "the driver"
+      },
+      {
+        "name": "Dolph",
+        "role": "a collector"
+      },
+      {
+        "name": "Esme",
+        "role": "the cashier"
+      },
+      {
+        "name": "Fabia",
+        "role": "a seamstress"
+      },
+      {
+        "name": "Gunnar",
+        "role": "a dealer"
+      },
+      {
+        "name": "Hester",
+        "role": "the pastor"
+      }
+    ],
+    "culprit": "Gunnar",
+    "chapters": [
+      {
+        "place": "The donation door",
+        "missing": "Crate",
+        "words": [
+          "Bags",
+          "Bins",
+          "Carts",
+          "Tags",
+          "Labels",
+          "Coats",
+          "Shoes",
+          "Books",
+          "Toys",
+          "Lamps",
+          "Dishes",
+          "Frames",
+          "Quilts",
+          "Hats",
+          "Belts",
+          "Scarves",
+          "Jeans",
+          "Records",
+          "Mugs"
+        ]
+      },
+      {
+        "place": "The jewelry case",
+        "missing": "Locket",
+        "words": [
+          "Rings",
+          "Pearls",
+          "Beads",
+          "Chains",
+          "Clasps",
+          "Brooches",
+          "Glass",
+          "Velvet",
+          "Keys",
+          "Lock",
+          "Tags",
+          "Tray",
+          "Cloth",
+          "Silver",
+          "Gold",
+          "Gems",
+          "Charms",
+          "Cuffs",
+          "Studs"
+        ]
+      },
+      {
+        "place": "The back office",
+        "missing": "Safe",
+        "words": [
+          "Desk",
+          "Files",
+          "Phone",
+          "Chair",
+          "Lamp",
+          "Ledger",
+          "Stamps",
+          "Keys",
+          "Rug",
+          "Shelf",
+          "Clock",
+          "Papers",
+          "Pens",
+          "Tape",
+          "Cash",
+          "Coins",
+          "Mug",
+          "Door",
+          "Folders",
+          "Stapler"
+        ]
+      }
+    ],
+    "ending": "Beatrice had found that Gunnar was taking valuables from every crate at the donation door and selling them as his own. He took a valuable locket from the jewelry case to pay a debt and locked Beatrice in the back office with the old safe, hoping she would stay quiet. Esme heard the muffled knocks from the coat racks."
+  },
+  "2027-01-22": {
+    "theme": "Knitting circle",
+    "title": "Dropped stitch",
+    "story": "The Wednesday Knitting Circle met in the back of a yarn shop. Their leader, Prudence Wick, was found slumped in her armchair with a half-finished scarf in her lap. Eight members had been knitting beside her.",
+    "suspects": [
+      {
+        "name": "Agnes",
+        "role": "the shop owner"
+      },
+      {
+        "name": "Blythe",
+        "role": "a grandmother"
+      },
+      {
+        "name": "Coral",
+        "role": "a nurse"
+      },
+      {
+        "name": "Delia",
+        "role": "a schoolteacher"
+      },
+      {
+        "name": "Edie",
+        "role": "a newcomer"
+      },
+      {
+        "name": "Faith",
+        "role": "a baker"
+      },
+      {
+        "name": "Gert",
+        "role": "a widow"
+      },
+      {
+        "name": "Honor",
+        "role": "a quilter"
+      }
+    ],
+    "culprit": "Delia",
+    "chapters": [
+      {
+        "place": "The yarn wall",
+        "missing": "Skein",
+        "words": [
+          "Wool",
+          "Cotton",
+          "Alpaca",
+          "Mohair",
+          "Silk",
+          "Dye",
+          "Balls",
+          "Cones",
+          "Colors",
+          "Shelves",
+          "Labels",
+          "Baskets",
+          "Spools",
+          "Fiber",
+          "Fleece",
+          "Threads",
+          "Loops",
+          "Hanks",
+          "Twist",
+          "Strands"
+        ]
+      },
+      {
+        "place": "The tea table",
+        "missing": "Biscuit",
+        "words": [
+          "Pot",
+          "Cups",
+          "Milk",
+          "Sugar",
+          "Lemon",
+          "Spoons",
+          "Saucers",
+          "Cloth",
+          "Napkins",
+          "Scones",
+          "Jam",
+          "Cream",
+          "Tray",
+          "Plates",
+          "Honey",
+          "Cake",
+          "Steam",
+          "Lids",
+          "Mugs",
+          "Kettle"
+        ]
+      },
+      {
+        "place": "The sewing room",
+        "missing": "Thimble",
+        "words": [
+          "Thread",
+          "Scissors",
+          "Buttons",
+          "Tape",
+          "Pattern",
+          "Chalk",
+          "Fabric",
+          "Zippers",
+          "Lace",
+          "Hooks",
+          "Snaps",
+          "Seams",
+          "Hems",
+          "Cloth",
+          "Bobbin",
+          "Iron",
+          "Board",
+          "Sleeves"
+        ]
+      }
+    ],
+    "ending": "Prudence had seen Delia copy her award-winning pattern and enter it in the county contest. Delia put poison on a biscuit from the tea table, took a thimble from the sewing room to cover her own tracks and dropped a skein of blue wool beside the armchair, which Edie noticed at once."
+  },
+  "2027-01-23": {
+    "theme": "Community soup kitchen",
+    "title": "Hot meal",
+    "story": "At the Open Door soup kitchen, head cook Marcel Dufort was found slumped near the stove. A long line of guests had been waiting outside. Eight volunteers were in the building.",
+    "suspects": [
+      {
+        "name": "Alva",
+        "role": "a volunteer"
+      },
+      {
+        "name": "Boone",
+        "role": "the dishwasher"
+      },
+      {
+        "name": "Cleve",
+        "role": "a delivery driver"
+      },
+      {
+        "name": "Dilys",
+        "role": "the manager"
+      },
+      {
+        "name": "Ewan",
+        "role": "a guest"
+      },
+      {
+        "name": "Flora",
+        "role": "a baker"
+      },
+      {
+        "name": "Gabe",
+        "role": "a student"
+      },
+      {
+        "name": "Hedda",
+        "role": "a donor"
+      }
+    ],
+    "culprit": "Hedda",
+    "chapters": [
+      {
+        "place": "The serving line",
+        "missing": "Ladle",
+        "words": [
+          "Trays",
+          "Bowls",
+          "Spoons",
+          "Soup",
+          "Bread",
+          "Rolls",
+          "Pots",
+          "Steam",
+          "Napkins",
+          "Cups",
+          "Tongs",
+          "Lids",
+          "Plates",
+          "Forks",
+          "Stew",
+          "Rice",
+          "Beans",
+          "Apples",
+          "Milk",
+          "Salad"
+        ]
+      },
+      {
+        "place": "The pantry",
+        "missing": "Flour",
+        "words": [
+          "Shelves",
+          "Cans",
+          "Sacks",
+          "Beans",
+          "Rice",
+          "Pasta",
+          "Oats",
+          "Sugar",
+          "Salt",
+          "Jars",
+          "Soap",
+          "Labels",
+          "Crates",
+          "Peas",
+          "Corn",
+          "Tea",
+          "Coffee",
+          "Syrup",
+          "Honey"
+        ]
+      },
+      {
+        "place": "The office",
+        "missing": "Checkbook",
+        "words": [
+          "Desk",
+          "Phone",
+          "Files",
+          "Lamp",
+          "Ledger",
+          "Forms",
+          "Stamps",
+          "Clock",
+          "Chair",
+          "Binder",
+          "Pens",
+          "Cards",
+          "Tape",
+          "Folders",
+          "Shelf",
+          "Letters",
+          "Calendar",
+          "Keys",
+          "Mug",
+          "Lock"
+        ]
+      }
+    ],
+    "ending": "Marcel had discovered that Hedda's large donations were laundered money, and he planned to refuse them. She stirred a sleeping powder into the serving line ladle, left a bag of flour from the pantry to cover up the dust and stole his checkbook from the office. Boone saw the checkbook sticking out of her coat."
+  },
+  "2027-01-24": {
+    "theme": "Planetarium",
+    "title": "Falling star",
+    "story": "During the evening show at the Starfield Planetarium, astronomer Dr. Cassius Veil was found beneath the dome after the lights came up. Eight people had been with him in the dark.",
+    "suspects": [
+      {
+        "name": "Aster",
+        "role": "the projectionist"
+      },
+      {
+        "name": "Bianca",
+        "role": "a guide"
+      },
+      {
+        "name": "Cecil",
+        "role": "a physicist"
+      },
+      {
+        "name": "Dara",
+        "role": "a student"
+      },
+      {
+        "name": "Edgar",
+        "role": "a night guard"
+      },
+      {
+        "name": "Flynn",
+        "role": "a donor"
+      },
+      {
+        "name": "Gilles",
+        "role": "a rival astronomer"
+      },
+      {
+        "name": "Hydra",
+        "role": "the director"
+      }
+    ],
+    "culprit": "Edgar",
+    "chapters": [
+      {
+        "place": "The dome",
+        "missing": "Pointer",
+        "words": [
+          "Seats",
+          "Stars",
+          "Planets",
+          "Moon",
+          "Comets",
+          "Orbit",
+          "Lights",
+          "Screen",
+          "Rows",
+          "Dark",
+          "Sky",
+          "Domes",
+          "Galaxy",
+          "Meteor",
+          "Cosmos",
+          "Arc",
+          "Beam",
+          "Dimmer",
+          "Ceiling",
+          "Ring"
+        ]
+      },
+      {
+        "place": "The telescope deck",
+        "missing": "Eyepiece",
+        "words": [
+          "Lens",
+          "Mirror",
+          "Tripod",
+          "Scope",
+          "Dials",
+          "Mount",
+          "Cables",
+          "Stairs",
+          "Rail",
+          "Hatch",
+          "Gears",
+          "Focus",
+          "Tube",
+          "Dome",
+          "Chart",
+          "Filter",
+          "Cap",
+          "Roof",
+          "Bolts",
+          "Motors"
+        ]
+      },
+      {
+        "place": "The gift shop",
+        "missing": "Globe",
+        "words": [
+          "Posters",
+          "Books",
+          "Maps",
+          "Toys",
+          "Mugs",
+          "Shirts",
+          "Pens",
+          "Cards",
+          "Stickers",
+          "Kits",
+          "Models",
+          "Rockets",
+          "Lamps",
+          "Prints",
+          "Bags",
+          "Hats",
+          "Cases",
+          "Candy",
+          "Charts"
+        ]
+      }
+    ],
+    "ending": "Cassius had discovered that Edgar was selling the observatory's rare instruments in the middle of the night. Edgar waited until the dome went dark, struck Cassius with the heavy pointer and took the eyepiece from the telescope deck to prove he had been working. He hid a stolen globe from the gift shop in his locker."
+  },
+  "2027-01-25": {
+    "theme": "Greenhouse",
+    "title": "Out of season",
+    "story": "In the Hartley greenhouse, orchid grower Violet Crane was found among her rarest blooms on the coldest morning of the year. The heaters were off. Eight people had visited that week.",
+    "suspects": [
+      {
+        "name": "Arden",
+        "role": "an apprentice"
+      },
+      {
+        "name": "Basil",
+        "role": "a gardener"
+      },
+      {
+        "name": "Clover",
+        "role": "a florist"
+      },
+      {
+        "name": "Dion",
+        "role": "a rival grower"
+      },
+      {
+        "name": "Elmer",
+        "role": "the handyman"
+      },
+      {
+        "name": "Flor",
+        "role": "a customer"
+      },
+      {
+        "name": "Garnet",
+        "role": "a botanist"
+      },
+      {
+        "name": "Heidi",
+        "role": "her niece"
+      }
+    ],
+    "culprit": "Basil",
+    "chapters": [
+      {
+        "place": "The orchid house",
+        "missing": "Orchid",
+        "words": [
+          "Blooms",
+          "Petals",
+          "Stems",
+          "Roots",
+          "Pots",
+          "Bark",
+          "Moss",
+          "Mist",
+          "Heat",
+          "Glass",
+          "Vents",
+          "Fans",
+          "Trays",
+          "Labels",
+          "Hoses",
+          "Fog",
+          "Wire",
+          "Soil",
+          "Shade",
+          "Bulbs"
+        ]
+      },
+      {
+        "place": "The potting shed",
+        "missing": "Trowel",
+        "words": [
+          "Soil",
+          "Pots",
+          "Seeds",
+          "Sacks",
+          "Gloves",
+          "Twine",
+          "Tags",
+          "Shelves",
+          "Spades",
+          "Rakes",
+          "Shears",
+          "Sand",
+          "Peat",
+          "Bench",
+          "Hooks",
+          "Cans",
+          "Sprays",
+          "Stakes",
+          "Boots",
+          "Cloth"
+        ]
+      },
+      {
+        "place": "The boiler closet",
+        "missing": "Thermostat",
+        "words": [
+          "Pipes",
+          "Valves",
+          "Gauges",
+          "Fuel",
+          "Dials",
+          "Switch",
+          "Heat",
+          "Wires",
+          "Tank",
+          "Hatch",
+          "Pumps",
+          "Fans",
+          "Door",
+          "Rust",
+          "Cables",
+          "Soot",
+          "Fuses",
+          "Floor",
+          "Lamps",
+          "Hose"
+        ]
+      }
+    ],
+    "ending": "Violet had found that Basil was cutting rare orchid stems and selling them to a florist in the city. He took a prized orchid from her house, hid a trowel in the potting shed and turned off the thermostat in the boiler closet, so the cold would kill her flowers and blame would fall on Elmer. Heidi found the cut stems in the freezer."
+  },
+  "2027-01-26": {
+    "theme": "Ski patrol hut",
+    "title": "Avalanche",
+    "story": "After a storm, ski patrol captain Eric Halvorsen was found in the patrol hut at the foot of Eagle Ridge. Eight people were sheltering there from the avalanche warning.",
+    "suspects": [
+      {
+        "name": "Mira",
+        "role": "a rookie patroller"
+      },
+      {
+        "name": "Britt",
+        "role": "the medic"
+      },
+      {
+        "name": "Cord",
+        "role": "a skier"
+      },
+      {
+        "name": "Dagny",
+        "role": "the lift operator"
+      },
+      {
+        "name": "Emmet",
+        "role": "a snowboarder"
+      },
+      {
+        "name": "Frida",
+        "role": "a guide"
+      },
+      {
+        "name": "Gunn",
+        "role": "a photographer"
+      },
+      {
+        "name": "Haldor",
+        "role": "the resort manager"
+      }
+    ],
+    "culprit": "Haldor",
+    "chapters": [
+      {
+        "place": "The first aid room",
+        "missing": "Splint",
+        "words": [
+          "Bandages",
+          "Gauze",
+          "Tape",
+          "Cots",
+          "Blankets",
+          "Oxygen",
+          "Gloves",
+          "Scissors",
+          "Kits",
+          "Slings",
+          "Straps",
+          "Pads",
+          "Tables",
+          "Trays",
+          "Cabinet",
+          "Packs",
+          "Salve",
+          "Heat",
+          "Wraps",
+          "Pills"
+        ]
+      },
+      {
+        "place": "The gear locker",
+        "missing": "Beacon",
+        "words": [
+          "Skis",
+          "Poles",
+          "Boots",
+          "Helmets",
+          "Goggles",
+          "Gloves",
+          "Sleds",
+          "Ropes",
+          "Probes",
+          "Shovels",
+          "Packs",
+          "Jackets",
+          "Vests",
+          "Hooks",
+          "Racks",
+          "Radios",
+          "Straps",
+          "Lanterns",
+          "Flares",
+          "Harness"
+        ]
+      },
+      {
+        "place": "The radio room",
+        "missing": "Antenna",
+        "words": [
+          "Radio",
+          "Mic",
+          "Dials",
+          "Static",
+          "Cables",
+          "Wires",
+          "Code",
+          "Maps",
+          "Desk",
+          "Chair",
+          "Lamp",
+          "Log",
+          "Clock",
+          "Phone",
+          "Power",
+          "Switch",
+          "Signal",
+          "Tower",
+          "Panel"
+        ]
+      }
+    ],
+    "ending": "Eric had learned that Haldor kept the slopes open despite an avalanche risk to sell more tickets. Haldor took the splint from the first aid room so Eric could not treat himself, swapped his beacon in the gear locker and cut the antenna in the radio room so nobody could call for help. Britt noticed the clean cut."
+  },
+  "2027-01-27": {
+    "theme": "Piano recital",
+    "title": "Wrong note",
+    "story": "At the Winter Piano Recital, teacher Madame Odette Laurent was found at the foot of the stage stairs, her sheet music scattered around her. Eight students and parents had been backstage.",
+    "suspects": [
+      {
+        "name": "Alain",
+        "role": "a young pianist"
+      },
+      {
+        "name": "Otis",
+        "role": "a parent"
+      },
+      {
+        "name": "Claude",
+        "role": "the page turner"
+      },
+      {
+        "name": "Dorian",
+        "role": "a rival teacher"
+      },
+      {
+        "name": "Edith",
+        "role": "the hall manager"
+      },
+      {
+        "name": "Fabrice",
+        "role": "a tuner"
+      },
+      {
+        "name": "Gisele",
+        "role": "the accompanist"
+      },
+      {
+        "name": "Hugues",
+        "role": "a critic"
+      }
+    ],
+    "culprit": "Fabrice",
+    "chapters": [
+      {
+        "place": "The stage",
+        "missing": "Ribbon",
+        "words": [
+          "Piano",
+          "Bench",
+          "Keys",
+          "Pedals",
+          "Lights",
+          "Curtain",
+          "Stairs",
+          "Flowers",
+          "Chairs",
+          "Stand",
+          "Music",
+          "Notes",
+          "Scales",
+          "Chords",
+          "Lid",
+          "Bows",
+          "Spots",
+          "Floor",
+          "Wings",
+          "Flags"
+        ]
+      },
+      {
+        "place": "The green room",
+        "missing": "Hat box",
+        "words": [
+          "Mirror",
+          "Sofa",
+          "Water",
+          "Tea",
+          "Fruit",
+          "Coats",
+          "Hooks",
+          "Programs",
+          "Table",
+          "Towels",
+          "Lamp",
+          "Rug",
+          "Clock",
+          "Bags",
+          "Shoes",
+          "Flowers",
+          "Vase",
+          "Chairs",
+          "Door",
+          "Candy"
+        ]
+      },
+      {
+        "place": "The tuning closet",
+        "missing": "Tuning fork",
+        "words": [
+          "Hammers",
+          "Strings",
+          "Felt",
+          "Pegs",
+          "Wrench",
+          "Cloth",
+          "Wedges",
+          "Shelves",
+          "Rolls",
+          "Cases",
+          "Tools",
+          "Springs",
+          "Wire",
+          "Dust",
+          "Pads",
+          "Bench",
+          "Lamp",
+          "Latch",
+          "Brush"
+        ]
+      }
+    ],
+    "ending": "Odette had discovered that Fabrice was loosening piano strings on purpose so that his own pupils would shine. She caught him at the stage, so he knocked her down the stairs and slipped the ribbon into a hat box in the green room. He hid his tuning fork in the tuning closet, but Gisele recognized it."
+  },
+  "2027-01-28": {
+    "theme": "Firehouse chili cook-off",
+    "title": "Five alarm",
+    "story": "At the annual firehouse chili cook-off, judge and fire chief Walt Hargrove collapsed over a bowl of five alarm chili. Eight cooks had entered the contest.",
+    "suspects": [
+      {
+        "name": "Abner",
+        "role": "a rookie firefighter"
+      },
+      {
+        "name": "Bridie",
+        "role": "a rancher"
+      },
+      {
+        "name": "Cal",
+        "role": "the mayor"
+      },
+      {
+        "name": "Doris",
+        "role": "a diner owner"
+      },
+      {
+        "name": "Emory",
+        "role": "a paramedic"
+      },
+      {
+        "name": "Francie",
+        "role": "a retired chef"
+      },
+      {
+        "name": "Garrett",
+        "role": "a baker"
+      },
+      {
+        "name": "Hilda",
+        "role": "a dispatcher"
+      }
+    ],
+    "culprit": "Garrett",
+    "chapters": [
+      {
+        "place": "The tasting table",
+        "missing": "Spoon",
+        "words": [
+          "Bowls",
+          "Napkins",
+          "Crackers",
+          "Cups",
+          "Forks",
+          "Tickets",
+          "Votes",
+          "Cards",
+          "Cloth",
+          "Trays",
+          "Pitcher",
+          "Water",
+          "Milk",
+          "Bread",
+          "Beans",
+          "Cheese",
+          "Onions",
+          "Chili",
+          "Salt",
+          "Pepper"
+        ]
+      },
+      {
+        "place": "The apparatus bay",
+        "missing": "Hose",
+        "words": [
+          "Engines",
+          "Ladders",
+          "Boots",
+          "Helmets",
+          "Coats",
+          "Hooks",
+          "Lights",
+          "Sirens",
+          "Pumps",
+          "Valves",
+          "Floor",
+          "Pole",
+          "Bells",
+          "Tanks",
+          "Doors",
+          "Gear",
+          "Hydrant",
+          "Flares",
+          "Reels"
+        ]
+      },
+      {
+        "place": "The pantry",
+        "missing": "Cayenne",
+        "words": [
+          "Peppers",
+          "Cumin",
+          "Garlic",
+          "Paprika",
+          "Onions",
+          "Tomatoes",
+          "Cans",
+          "Sacks",
+          "Jars",
+          "Salt",
+          "Shelves",
+          "Beans",
+          "Oil",
+          "Sugar",
+          "Rice",
+          "Lids",
+          "Labels",
+          "Crates",
+          "Flour"
+        ]
+      }
+    ],
+    "ending": "Walt had learned that Garrett's winning recipe was stolen from a retired cook. Garrett stirred a toxic extract into the judge's spoon at the tasting table, rinsed the evidence through the hose in the apparatus bay and left an empty jar of cayenne in the pantry. Bridie picked it up."
+  },
+  "2027-01-29": {
+    "theme": "Magic show",
+    "title": "Vanishing act",
+    "story": "On the last night of the Marvel Theater's winter magic show, the Great Zander was found missing from the box he had just entered. He was found later behind the curtains. Eight people had been backstage.",
+    "suspects": [
+      {
+        "name": "Alder",
+        "role": "the assistant"
+      },
+      {
+        "name": "Bela",
+        "role": "a magician"
+      },
+      {
+        "name": "Cosmo",
+        "role": "a stagehand"
+      },
+      {
+        "name": "Dahlia",
+        "role": "the costume maker"
+      },
+      {
+        "name": "Emeric",
+        "role": "a rival"
+      },
+      {
+        "name": "Fenella",
+        "role": "the owner"
+      },
+      {
+        "name": "Gideon",
+        "role": "the lighting man"
+      },
+      {
+        "name": "Hilary",
+        "role": "a card dealer"
+      }
+    ],
+    "culprit": "Emeric",
+    "chapters": [
+      {
+        "place": "The stage",
+        "missing": "Wand",
+        "words": [
+          "Curtain",
+          "Smoke",
+          "Mirror",
+          "Cards",
+          "Doves",
+          "Hats",
+          "Cape",
+          "Silk",
+          "Lights",
+          "Drums",
+          "Steps",
+          "Cages",
+          "Hoops",
+          "Rope",
+          "Rings",
+          "Flowers",
+          "Chains",
+          "Flash",
+          "Trap"
+        ]
+      },
+      {
+        "place": "The prop room",
+        "missing": "Handcuffs",
+        "words": [
+          "Trunks",
+          "Hats",
+          "Locks",
+          "Keys",
+          "Chains",
+          "Swords",
+          "Cabinet",
+          "Wires",
+          "Sheets",
+          "Masks",
+          "Cloaks",
+          "Cards",
+          "Coins",
+          "Cups",
+          "Balls",
+          "Rabbit",
+          "Pipes",
+          "Lamps",
+          "Capes"
+        ]
+      },
+      {
+        "place": "The dressing room",
+        "missing": "Top hat",
+        "words": [
+          "Mirror",
+          "Powder",
+          "Wigs",
+          "Lights",
+          "Chair",
+          "Gloves",
+          "Boots",
+          "Capes",
+          "Brush",
+          "Rack",
+          "Cards",
+          "Lamps",
+          "Sofa",
+          "Hooks",
+          "Towels",
+          "Table",
+          "Shelf",
+          "Vase",
+          "Door",
+          "Case"
+        ]
+      }
+    ],
+    "ending": "Zander had refused to sell his greatest trick to Emeric. Emeric rigged the wand in the stage trap so the box would not open and then locked the handcuffs in the prop room. He hid a magician's top hat in the dressing room with a note to point the blame at Bela, but Fenella spotted the handwriting."
+  },
+  "2027-01-30": {
+    "theme": "Pond hockey tournament",
+    "title": "Overtime",
+    "story": "The Frozen Pond Hockey Tournament ended in a brawl. Referee Gordie Beck was found beyond the boards, a puck beside him. Eight players and officials had been on the ice.",
+    "suspects": [
+      {
+        "name": "Axel",
+        "role": "a goalie"
+      },
+      {
+        "name": "Bjorn",
+        "role": "a captain"
+      },
+      {
+        "name": "Cam",
+        "role": "a rookie"
+      },
+      {
+        "name": "Dex",
+        "role": "a coach"
+      },
+      {
+        "name": "Egon",
+        "role": "the scorekeeper"
+      },
+      {
+        "name": "Fritz",
+        "role": "a linesman"
+      },
+      {
+        "name": "Gus",
+        "role": "a fan"
+      },
+      {
+        "name": "Henrik",
+        "role": "the league president"
+      }
+    ],
+    "culprit": "Dex",
+    "chapters": [
+      {
+        "place": "The rink",
+        "missing": "Puck",
+        "words": [
+          "Ice",
+          "Goals",
+          "Nets",
+          "Boards",
+          "Lines",
+          "Sticks",
+          "Skates",
+          "Pads",
+          "Helmets",
+          "Gloves",
+          "Snow",
+          "Benches",
+          "Flags",
+          "Bells",
+          "Tape",
+          "Shovels",
+          "Faceoff",
+          "Whistles",
+          "Clock",
+          "Crowd"
+        ]
+      },
+      {
+        "place": "The penalty box",
+        "missing": "Whistle",
+        "words": [
+          "Bench",
+          "Door",
+          "Glass",
+          "Seat",
+          "Timer",
+          "Clock",
+          "Rule",
+          "Foul",
+          "Hook",
+          "Elbow",
+          "Trip",
+          "Slash",
+          "Penalty",
+          "Light",
+          "Fans",
+          "Boards",
+          "Lines",
+          "Stick",
+          "Net"
+        ]
+      },
+      {
+        "place": "The scorer table",
+        "missing": "Scoresheet",
+        "words": [
+          "Clock",
+          "Pens",
+          "Cards",
+          "Horn",
+          "Board",
+          "Tally",
+          "Goals",
+          "Names",
+          "Sheets",
+          "Folders",
+          "Stamps",
+          "Calls",
+          "Mic",
+          "Phone",
+          "Light",
+          "Binder",
+          "Pencils",
+          "Notes",
+          "Table",
+          "Lamp"
+        ]
+      }
+    ],
+    "ending": "Gordie had been about to report Dex for paying players under the table. Dex pushed the referee off the rink and knocked him unconscious with a puck, then stole his whistle from the penalty box. He changed the scoresheet at the scorer table, but Egon kept a carbon copy."
+  },
+  "2027-01-31": {
+    "theme": "Seed catalog office",
+    "title": "Spring promise",
+    "story": "On the last day of January, the owner of Bloomfield Seeds, Opal Winters, was found dead among stacks of seed catalogs. Spring orders were due. Eight people worked in the office.",
+    "suspects": [
+      {
+        "name": "Alwin",
+        "role": "the clerk"
+      },
+      {
+        "name": "Bryn",
+        "role": "a grower"
+      },
+      {
+        "name": "Cato",
+        "role": "a printer"
+      },
+      {
+        "name": "Dulcie",
+        "role": "a designer"
+      },
+      {
+        "name": "Ewart",
+        "role": "a packer"
+      },
+      {
+        "name": "Fenn",
+        "role": "a driver"
+      },
+      {
+        "name": "Gilda",
+        "role": "the accountant"
+      },
+      {
+        "name": "Heron",
+        "role": "an investor"
+      }
+    ],
+    "culprit": "Heron",
+    "chapters": [
+      {
+        "place": "The packing floor",
+        "missing": "Seeds",
+        "words": [
+          "Packets",
+          "Labels",
+          "Scoops",
+          "Scales",
+          "Tape",
+          "Belts",
+          "Bins",
+          "Sacks",
+          "Stamps",
+          "Lids",
+          "Trays",
+          "Twine",
+          "Cartons",
+          "Crates",
+          "Rolls",
+          "Shelves",
+          "Carts",
+          "Glue",
+          "Gloves"
+        ]
+      },
+      {
+        "place": "The print room",
+        "missing": "Proof",
+        "words": [
+          "Ink",
+          "Paper",
+          "Presses",
+          "Plates",
+          "Rollers",
+          "Sheets",
+          "Colors",
+          "Fonts",
+          "Type",
+          "Covers",
+          "Pages",
+          "Prints",
+          "Cutter",
+          "Binder",
+          "Stacks",
+          "Folds",
+          "Smudges",
+          "Edges",
+          "Racks",
+          "Dyes"
+        ]
+      },
+      {
+        "place": "The greenhouse",
+        "missing": "Seedling",
+        "words": [
+          "Pots",
+          "Trays",
+          "Soil",
+          "Water",
+          "Sprouts",
+          "Heat",
+          "Lamps",
+          "Glass",
+          "Fans",
+          "Leaves",
+          "Stems",
+          "Roots",
+          "Mist",
+          "Hoses",
+          "Shelves",
+          "Tags",
+          "Vents",
+          "Cans",
+          "Peat",
+          "Sand"
+        ]
+      }
+    ],
+    "ending": "Opal had discovered that Heron's investment was a scheme to buy the company cheaply and sell its land. He took a packet of seeds from the packing floor, laced it with poison, left his proof sheet in the print room and planted a seedling in the greenhouse to look innocent. Bryn recognized the odd seeds."
+  }
+}

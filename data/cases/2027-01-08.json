@@ -1,0 +1,712 @@
+{
+ "date": "2027-01-08",
+ "number": 55,
+ "theme": "Winter farmers market",
+ "title": "Root cellar",
+ "story": "At the Saturday indoor farmers market, Orchard Row's oldest apple grower, Amos Pickett, was found behind his stall. Eight vendors and shoppers had been near his table.",
+ "suspects": [
+  {
+   "name": "Agatha",
+   "role": "a jam maker"
+  },
+  {
+   "name": "Barton",
+   "role": "a cheese seller"
+  },
+  {
+   "name": "Cecily",
+   "role": "a shopper"
+  },
+  {
+   "name": "Dewey",
+   "role": "a honey seller"
+  },
+  {
+   "name": "Esther",
+   "role": "his rival grower"
+  },
+  {
+   "name": "Felix",
+   "role": "the market manager"
+  },
+  {
+   "name": "Gladys",
+   "role": "a baker"
+  },
+  {
+   "name": "Horace",
+   "role": "his nephew"
+  }
+ ],
+ "culprit": "Gladys",
+ "ending": "Amos had told the market manager that Gladys was selling store-bought pies as her own. Gladys followed him from the cheese stall, where she swiped a piece of rind, then used a whisk from the bakery counter. She hid a cider jug with his name on it in the root cellar, where Horace found it two days later.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The cheese stall",
+   "grid": [
+    "WRIGTETH",
+    "ISCLOTHS",
+    "CDOOSUWN",
+    "TUHLWEDN",
+    "AMREICOA",
+    "NTADSVIN",
+    "BRIESSEA",
+    "NAWEDGES"
+   ],
+   "words": [
+    {
+     "w": "Brie",
+     "k": "BRIE",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Cloths",
+     "k": "CLOTHS",
+     "r": 1,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Curds",
+     "k": "CURDS",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Gouda",
+     "k": "GOUDA",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Olives",
+     "k": "OLIVES",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Rind",
+     "k": "RIND",
+     "missing": true
+    },
+    {
+     "w": "Swiss",
+     "k": "SWISS",
+     "r": 2,
+     "c": 4,
+     "d": "S"
+    },
+    {
+     "w": "Wedges",
+     "k": "WEDGES",
+     "r": 7,
+     "c": 2,
+     "d": "E"
+    }
+   ],
+   "missing": "Rind",
+   "message": "WRITE THIS DOWN THE NAME CONTAINS AN A",
+   "clue": {
+    "key": "has:A",
+    "text": "The name has the letter A."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The bakery counter",
+   "grid": [
+    "SCONESCWR",
+    "NORPACOIT",
+    "LETHTROIS",
+    "BODSOUKWN",
+    "NUAOLMIET",
+    "TENVEBERR",
+    "YINSESSTH",
+    "BAGELSENA",
+    "MSNIFFUME"
+   ],
+   "words": [
+    {
+     "w": "Apron",
+     "k": "APRON",
+     "r": 1,
+     "c": 4,
+     "d": "W"
+    },
+    {
+     "w": "Bagels",
+     "k": "BAGELS",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Buns",
+     "k": "BUNS",
+     "r": 3,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Cookies",
+     "k": "COOKIES",
+     "r": 0,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Crumbs",
+     "k": "CRUMBS",
+     "r": 1,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Loaves",
+     "k": "LOAVES",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Muffins",
+     "k": "MUFFINS",
+     "r": 8,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Scones",
+     "k": "SCONES",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Whisk",
+     "k": "WHISK",
+     "missing": true
+    },
+    {
+     "w": "Yeast",
+     "k": "YEAST",
+     "r": 6,
+     "c": 0,
+     "d": "NE"
+    }
+   ],
+   "missing": "Whisk",
+   "message": "WRITE THIS DOWN NO LETTER R IN THE NAME",
+   "clue": {
+    "key": "no:R",
+    "text": "The name has no letter R."
+   },
+   "leftover": [
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The root cellar",
+   "grid": [
+    "TRCUSSTMET",
+    "SBOSTHENAM",
+    "EABQEEENDS",
+    "LRWUKTSWHE",
+    "KREASIAETO",
+    "CEBSASLRHT",
+    "ILSHBVRACA",
+    "PSNRETNALT",
+    "CONSSONAJO",
+    "NTURNIPSTP"
+   ],
+   "words": [
+    {
+     "w": "Barrels",
+     "k": "BARRELS",
+     "r": 1,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Baskets",
+     "k": "BASKETS",
+     "r": 6,
+     "c": 4,
+     "d": "N"
+    },
+    {
+     "w": "Cider jug",
+     "k": "CIDERJUG",
+     "missing": true
+    },
+    {
+     "w": "Cobwebs",
+     "k": "COBWEBS",
+     "r": 0,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Crates",
+     "k": "CRATES",
+     "r": 6,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Jars",
+     "k": "JARS",
+     "r": 8,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Lantern",
+     "k": "LANTERN",
+     "r": 7,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Pickles",
+     "k": "PICKLES",
+     "r": 7,
+     "c": 0,
+     "d": "N"
+    },
+    {
+     "w": "Potatoes",
+     "k": "POTATOES",
+     "r": 9,
+     "c": 9,
+     "d": "N"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 2,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Squash",
+     "k": "SQUASH",
+     "r": 1,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Turnips",
+     "k": "TURNIPS",
+     "r": 9,
+     "c": 1,
+     "d": "E"
+    }
+   ],
+   "missing": "Cider jug",
+   "message": "TRUST ME THE NAME ENDS WITH A CONSONANT",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.2
+  }
+ ]
+}

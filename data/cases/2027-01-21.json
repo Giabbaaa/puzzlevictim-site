@@ -1,0 +1,759 @@
+{
+ "date": "2027-01-21",
+ "number": 68,
+ "theme": "Thrift store",
+ "title": "Secondhand",
+ "story": "At the Second Chance thrift store, volunteer manager Beatrice Lund was found among the coat racks after closing. Every donation that week had been sorted by hand. Eight people had keys or errands.",
+ "suspects": [
+  {
+   "name": "Aldis",
+   "role": "a volunteer"
+  },
+  {
+   "name": "Bonnie",
+   "role": "a regular shopper"
+  },
+  {
+   "name": "Curt",
+   "role": "the driver"
+  },
+  {
+   "name": "Dolph",
+   "role": "a collector"
+  },
+  {
+   "name": "Esme",
+   "role": "the cashier"
+  },
+  {
+   "name": "Fabia",
+   "role": "a seamstress"
+  },
+  {
+   "name": "Gunnar",
+   "role": "a dealer"
+  },
+  {
+   "name": "Hester",
+   "role": "the pastor"
+  }
+ ],
+ "culprit": "Gunnar",
+ "ending": "Beatrice had found that Gunnar was taking valuables from every crate at the donation door and selling them as his own. He took a valuable locket from the jewelry case to pay a debt and locked Beatrice in the back office with the old safe, hoping she would stay quiet. Esme heard the muffled knocks from the coat racks.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The donation door",
+   "grid": [
+    "BOOKSWRD",
+    "JITETHII",
+    "HEBSDOLS",
+    "WAAENTAH",
+    "HETNLNME",
+    "AMESSTPS",
+    "COCOATSN",
+    "TAINSANA"
+   ],
+   "words": [
+    {
+     "w": "Belts",
+     "k": "BELTS",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Books",
+     "k": "BOOKS",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Coats",
+     "k": "COATS",
+     "r": 6,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Crate",
+     "k": "CRATE",
+     "missing": true
+    },
+    {
+     "w": "Dishes",
+     "k": "DISHES",
+     "r": 0,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Hats",
+     "k": "HATS",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Jeans",
+     "k": "JEANS",
+     "r": 1,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Lamps",
+     "k": "LAMPS",
+     "r": 2,
+     "c": 6,
+     "d": "S"
+    }
+   ],
+   "missing": "Crate",
+   "message": "WRITE THIS DOWN THE NAME CONTAINS AN A",
+   "clue": {
+    "key": "has:A",
+    "text": "The name has the letter A."
+   },
+   "leftover": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The jewelry case",
+   "grid": [
+    "SPSALCWTR",
+    "IBSTETEYH",
+    "IRSIDVAOW",
+    "NOTPLRHEN",
+    "AOMETVEEN",
+    "DCVASWEIT",
+    "CHARMSHRA",
+    "CEOLNSONA",
+    "NSTSNIAHC"
+   ],
+   "words": [
+    {
+     "w": "Brooches",
+     "k": "BROOCHES",
+     "r": 1,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Chains",
+     "k": "CHAINS",
+     "r": 8,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Charms",
+     "k": "CHARMS",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Clasps",
+     "k": "CLASPS",
+     "r": 0,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Locket",
+     "k": "LOCKET",
+     "missing": true
+    },
+    {
+     "w": "Pearls",
+     "k": "PEARLS",
+     "r": 3,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Silver",
+     "k": "SILVER",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Tray",
+     "k": "TRAY",
+     "r": 4,
+     "c": 4,
+     "d": "NE"
+    },
+    {
+     "w": "Velvet",
+     "k": "VELVET",
+     "r": 5,
+     "c": 2,
+     "d": "NE"
+    }
+   ],
+   "missing": "Locket",
+   "message": "WRITE THIS DOWN THE NAME ENDS WITH A CONSONANT",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     2
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The back office",
+   "grid": [
+    "RPHONEINSO",
+    "SETSHELFRD",
+    "EHGSTAPLER",
+    "LSIDCCESDC",
+    "IADSEHKTLH",
+    "FCETNLAOON",
+    "AMEASICIFT",
+    "ARTMSKOWRI",
+    "SREPAPTCHA",
+    "CONSSONANT"
+   ],
+   "words": [
+    {
+     "w": "Cash",
+     "k": "CASH",
+     "r": 5,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Chair",
+     "k": "CHAIR",
+     "r": 3,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 3,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Coins",
+     "k": "COINS",
+     "r": 8,
+     "c": 7,
+     "d": "NW"
+    },
+    {
+     "w": "Desk",
+     "k": "DESK",
+     "r": 1,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Files",
+     "k": "FILES",
+     "r": 5,
+     "c": 0,
+     "d": "N"
+    },
+    {
+     "w": "Folders",
+     "k": "FOLDERS",
+     "r": 6,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Ledger",
+     "k": "LEDGER",
+     "r": 5,
+     "c": 5,
+     "d": "NW"
+    },
+    {
+     "w": "Papers",
+     "k": "PAPERS",
+     "r": 8,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Phone",
+     "k": "PHONE",
+     "r": 0,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Safe",
+     "k": "SAFE",
+     "missing": true
+    },
+    {
+     "w": "Shelf",
+     "k": "SHELF",
+     "r": 1,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Stamps",
+     "k": "STAMPS",
+     "r": 4,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Stapler",
+     "k": "STAPLER",
+     "r": 2,
+     "c": 3,
+     "d": "E"
+    }
+   ],
+   "missing": "Safe",
+   "message": "I NOTICED THE NAME STARTS WITH A CONSONANT",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.3
+  }
+ ]
+}

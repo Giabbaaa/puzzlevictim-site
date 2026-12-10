@@ -1,0 +1,761 @@
+{
+ "date": "2027-01-25",
+ "number": 72,
+ "theme": "Greenhouse",
+ "title": "Out of season",
+ "story": "In the Hartley greenhouse, orchid grower Violet Crane was found among her rarest blooms on the coldest morning of the year. The heaters were off. Eight people had visited that week.",
+ "suspects": [
+  {
+   "name": "Arden",
+   "role": "an apprentice"
+  },
+  {
+   "name": "Basil",
+   "role": "a gardener"
+  },
+  {
+   "name": "Clover",
+   "role": "a florist"
+  },
+  {
+   "name": "Dion",
+   "role": "a rival grower"
+  },
+  {
+   "name": "Elmer",
+   "role": "the handyman"
+  },
+  {
+   "name": "Flor",
+   "role": "a customer"
+  },
+  {
+   "name": "Garnet",
+   "role": "a botanist"
+  },
+  {
+   "name": "Heidi",
+   "role": "her niece"
+  }
+ ],
+ "culprit": "Basil",
+ "ending": "Violet had found that Basil was cutting rare orchid stems and selling them to a florist in the city. He took a prized orchid from her house, hid a trowel in the potting shed and turned off the thermostat in the boiler closet, so the cold would kill her flowers and blame would fall on Elmer. Heidi found the cut stems in the freezer.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The orchid house",
+   "grid": [
+    "LABELSTR",
+    "USTMEFTH",
+    "SHADEVOE",
+    "SGHOSESG",
+    "NTLAMNEI",
+    "SFEAITVE",
+    "LETMSSTE",
+    "RSLOSSNG"
+   ],
+   "words": [
+    {
+     "w": "Fog",
+     "k": "FOG",
+     "r": 1,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Glass",
+     "k": "GLASS",
+     "r": 3,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Hoses",
+     "k": "HOSES",
+     "r": 3,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Labels",
+     "k": "LABELS",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Orchid",
+     "k": "ORCHID",
+     "missing": true
+    },
+    {
+     "w": "Shade",
+     "k": "SHADE",
+     "r": 2,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Stems",
+     "k": "STEMS",
+     "r": 3,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Vents",
+     "k": "VENTS",
+     "r": 2,
+     "c": 5,
+     "d": "S"
+    }
+   ],
+   "missing": "Orchid",
+   "message": "TRUST ME THE NAME IS FIVE LETTERS LONG",
+   "clue": {
+    "key": "len:5",
+    "text": "The name has 5 letters."
+   },
+   "leftover": [
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The potting shed",
+   "grid": [
+    "WRITSSSBE",
+    "STHKIATOC",
+    "SHCDONAOL",
+    "SAEWNDKTO",
+    "SHGLOVEST",
+    "THEEVNSAH",
+    "MSPADESEH",
+    "ASYARPSSN",
+    "OLETTSERD"
+   ],
+   "words": [
+    {
+     "w": "Boots",
+     "k": "BOOTS",
+     "r": 0,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Cloth",
+     "k": "CLOTH",
+     "r": 1,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 4,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Sacks",
+     "k": "SACKS",
+     "r": 4,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Sand",
+     "k": "SAND",
+     "r": 0,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Shears",
+     "k": "SHEARS",
+     "r": 3,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 1,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Spades",
+     "k": "SPADES",
+     "r": 6,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Sprays",
+     "k": "SPRAYS",
+     "r": 7,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Stakes",
+     "k": "STAKES",
+     "r": 0,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Trowel",
+     "k": "TROWEL",
+     "missing": true
+    }
+   ],
+   "missing": "Trowel",
+   "message": "WRITE THIS DOWN THE NAME HAS NO LETTER D",
+   "clue": {
+    "key": "no:D",
+    "text": "The name has no letter D."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The boiler closet",
+   "grid": [
+    "RWRITSPMUP",
+    "HOSEETEHIF",
+    "SSODOSWSAN",
+    "LWTLWHENUE",
+    "AFIIFPSGCF",
+    "IITRIREAAS",
+    "DCTPELVUBE",
+    "HLAMPSLGLT",
+    "TERISNAEEO",
+    "TAVOWEVSSL"
+   ],
+   "words": [
+    {
+     "w": "Cables",
+     "k": "CABLES",
+     "r": 4,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Dials",
+     "k": "DIALS",
+     "r": 6,
+     "c": 0,
+     "d": "N"
+    },
+    {
+     "w": "Fans",
+     "k": "FANS",
+     "r": 1,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Floor",
+     "k": "FLOOR",
+     "r": 4,
+     "c": 4,
+     "d": "NW"
+    },
+    {
+     "w": "Fuses",
+     "k": "FUSES",
+     "r": 4,
+     "c": 9,
+     "d": "NW"
+    },
+    {
+     "w": "Gauges",
+     "k": "GAUGES",
+     "r": 4,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Hose",
+     "k": "HOSE",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Lamps",
+     "k": "LAMPS",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Pipes",
+     "k": "PIPES",
+     "r": 6,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Pumps",
+     "k": "PUMPS",
+     "r": 0,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Switch",
+     "k": "SWITCH",
+     "r": 2,
+     "c": 5,
+     "d": "SW"
+    },
+    {
+     "w": "Thermostat",
+     "k": "THERMOSTAT",
+     "missing": true
+    },
+    {
+     "w": "Valves",
+     "k": "VALVES",
+     "r": 9,
+     "c": 6,
+     "d": "N"
+    },
+    {
+     "w": "Wires",
+     "k": "WIRES",
+     "r": 3,
+     "c": 1,
+     "d": "SE"
+    }
+   ],
+   "missing": "Thermostat",
+   "message": "WRITE THIS DOWN THE FIRST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

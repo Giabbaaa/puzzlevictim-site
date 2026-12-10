@@ -1,0 +1,685 @@
+{
+ "date": "2027-01-22",
+ "number": 69,
+ "theme": "Knitting circle",
+ "title": "Dropped stitch",
+ "story": "The Wednesday Knitting Circle met in the back of a yarn shop. Their leader, Prudence Wick, was found slumped in her armchair with a half-finished scarf in her lap. Eight members had been knitting beside her.",
+ "suspects": [
+  {
+   "name": "Agnes",
+   "role": "the shop owner"
+  },
+  {
+   "name": "Blythe",
+   "role": "a grandmother"
+  },
+  {
+   "name": "Coral",
+   "role": "a nurse"
+  },
+  {
+   "name": "Delia",
+   "role": "a schoolteacher"
+  },
+  {
+   "name": "Edie",
+   "role": "a newcomer"
+  },
+  {
+   "name": "Faith",
+   "role": "a baker"
+  },
+  {
+   "name": "Gert",
+   "role": "a widow"
+  },
+  {
+   "name": "Honor",
+   "role": "a quilter"
+  }
+ ],
+ "culprit": "Delia",
+ "ending": "Prudence had seen Delia copy her award-winning pattern and enter it in the county contest. Delia put poison on a biscuit from the tea table, took a thimble from the sewing room to cover her own tracks and dropped a skein of blue wool beside the armchair, which Edie noticed at once.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The yarn wall",
+   "grid": [
+    "TISAWTHA",
+    "SHELVESB",
+    "TCRTDHEA",
+    "NOOEAYMS",
+    "ETCLAOEK",
+    "NTTAODIE",
+    "MOHAIRST",
+    "NNSANLSS"
+   ],
+   "words": [
+    {
+     "w": "Baskets",
+     "k": "BASKETS",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Colors",
+     "k": "COLORS",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Cotton",
+     "k": "COTTON",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Dye",
+     "k": "DYE",
+     "r": 2,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Mohair",
+     "k": "MOHAIR",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Skein",
+     "k": "SKEIN",
+     "missing": true
+    },
+    {
+     "w": "Threads",
+     "k": "THREADS",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    }
+   ],
+   "missing": "Skein",
+   "message": "I SAW THAT THE NAME CONTAINS AN L",
+   "clue": {
+    "key": "has:L",
+    "text": "The name has the letter L."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The tea table",
+   "grid": [
+    "SAUCERSIC",
+    "AUSNTEELS",
+    "LLGPTCYEO",
+    "UTHAOLNME",
+    "NALMROEOH",
+    "APSSCTNNN",
+    "OLPSEHTST",
+    "EUKETTLER",
+    "CSNIKPANR"
+   ],
+   "words": [
+    {
+     "w": "Biscuit",
+     "k": "BISCUIT",
+     "missing": true
+    },
+    {
+     "w": "Cloth",
+     "k": "CLOTH",
+     "r": 2,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Cups",
+     "k": "CUPS",
+     "r": 8,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Kettle",
+     "k": "KETTLE",
+     "r": 7,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Lemon",
+     "k": "LEMON",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Napkins",
+     "k": "NAPKINS",
+     "r": 8,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Plates",
+     "k": "PLATES",
+     "r": 5,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Saucers",
+     "k": "SAUCERS",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Scones",
+     "k": "SCONES",
+     "r": 6,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Spoons",
+     "k": "SPOONS",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Sugar",
+     "k": "SUGAR",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    }
+   ],
+   "missing": "Biscuit",
+   "message": "I CAN TELL YOU THE NAME HAS NO LETTER R",
+   "clue": {
+    "key": "no:R",
+    "text": "The name has no letter R."
+   },
+   "leftover": [
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The sewing room",
+   "grid": [
+    "SROSSICSIS",
+    "DAERHTKNON",
+    "WTZIPPERSA",
+    "HSNEBNANFP",
+    "CEOMEOOAAS",
+    "LVRHCTBTAD",
+    "OEIHTRTBRS",
+    "TEAUIEFAII",
+    "HLBCRVOELN",
+    "KSENTBTERS"
+   ],
+   "words": [
+    {
+     "w": "Board",
+     "k": "BOARD",
+     "r": 9,
+     "c": 5,
+     "d": "NE"
+    },
+    {
+     "w": "Bobbin",
+     "k": "BOBBIN",
+     "r": 3,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Buttons",
+     "k": "BUTTONS",
+     "r": 8,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Chalk",
+     "k": "CHALK",
+     "r": 5,
+     "c": 4,
+     "d": "SW"
+    },
+    {
+     "w": "Cloth",
+     "k": "CLOTH",
+     "r": 4,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Fabric",
+     "k": "FABRIC",
+     "r": 3,
+     "c": 8,
+     "d": "SW"
+    },
+    {
+     "w": "Iron",
+     "k": "IRON",
+     "r": 6,
+     "c": 2,
+     "d": "N"
+    },
+    {
+     "w": "Pattern",
+     "k": "PATTERN",
+     "r": 3,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Scissors",
+     "k": "SCISSORS",
+     "r": 0,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Sleeves",
+     "k": "SLEEVES",
+     "r": 9,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Snaps",
+     "k": "SNAPS",
+     "r": 0,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Thimble",
+     "k": "THIMBLE",
+     "missing": true
+    },
+    {
+     "w": "Thread",
+     "k": "THREAD",
+     "r": 1,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Zippers",
+     "k": "ZIPPERS",
+     "r": 2,
+     "c": 2,
+     "d": "E"
+    }
+   ],
+   "missing": "Thimble",
+   "message": "I KNOW THE NAME HAS FIVE LETTERS",
+   "clue": {
+    "key": "len:5",
+    "text": "The name has 5 letters."
+   },
+   "leftover": [
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

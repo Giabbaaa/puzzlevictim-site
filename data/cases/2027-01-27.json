@@ -1,0 +1,754 @@
+{
+ "date": "2027-01-27",
+ "number": 74,
+ "theme": "Piano recital",
+ "title": "Wrong note",
+ "story": "At the Winter Piano Recital, teacher Madame Odette Laurent was found at the foot of the stage stairs, her sheet music scattered around her. Eight students and parents had been backstage.",
+ "suspects": [
+  {
+   "name": "Alain",
+   "role": "a young pianist"
+  },
+  {
+   "name": "Otis",
+   "role": "a parent"
+  },
+  {
+   "name": "Claude",
+   "role": "the page turner"
+  },
+  {
+   "name": "Dorian",
+   "role": "a rival teacher"
+  },
+  {
+   "name": "Edith",
+   "role": "the hall manager"
+  },
+  {
+   "name": "Fabrice",
+   "role": "a tuner"
+  },
+  {
+   "name": "Gisele",
+   "role": "the accompanist"
+  },
+  {
+   "name": "Hugues",
+   "role": "a critic"
+  }
+ ],
+ "culprit": "Fabrice",
+ "ending": "Odette had discovered that Fabrice was loosening piano strings on purpose so that his own pupils would shine. She caught him at the stage, so he knocked her down the stairs and slipped the ribbon into a hat box in the green room. He hid his tuning fork in the tuning closet, but Gisele recognized it.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The stage",
+   "grid": [
+    "FWCRITET",
+    "LLHHISDO",
+    "APOLOWNT",
+    "GEHOIREN",
+    "SDAMRDDE",
+    "CAOWINGS",
+    "NLIGHTST",
+    "ASINSANA"
+   ],
+   "words": [
+    {
+     "w": "Chords",
+     "k": "CHORDS",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Flags",
+     "k": "FLAGS",
+     "r": 0,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Floor",
+     "k": "FLOOR",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Lid",
+     "k": "LID",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Lights",
+     "k": "LIGHTS",
+     "r": 6,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Pedals",
+     "k": "PEDALS",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Ribbon",
+     "k": "RIBBON",
+     "missing": true
+    },
+    {
+     "w": "Wings",
+     "k": "WINGS",
+     "r": 5,
+     "c": 3,
+     "d": "E"
+    }
+   ],
+   "missing": "Ribbon",
+   "message": "WRITE THIS DOWN THE NAME CONTAINS AN A",
+   "clue": {
+    "key": "has:A",
+    "text": "The name has the letter A."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The green room",
+   "grid": [
+    "WRILTETHS",
+    "ISCDAOWRP",
+    "NTHHEMESR",
+    "RMECAWPHO",
+    "IISNOIOOG",
+    "DRILNARER",
+    "TRFHENTSA",
+    "TOWELSASM",
+    "MRKCOLCES"
+   ],
+   "words": [
+    {
+     "w": "Chairs",
+     "k": "CHAIRS",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 8,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Coats",
+     "k": "COATS",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Flowers",
+     "k": "FLOWERS",
+     "r": 6,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Hat box",
+     "k": "HATBOX",
+     "missing": true
+    },
+    {
+     "w": "Lamp",
+     "k": "LAMP",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Mirror",
+     "k": "MIRROR",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Programs",
+     "k": "PROGRAMS",
+     "r": 1,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Shoes",
+     "k": "SHOES",
+     "r": 2,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Towels",
+     "k": "TOWELS",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    }
+   ],
+   "missing": "Hat box",
+   "message": "WRITE THIS DOWN THERE IS NO D IN THE NAME",
+   "clue": {
+    "key": "no:D",
+    "text": "The name has no letter D."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The tuning closet",
+   "grid": [
+    "WRISHELVES",
+    "TETSEGDEWH",
+    "BENCHISDRO",
+    "WNRCTBHEEP",
+    "FITORSRSNE",
+    "TASULLECCG",
+    "LESLTLLSHS",
+    "THDEOOSAAR",
+    "ISANTOOTMC",
+    "AVPHOWTELP"
+   ],
+   "words": [
+    {
+     "w": "Bench",
+     "k": "BENCH",
+     "r": 2,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Brush",
+     "k": "BRUSH",
+     "r": 3,
+     "c": 5,
+     "d": "SW"
+    },
+    {
+     "w": "Cases",
+     "k": "CASES",
+     "r": 8,
+     "c": 9,
+     "d": "NW"
+    },
+    {
+     "w": "Cloth",
+     "k": "CLOTH",
+     "r": 5,
+     "c": 7,
+     "d": "SW"
+    },
+    {
+     "w": "Lamp",
+     "k": "LAMP",
+     "r": 6,
+     "c": 6,
+     "d": "SE"
+    },
+    {
+     "w": "Latch",
+     "k": "LATCH",
+     "r": 6,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Pads",
+     "k": "PADS",
+     "r": 9,
+     "c": 2,
+     "d": "N"
+    },
+    {
+     "w": "Pegs",
+     "k": "PEGS",
+     "r": 3,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Rolls",
+     "k": "ROLLS",
+     "r": 3,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 0,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Tools",
+     "k": "TOOLS",
+     "r": 9,
+     "c": 6,
+     "d": "NW"
+    },
+    {
+     "w": "Tuning fork",
+     "k": "TUNINGFORK",
+     "missing": true
+    },
+    {
+     "w": "Wedges",
+     "k": "WEDGES",
+     "r": 1,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Wrench",
+     "k": "WRENCH",
+     "r": 1,
+     "c": 8,
+     "d": "S"
+    }
+   ],
+   "missing": "Tuning fork",
+   "message": "WRITE THIS DOWN THE FIRST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

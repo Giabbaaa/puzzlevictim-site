@@ -1,0 +1,719 @@
+{
+ "date": "2027-01-04",
+ "number": 51,
+ "theme": "Curling club",
+ "title": "Last stone",
+ "story": "The Maple Leaf Curling Rink was holding its season final when Skip Ruth Halloran, who had won the title six times, was found in the warm room after her last stone. Eight people had been at the rink that evening.",
+ "suspects": [
+  {
+   "name": "Ames",
+   "role": "the ice maker"
+  },
+  {
+   "name": "Bess",
+   "role": "her vice skip"
+  },
+  {
+   "name": "Colin",
+   "role": "a young curler"
+  },
+  {
+   "name": "Dilys",
+   "role": "the club secretary"
+  },
+  {
+   "name": "Eben",
+   "role": "a rival skip"
+  },
+  {
+   "name": "Flora",
+   "role": "the scorekeeper"
+  },
+  {
+   "name": "Gabe",
+   "role": "the bartender"
+  },
+  {
+   "name": "Hugh",
+   "role": "her husband"
+  }
+ ],
+ "culprit": "Dilys",
+ "ending": "Ruth had found out that Dilys was selling the club's old trophies and keeping the money. Dilys slipped a sleeping powder into Ruth's thermos in the warm room, and Ruth, who always kept her last stone for luck, was gone before anyone realized the lights had been left on over the ice. Dilys threw the thermos into a broom bag in the equipment shed, where Colin found it on Monday while looking for a pebbler.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The ice sheet",
+   "grid": [
+    "HRIAMHCC",
+    "EAIRTAHA",
+    "ILNNNCAT",
+    "HEADGKLS",
+    "NAMNLSKK",
+    "ECSHEETI",
+    "ONPADSTP",
+    "AINSANLS"
+   ],
+   "words": [
+    {
+     "w": "Chalk",
+     "k": "CHALK",
+     "r": 0,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Hacks",
+     "k": "HACKS",
+     "r": 0,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Handle",
+     "k": "HANDLE",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Lanes",
+     "k": "LANES",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Pads",
+     "k": "PADS",
+     "r": 6,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Rings",
+     "k": "RINGS",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Sheet",
+     "k": "SHEET",
+     "r": 5,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Skips",
+     "k": "SKIPS",
+     "r": 3,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Stone",
+     "k": "STONE",
+     "missing": true
+    }
+   ],
+   "missing": "Stone",
+   "message": "I AM CERTAIN THE NAME CONTAINS AN L",
+   "clue": {
+    "key": "has:L",
+    "text": "The name has the letter L."
+   },
+   "leftover": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The warm room",
+   "grid": [
+    "ICWFANTEL",
+    "RADIATORS",
+    "LPBRNYONU",
+    "PLTEHDIEN",
+    "HACPNKOAM",
+    "OQELPCHWA",
+    "TUSAONHOS",
+    "OENCLCEET",
+    "SSTEERKNS"
+   ],
+   "words": [
+    {
+     "w": "Benches",
+     "k": "BENCHES",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 4,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Fireplace",
+     "k": "FIREPLACE",
+     "r": 0,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Napkins",
+     "k": "NAPKINS",
+     "r": 7,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Photos",
+     "k": "PHOTOS",
+     "r": 3,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Plaques",
+     "k": "PLAQUES",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Radiator",
+     "k": "RADIATOR",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Thermos",
+     "k": "THERMOS",
+     "missing": true
+    },
+    {
+     "w": "Windows",
+     "k": "WINDOWS",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    }
+   ],
+   "missing": "Thermos",
+   "message": "I CAN TELL YOU THE NAME HAS NO LETTER N",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.5
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The equipment shed",
+   "grid": [
+    "ICARNTTESL",
+    "SEVLEHSPPG",
+    "LYOKSDEUML",
+    "THCTEBDNUO",
+    "AUOMBEEAPV",
+    "BOSLRNDSLE",
+    "BWELOCKERS",
+    "IRSNOZZLET",
+    "HAOCMSPRAT",
+    "ONHSSONANT"
+   ],
+   "words": [
+    {
+     "w": "Boots",
+     "k": "BOOTS",
+     "r": 6,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Broom bag",
+     "k": "BROOMBAG",
+     "missing": true
+    },
+    {
+     "w": "Brooms",
+     "k": "BROOMS",
+     "r": 4,
+     "c": 4,
+     "d": "S"
+    },
+    {
+     "w": "Bucket",
+     "k": "BUCKET",
+     "r": 5,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 1,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Hoses",
+     "k": "HOSES",
+     "r": 9,
+     "c": 2,
+     "d": "N"
+    },
+    {
+     "w": "Ladder",
+     "k": "LADDER",
+     "r": 5,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Locker",
+     "k": "LOCKER",
+     "r": 6,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Nozzle",
+     "k": "NOZZLE",
+     "r": 7,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Pebbler",
+     "k": "PEBBLER",
+     "r": 1,
+     "c": 7,
+     "d": "SW"
+    },
+    {
+     "w": "Pumps",
+     "k": "PUMPS",
+     "r": 4,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 1,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Tarps",
+     "k": "TARPS",
+     "r": 8,
+     "c": 9,
+     "d": "W"
+    }
+   ],
+   "missing": "Broom bag",
+   "message": "I CAN TELL YOU THE NAME ENDS WITH A CONSONANT",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

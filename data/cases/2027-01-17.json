@@ -1,0 +1,713 @@
+{
+ "date": "2027-01-17",
+ "number": 64,
+ "theme": "Maple sugar shack",
+ "title": "Sap run",
+ "story": "In the sugar shack at the edge of town, farmer Elias Boone was found beside the evaporator, which was bubbling with fresh syrup. Eight people had come to help with the early sap run.",
+ "suspects": [
+  {
+   "name": "Ada",
+   "role": "a neighbor"
+  },
+  {
+   "name": "Bram",
+   "role": "a trucker"
+  },
+  {
+   "name": "Cleo",
+   "role": "a food blogger"
+  },
+  {
+   "name": "Dale",
+   "role": "the farmhand"
+  },
+  {
+   "name": "Ella",
+   "role": "his daughter"
+  },
+  {
+   "name": "Fritz",
+   "role": "a buyer"
+  },
+  {
+   "name": "Gwyn",
+   "role": "a tourist"
+  },
+  {
+   "name": "Heath",
+   "role": "his rival"
+  }
+ ],
+ "culprit": "Heath",
+ "ending": "Elias had refused to sell his sugar bush to Heath, who needed it for a rival label. Heath hung a poisoned bucket in the sugar bush, then went to the evaporator room and used the ladle to pour it into Elias's syrup. A tourist's plate of pancakes in the tasting room proved the syrup had been tampered with.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The sugar bush",
+   "grid": [
+    "IHKNOBWT",
+    "STOSNOWR",
+    "HAMOEOLU",
+    "ASPAKTTN",
+    "TLETPSTK",
+    "AERISLNS",
+    "POTLINES",
+    "SAVOWELS"
+   ],
+   "words": [
+    {
+     "w": "Boots",
+     "k": "BOOTS",
+     "r": 0,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Bucket",
+     "k": "BUCKET",
+     "missing": true
+    },
+    {
+     "w": "Hooks",
+     "k": "HOOKS",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Lines",
+     "k": "LINES",
+     "r": 6,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Maples",
+     "k": "MAPLES",
+     "r": 2,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Sap",
+     "k": "SAP",
+     "r": 1,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Snow",
+     "k": "SNOW",
+     "r": 1,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Taps",
+     "k": "TAPS",
+     "r": 4,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Trunks",
+     "k": "TRUNKS",
+     "r": 0,
+     "c": 7,
+     "d": "S"
+    }
+   ],
+   "missing": "Bucket",
+   "message": "I KNOW THE LAST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The evaporator room",
+   "grid": [
+    "IAMCEREFT",
+    "SLAOCKAUI",
+    "FNTHOTSNE",
+    "INAMAEMNE",
+    "LHSOGASET",
+    "THLUELELT",
+    "EFAPURYST",
+    "RGEVALVES",
+    "SBRICKSRA"
+   ],
+   "words": [
+    {
+     "w": "Bricks",
+     "k": "BRICKS",
+     "r": 8,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Coals",
+     "k": "COALS",
+     "r": 1,
+     "c": 4,
+     "d": "W"
+    },
+    {
+     "w": "Filters",
+     "k": "FILTERS",
+     "r": 2,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Float",
+     "k": "FLOAT",
+     "r": 6,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Funnels",
+     "k": "FUNNELS",
+     "r": 0,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Gauges",
+     "k": "GAUGES",
+     "r": 7,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Ladle",
+     "k": "LADLE",
+     "missing": true
+    },
+    {
+     "w": "Smoke",
+     "k": "SMOKE",
+     "r": 4,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Syrup",
+     "k": "SYRUP",
+     "r": 6,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Valves",
+     "k": "VALVES",
+     "r": 7,
+     "c": 3,
+     "d": "E"
+    }
+   ],
+   "missing": "Ladle",
+   "message": "I AM CERTAIN THE NAME HAS THE LETTER A",
+   "clue": {
+    "key": "has:A",
+    "text": "The name has the letter A."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The tasting room",
+   "grid": [
+    "ISNIKPANCA",
+    "NFTTICKETS",
+    "ELOSELFFAW",
+    "LYLROUBMTS",
+    "HRAEKRUASE",
+    "TABLESTEEV",
+    "IGECSNTROL",
+    "RULIUAECNE",
+    "TSSHLPRENH",
+    "AMAPLESMES"
+   ],
+   "words": [
+    {
+     "w": "Butter",
+     "k": "BUTTER",
+     "r": 3,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Cream",
+     "k": "CREAM",
+     "r": 7,
+     "c": 7,
+     "d": "N"
+    },
+    {
+     "w": "Cups",
+     "k": "CUPS",
+     "r": 6,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Forks",
+     "k": "FORKS",
+     "r": 1,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Labels",
+     "k": "LABELS",
+     "r": 3,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Maple",
+     "k": "MAPLE",
+     "r": 9,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Napkins",
+     "k": "NAPKINS",
+     "r": 0,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Pancakes",
+     "k": "PANCAKES",
+     "missing": true
+    },
+    {
+     "w": "Plates",
+     "k": "PLATES",
+     "r": 9,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 9,
+     "c": 9,
+     "d": "N"
+    },
+    {
+     "w": "Sugar",
+     "k": "SUGAR",
+     "r": 8,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Tables",
+     "k": "TABLES",
+     "r": 5,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Tickets",
+     "k": "TICKETS",
+     "r": 1,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Waffles",
+     "k": "WAFFLES",
+     "r": 2,
+     "c": 9,
+     "d": "W"
+    }
+   ],
+   "missing": "Pancakes",
+   "message": "I CAN TELL YOU THERE IS NO R IN THE NAME",
+   "clue": {
+    "key": "no:R",
+    "text": "The name has no letter R."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.2
+  }
+ ]
+}

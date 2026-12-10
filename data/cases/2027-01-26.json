@@ -1,0 +1,702 @@
+{
+ "date": "2027-01-26",
+ "number": 73,
+ "theme": "Ski patrol hut",
+ "title": "Avalanche",
+ "story": "After a storm, ski patrol captain Eric Halvorsen was found in the patrol hut at the foot of Eagle Ridge. Eight people were sheltering there from the avalanche warning.",
+ "suspects": [
+  {
+   "name": "Mira",
+   "role": "a rookie patroller"
+  },
+  {
+   "name": "Britt",
+   "role": "the medic"
+  },
+  {
+   "name": "Cord",
+   "role": "a skier"
+  },
+  {
+   "name": "Dagny",
+   "role": "the lift operator"
+  },
+  {
+   "name": "Emmet",
+   "role": "a snowboarder"
+  },
+  {
+   "name": "Frida",
+   "role": "a guide"
+  },
+  {
+   "name": "Gunn",
+   "role": "a photographer"
+  },
+  {
+   "name": "Haldor",
+   "role": "the resort manager"
+  }
+ ],
+ "culprit": "Haldor",
+ "ending": "Eric had learned that Haldor kept the slopes open despite an avalanche risk to sell more tickets. Haldor took the splint from the first aid room so Eric could not treat himself, swapped his beacon in the gear locker and cut the antenna in the radio room so nobody could call for help. Britt noticed the clean cut.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The first aid room",
+   "grid": [
+    "ISSAWOST",
+    "TTAHAXLT",
+    "TAALHYIE",
+    "NABPVGNM",
+    "ECOLEEGN",
+    "TAINENSS",
+    "GLOVESAN",
+    "ACABINET"
+   ],
+   "words": [
+    {
+     "w": "Cabinet",
+     "k": "CABINET",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Oxygen",
+     "k": "OXYGEN",
+     "r": 0,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Salve",
+     "k": "SALVE",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Slings",
+     "k": "SLINGS",
+     "r": 0,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Splint",
+     "k": "SPLINT",
+     "missing": true
+    },
+    {
+     "w": "Tables",
+     "k": "TABLES",
+     "r": 1,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Tape",
+     "k": "TAPE",
+     "r": 1,
+     "c": 1,
+     "d": "SE"
+    }
+   ],
+   "missing": "Splint",
+   "message": "I SAW THAT THE NAME CONTAINS AN A",
+   "clue": {
+    "key": "has:A",
+    "text": "The name has the letter A."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The gear locker",
+   "grid": [
+    "SRESHMGGE",
+    "MHIBAELOR",
+    "TKOHREOGR",
+    "SEIVNSVGS",
+    "PROBESELN",
+    "ONIRSLSEN",
+    "THAESNSSA",
+    "MLSTEMLEH",
+    "FEJACKETS"
+   ],
+   "words": [
+    {
+     "w": "Beacon",
+     "k": "BEACON",
+     "missing": true
+    },
+    {
+     "w": "Flares",
+     "k": "FLARES",
+     "r": 8,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 0,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Goggles",
+     "k": "GOGGLES",
+     "r": 0,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Harness",
+     "k": "HARNESS",
+     "r": 0,
+     "c": 4,
+     "d": "S"
+    },
+    {
+     "w": "Helmets",
+     "k": "HELMETS",
+     "r": 7,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Jackets",
+     "k": "JACKETS",
+     "r": 8,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Probes",
+     "k": "PROBES",
+     "r": 4,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Shovels",
+     "k": "SHOVELS",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Skis",
+     "k": "SKIS",
+     "r": 3,
+     "c": 0,
+     "d": "NE"
+    }
+   ],
+   "missing": "Beacon",
+   "message": "REMEMBER THERE IS NO N IN THE NAME",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The radio room",
+   "grid": [
+    "ISSCALNTSE",
+    "LEISLYETOU",
+    "TLGWHEANLA",
+    "SBNITTLEAT",
+    "TAATIREWOP",
+    "ECLCRSLAID",
+    "RIAHCEKRIS",
+    "CLOCKNWSOT",
+    "AVRADIOOEO",
+    "WEPHONELTD"
+   ],
+   "words": [
+    {
+     "w": "Antenna",
+     "k": "ANTENNA",
+     "missing": true
+    },
+    {
+     "w": "Cables",
+     "k": "CABLES",
+     "r": 5,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Chair",
+     "k": "CHAIR",
+     "r": 6,
+     "c": 4,
+     "d": "W"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Desk",
+     "k": "DESK",
+     "r": 9,
+     "c": 9,
+     "d": "NW"
+    },
+    {
+     "w": "Dials",
+     "k": "DIALS",
+     "r": 5,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Panel",
+     "k": "PANEL",
+     "r": 4,
+     "c": 9,
+     "d": "NW"
+    },
+    {
+     "w": "Phone",
+     "k": "PHONE",
+     "r": 9,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Power",
+     "k": "POWER",
+     "r": 4,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Radio",
+     "k": "RADIO",
+     "r": 8,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Signal",
+     "k": "SIGNAL",
+     "r": 0,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Static",
+     "k": "STATIC",
+     "r": 0,
+     "c": 8,
+     "d": "SW"
+    },
+    {
+     "w": "Switch",
+     "k": "SWITCH",
+     "r": 1,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Tower",
+     "k": "TOWER",
+     "r": 9,
+     "c": 8,
+     "d": "NW"
+    }
+   ],
+   "missing": "Antenna",
+   "message": "I CAN TELL YOU THE LAST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

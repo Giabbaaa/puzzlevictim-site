@@ -1,0 +1,721 @@
+{
+ "date": "2027-01-29",
+ "number": 76,
+ "theme": "Magic show",
+ "title": "Vanishing act",
+ "story": "On the last night of the Marvel Theater's winter magic show, the Great Zander was found missing from the box he had just entered. He was found later behind the curtains. Eight people had been backstage.",
+ "suspects": [
+  {
+   "name": "Alder",
+   "role": "the assistant"
+  },
+  {
+   "name": "Bela",
+   "role": "a magician"
+  },
+  {
+   "name": "Cosmo",
+   "role": "a stagehand"
+  },
+  {
+   "name": "Dahlia",
+   "role": "the costume maker"
+  },
+  {
+   "name": "Emeric",
+   "role": "a rival"
+  },
+  {
+   "name": "Fenella",
+   "role": "the owner"
+  },
+  {
+   "name": "Gideon",
+   "role": "the lighting man"
+  },
+  {
+   "name": "Hilary",
+   "role": "a card dealer"
+  }
+ ],
+ "culprit": "Emeric",
+ "ending": "Zander had refused to sell his greatest trick to Emeric. Emeric rigged the wand in the stage trap so the box would not open and then locked the handcuffs in the prop room. He hid a magician's top hat in the dressing room with a note to point the blame at Bela, but Fenella spotted the handwriting.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The stage",
+   "grid": [
+    "LCISTSEN",
+    "TSAHETNA",
+    "DMMREEIS",
+    "SOIDDPXL",
+    "EKVTRSTH",
+    "EERESULA",
+    "OFLASHMT",
+    "HOOPSNGS"
+   ],
+   "words": [
+    {
+     "w": "Cards",
+     "k": "CARDS",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Doves",
+     "k": "DOVES",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Drums",
+     "k": "DRUMS",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Flash",
+     "k": "FLASH",
+     "r": 6,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Hats",
+     "k": "HATS",
+     "r": 4,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Hoops",
+     "k": "HOOPS",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Smoke",
+     "k": "SMOKE",
+     "r": 1,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Steps",
+     "k": "STEPS",
+     "r": 0,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Wand",
+     "k": "WAND",
+     "missing": true
+    }
+   ],
+   "missing": "Wand",
+   "message": "LISTEN THE NAME IS SIX LETTERS LONG",
+   "clue": {
+    "key": "len:6",
+    "text": "The name has 6 letters."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The prop room",
+   "grid": [
+    "IAMRCERTA",
+    "INTHAENSA",
+    "MTCCEBEHS",
+    "SRHAARBLS",
+    "HUATIPLIH",
+    "ENIWEAELT",
+    "EKNEBTTSE",
+    "TSSDROWSR",
+    "SCABINETE"
+   ],
+   "words": [
+    {
+     "w": "Balls",
+     "k": "BALLS",
+     "r": 6,
+     "c": 4,
+     "d": "NE"
+    },
+    {
+     "w": "Cabinet",
+     "k": "CABINET",
+     "r": 8,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Capes",
+     "k": "CAPES",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Chains",
+     "k": "CHAINS",
+     "r": 2,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Handcuffs",
+     "k": "HANDCUFFS",
+     "missing": true
+    },
+    {
+     "w": "Rabbit",
+     "k": "RABBIT",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Sheets",
+     "k": "SHEETS",
+     "r": 3,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Swords",
+     "k": "SWORDS",
+     "r": 7,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Trunks",
+     "k": "TRUNKS",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Wires",
+     "k": "WIRES",
+     "r": 5,
+     "c": 3,
+     "d": "NE"
+    }
+   ],
+   "missing": "Handcuffs",
+   "message": "I AM CERTAIN THE NAME HAS THE LETTER E",
+   "clue": {
+    "key": "has:E",
+    "text": "The name has the letter E."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The dressing room",
+   "grid": [
+    "BOOTSWRITR",
+    "ETHSPEISID",
+    "OWREONVATS",
+    "ELOPWBHOHH",
+    "SARADCRELE",
+    "AMRCENLUAG",
+    "VPIMRFEHSA",
+    "SSMSTHGILH",
+    "NTOWELSOLE",
+    "TTEELBATRN"
+   ],
+   "words": [
+    {
+     "w": "Boots",
+     "k": "BOOTS",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Brush",
+     "k": "BRUSH",
+     "r": 3,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Capes",
+     "k": "CAPES",
+     "r": 5,
+     "c": 3,
+     "d": "N"
+    },
+    {
+     "w": "Chair",
+     "k": "CHAIR",
+     "r": 4,
+     "c": 5,
+     "d": "NE"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 5,
+     "c": 9,
+     "d": "NW"
+    },
+    {
+     "w": "Lamps",
+     "k": "LAMPS",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Lights",
+     "k": "LIGHTS",
+     "r": 7,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Mirror",
+     "k": "MIRROR",
+     "r": 7,
+     "c": 2,
+     "d": "N"
+    },
+    {
+     "w": "Powder",
+     "k": "POWDER",
+     "r": 1,
+     "c": 4,
+     "d": "S"
+    },
+    {
+     "w": "Shelf",
+     "k": "SHELF",
+     "r": 2,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Table",
+     "k": "TABLE",
+     "r": 9,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Top hat",
+     "k": "TOPHAT",
+     "missing": true
+    },
+    {
+     "w": "Towels",
+     "k": "TOWELS",
+     "r": 8,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Vase",
+     "k": "VASE",
+     "r": 6,
+     "c": 0,
+     "d": "N"
+    }
+   ],
+   "missing": "Top hat",
+   "message": "WRITE THIS DOWN THE NAME HAS NO LETTER N",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 1.8
+  }
+ ]
+}

@@ -1,0 +1,725 @@
+{
+ "date": "2027-01-30",
+ "number": 77,
+ "theme": "Pond hockey tournament",
+ "title": "Overtime",
+ "story": "The Frozen Pond Hockey Tournament ended in a brawl. Referee Gordie Beck was found beyond the boards, a puck beside him. Eight players and officials had been on the ice.",
+ "suspects": [
+  {
+   "name": "Axel",
+   "role": "a goalie"
+  },
+  {
+   "name": "Bjorn",
+   "role": "a captain"
+  },
+  {
+   "name": "Cam",
+   "role": "a rookie"
+  },
+  {
+   "name": "Dex",
+   "role": "a coach"
+  },
+  {
+   "name": "Egon",
+   "role": "the scorekeeper"
+  },
+  {
+   "name": "Fritz",
+   "role": "a linesman"
+  },
+  {
+   "name": "Gus",
+   "role": "a fan"
+  },
+  {
+   "name": "Henrik",
+   "role": "the league president"
+  }
+ ],
+ "culprit": "Dex",
+ "ending": "Gordie had been about to report Dex for paying players under the table. Dex pushed the referee off the rink and knocked him unconscious with a puck, then stole his whistle from the penalty box. He changed the scoresheet at the scorer table, but Egon kept a carbon copy.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The rink",
+   "grid": [
+    "HBIAMSUR",
+    "GEOETHEC",
+    "NLLAAMEL",
+    "HLOMRASO",
+    "TSHVEDEC",
+    "LETTETSK",
+    "SKATESSE",
+    "RESTICKS"
+   ],
+   "words": [
+    {
+     "w": "Bells",
+     "k": "BELLS",
+     "r": 0,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Boards",
+     "k": "BOARDS",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 1,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Helmets",
+     "k": "HELMETS",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Puck",
+     "k": "PUCK",
+     "missing": true
+    },
+    {
+     "w": "Skates",
+     "k": "SKATES",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Sticks",
+     "k": "STICKS",
+     "r": 7,
+     "c": 2,
+     "d": "E"
+    }
+   ],
+   "missing": "Puck",
+   "message": "I AM SURE THE NAME HAS THE LETTER E",
+   "clue": {
+    "key": "has:E",
+    "text": "The name has the letter E."
+   },
+   "leftover": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The penalty box",
+   "grid": [
+    "WRIKCITST",
+    "ETHLRIBSD",
+    "OWUENPOTH",
+    "EOMGREAEI",
+    "FISNLNRSO",
+    "TIINTADLH",
+    "BENCHLSAE",
+    "CLOCKTNSA",
+    "LINESYMHE"
+   ],
+   "words": [
+    {
+     "w": "Bench",
+     "k": "BENCH",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Boards",
+     "k": "BOARDS",
+     "r": 1,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Foul",
+     "k": "FOUL",
+     "r": 4,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Glass",
+     "k": "GLASS",
+     "r": 3,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Lines",
+     "k": "LINES",
+     "r": 8,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Penalty",
+     "k": "PENALTY",
+     "r": 2,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Slash",
+     "k": "SLASH",
+     "r": 4,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Stick",
+     "k": "STICK",
+     "r": 0,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Timer",
+     "k": "TIMER",
+     "r": 5,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Whistle",
+     "k": "WHISTLE",
+     "missing": true
+    }
+   ],
+   "missing": "Whistle",
+   "message": "WRITE THIS DOWN THERE IS NO I IN THE NAME",
+   "clue": {
+    "key": "no:I",
+    "text": "The name has no letter I."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The scorer table",
+   "grid": [
+    "IKNOTTSSIC",
+    "ECDTHHPEFI",
+    "ROSTEMGLYC",
+    "SLEEASTILA",
+    "RCTTNTERLR",
+    "ESSERBEIAD",
+    "DSPNODOTTS",
+    "LPHONEAAVO",
+    "OSLICNEPRW",
+    "FEBCALLSLD"
+   ],
+   "words": [
+    {
+     "w": "Binder",
+     "k": "BINDER",
+     "r": 9,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Board",
+     "k": "BOARD",
+     "r": 5,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Calls",
+     "k": "CALLS",
+     "r": 9,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Cards",
+     "k": "CARDS",
+     "r": 2,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 4,
+     "c": 1,
+     "d": "N"
+    },
+    {
+     "w": "Folders",
+     "k": "FOLDERS",
+     "r": 9,
+     "c": 0,
+     "d": "N"
+    },
+    {
+     "w": "Light",
+     "k": "LIGHT",
+     "r": 4,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Pencils",
+     "k": "PENCILS",
+     "r": 8,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Pens",
+     "k": "PENS",
+     "r": 6,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Phone",
+     "k": "PHONE",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Scoresheet",
+     "k": "SCORESHEET",
+     "missing": true
+    },
+    {
+     "w": "Sheets",
+     "k": "SHEETS",
+     "r": 0,
+     "c": 6,
+     "d": "SW"
+    },
+    {
+     "w": "Stamps",
+     "k": "STAMPS",
+     "r": 5,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Tally",
+     "k": "TALLY",
+     "r": 6,
+     "c": 8,
+     "d": "N"
+    }
+   ],
+   "missing": "Scoresheet",
+   "message": "I NOTICED THE FIRST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

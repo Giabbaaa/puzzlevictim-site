@@ -1,0 +1,718 @@
+{
+ "date": "2027-01-03",
+ "number": 50,
+ "theme": "Snowplow depot",
+ "title": "Plow blade",
+ "story": "After the longest storm in twenty years, Foreman Duke Mercer of the county snowplow depot was found at the end of his shift, slumped in the driver's seat of Plow Number Four. Eight people had been at the depot all night.",
+ "suspects": [
+  {
+   "name": "Abby",
+   "role": "the dispatcher"
+  },
+  {
+   "name": "Barry",
+   "role": "a night driver"
+  },
+  {
+   "name": "Clare",
+   "role": "the mechanic"
+  },
+  {
+   "name": "Doyle",
+   "role": "the county clerk"
+  },
+  {
+   "name": "Otis",
+   "role": "the salt supplier"
+  },
+  {
+   "name": "Frieda",
+   "role": "the cook"
+  },
+  {
+   "name": "Garth",
+   "role": "a rival foreman"
+  },
+  {
+   "name": "Hettie",
+   "role": "his daughter"
+  }
+ ],
+ "culprit": "Garth",
+ "ending": "Garth had wanted Duke's job for ten years and knew Duke was about to be given the new depot. In the dispatch office he turned off the radio so Duke's last call for help went nowhere. He then carried the heater from the wash bay into Plow Number Four and closed the doors tight. The salt shovel Hettie found leaning against the cab had Garth's name scratched on the handle.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The dispatch office",
+   "grid": [
+    "HEATERWR",
+    "FORMSIMT",
+    "ESTHDIAS",
+    "CDIOWEPN",
+    "THHRERSE",
+    "ISAAETIK",
+    "NTHRENNA",
+    "MEKETTLE"
+   ],
+   "words": [
+    {
+     "w": "Chart",
+     "k": "CHART",
+     "r": 3,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Desk",
+     "k": "DESK",
+     "r": 2,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Forms",
+     "k": "FORMS",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Heater",
+     "k": "HEATER",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Kettle",
+     "k": "KETTLE",
+     "r": 7,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Maps",
+     "k": "MAPS",
+     "r": 1,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Radio",
+     "k": "RADIO",
+     "missing": true
+    },
+    {
+     "w": "Siren",
+     "k": "SIREN",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    }
+   ],
+   "missing": "Radio",
+   "message": "WRITE THIS DOWN THERE IS A T IN THE NAME",
+   "clue": {
+    "key": "has:T",
+    "text": "The name has the letter T."
+   },
+   "leftover": [
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The salt barn",
+   "grid": [
+    "IAMSURSLC",
+    "ESKCURTOO",
+    "BRINECTAN",
+    "THAPEILDV",
+    "ASPFRNTEE",
+    "LOEGTDTRY",
+    "HGRAVELTO",
+    "ERISNRROR",
+    "TAVOWSESL"
+   ],
+   "words": [
+    {
+     "w": "Brine",
+     "k": "BRINE",
+     "r": 2,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Cinders",
+     "k": "CINDERS",
+     "r": 2,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Conveyor",
+     "k": "CONVEYOR",
+     "r": 0,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Gravel",
+     "k": "GRAVEL",
+     "r": 6,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Grit",
+     "k": "GRIT",
+     "r": 5,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Hoppers",
+     "k": "HOPPERS",
+     "r": 6,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Loader",
+     "k": "LOADER",
+     "r": 0,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Rafters",
+     "k": "RAFTERS",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Shovel",
+     "k": "SHOVEL",
+     "missing": true
+    },
+    {
+     "w": "Trucks",
+     "k": "TRUCKS",
+     "r": 1,
+     "c": 6,
+     "d": "W"
+    }
+   ],
+   "missing": "Shovel",
+   "message": "I AM SURE THE LAST LETTER IS NOT A VOWEL",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The wash bay",
+   "grid": [
+    "ICANRORRIM",
+    "SLEWOTWRTS",
+    "ELLCYOAOPU",
+    "THERHEXOHB",
+    "ISSNOANLOR",
+    "OINLTGIFSU",
+    "BUCKETHNES",
+    "EFENDERSSH",
+    "NVALVEHAME",
+    "REYARPSWES"
+   ],
+   "words": [
+    {
+     "w": "Brushes",
+     "k": "BRUSHES",
+     "r": 3,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Bucket",
+     "k": "BUCKET",
+     "r": 6,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Chains",
+     "k": "CHAINS",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Fenders",
+     "k": "FENDERS",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Floor",
+     "k": "FLOOR",
+     "r": 5,
+     "c": 7,
+     "d": "N"
+    },
+    {
+     "w": "Heater",
+     "k": "HEATER",
+     "missing": true
+    },
+    {
+     "w": "Hoses",
+     "k": "HOSES",
+     "r": 3,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Mirror",
+     "k": "MIRROR",
+     "r": 0,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Sponge",
+     "k": "SPONGE",
+     "r": 1,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Sprayer",
+     "k": "SPRAYER",
+     "r": 9,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Towels",
+     "k": "TOWELS",
+     "r": 1,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Valve",
+     "k": "VALVE",
+     "r": 8,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Wax",
+     "k": "WAX",
+     "r": 1,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Wheels",
+     "k": "WHEELS",
+     "r": 9,
+     "c": 7,
+     "d": "NW"
+    }
+   ],
+   "missing": "Heater",
+   "message": "I CAN TELL YOU THERE IS NO O IN THE NAME",
+   "clue": {
+    "key": "no:O",
+    "text": "The name has no letter O."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     9,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

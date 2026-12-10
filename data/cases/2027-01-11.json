@@ -1,0 +1,763 @@
+{
+ "date": "2027-01-11",
+ "number": 58,
+ "theme": "Sledding hill",
+ "title": "Downhill",
+ "story": "Cooper Hill is the town's favorite sledding slope. On a bright Sunday, hill warden Miles Dray was found at the bottom beside a broken sled. Eight people had been on the hill.",
+ "suspects": [
+  {
+   "name": "Otis",
+   "role": "a parent"
+  },
+  {
+   "name": "Bert",
+   "role": "the cocoa seller"
+  },
+  {
+   "name": "Cora",
+   "role": "a teenager"
+  },
+  {
+   "name": "Dean",
+   "role": "a snowboarder"
+  },
+  {
+   "name": "Elsa",
+   "role": "a ski patroller"
+  },
+  {
+   "name": "Finn",
+   "role": "a young boy"
+  },
+  {
+   "name": "Gail",
+   "role": "the park ranger"
+  },
+  {
+   "name": "Hector",
+   "role": "his brother"
+  }
+ ],
+ "culprit": "Gail",
+ "ending": "Miles had seen Gail clearing trees from the protected forest for her cousin's building lot. She pushed his sled from the top of the hill, bribed the cocoa seller to say he had been drinking, and used the warming hut radio to say it was an accident. The sprinkles tin in her pocket gave her away.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The top of the hill",
+   "grid": [
+    "SWRSISTE",
+    "TIHILSKD",
+    "OSGWNOTY",
+    "HCENNFPA",
+    "MATREESE",
+    "ERHASNTH",
+    "EFLETCTE",
+    "CROWDERI"
+   ],
+   "words": [
+    {
+     "w": "Crowd",
+     "k": "CROWD",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Fence",
+     "k": "FENCE",
+     "r": 3,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Scarf",
+     "k": "SCARF",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Sign",
+     "k": "SIGN",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Sky",
+     "k": "SKY",
+     "r": 0,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Sled",
+     "k": "SLED",
+     "missing": true
+    },
+    {
+     "w": "Slope",
+     "k": "SLOPE",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Trees",
+     "k": "TREES",
+     "r": 4,
+     "c": 2,
+     "d": "E"
+    }
+   ],
+   "missing": "Sled",
+   "message": "WRITE THIS DOWN THE NAME HAS THE LETTER I",
+   "clue": {
+    "key": "has:I",
+    "text": "The name has the letter I."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The cocoa stand",
+   "grid": [
+    "WRICTETHI",
+    "SDOOOWNTE",
+    "HENIACRVS",
+    "GNINWAOMT",
+    "EMHSGTAAE",
+    "SUNUSOLEA",
+    "TGSNOOPSM",
+    "TSEKETTLE",
+    "RNNAPKINS"
+   ],
+   "words": [
+    {
+     "w": "Awning",
+     "k": "AWNING",
+     "r": 3,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Cocoa",
+     "k": "COCOA",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Coins",
+     "k": "COINS",
+     "r": 0,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Kettle",
+     "k": "KETTLE",
+     "r": 7,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Mugs",
+     "k": "MUGS",
+     "r": 4,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Napkins",
+     "k": "NAPKINS",
+     "r": 8,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Spoons",
+     "k": "SPOONS",
+     "r": 6,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Sprinkles",
+     "k": "SPRINKLES",
+     "missing": true
+    },
+    {
+     "w": "Steam",
+     "k": "STEAM",
+     "r": 2,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Stove",
+     "k": "STOVE",
+     "r": 5,
+     "c": 4,
+     "d": "NE"
+    },
+    {
+     "w": "Sugar",
+     "k": "SUGAR",
+     "r": 6,
+     "c": 2,
+     "d": "NE"
+    }
+   ],
+   "missing": "Sprinkles",
+   "message": "WRITE THIS DOWN THE NAME HAS NO LETTER N",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The warming hut",
+   "grid": [
+    "EWBRWSRITS",
+    "EVTLTOHUDI",
+    "SDOAASDRGK",
+    "OWOTTNANEN",
+    "TCHASCKTIE",
+    "SRIAHCTENW",
+    "ARMESLTATR",
+    "STSSELDNAC",
+    "WBOARDSITH",
+    "ACONSONANT"
+   ],
+   "words": [
+    {
+     "w": "Blanket",
+     "k": "BLANKET",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Boards",
+     "k": "BOARDS",
+     "r": 8,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Candles",
+     "k": "CANDLES",
+     "r": 7,
+     "c": 9,
+     "d": "W"
+    },
+    {
+     "w": "Cards",
+     "k": "CARDS",
+     "r": 4,
+     "c": 5,
+     "d": "NE"
+    },
+    {
+     "w": "Chairs",
+     "k": "CHAIRS",
+     "r": 5,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Coats",
+     "k": "COATS",
+     "r": 4,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Kettle",
+     "k": "KETTLE",
+     "r": 2,
+     "c": 9,
+     "d": "SW"
+    },
+    {
+     "w": "Radio",
+     "k": "RADIO",
+     "missing": true
+    },
+    {
+     "w": "Rug",
+     "k": "RUG",
+     "r": 0,
+     "c": 6,
+     "d": "SE"
+    },
+    {
+     "w": "Stairs",
+     "k": "STAIRS",
+     "r": 2,
+     "c": 5,
+     "d": "SW"
+    },
+    {
+     "w": "Stove",
+     "k": "STOVE",
+     "r": 4,
+     "c": 4,
+     "d": "NW"
+    },
+    {
+     "w": "Window",
+     "k": "WINDOW",
+     "r": 5,
+     "c": 9,
+     "d": "NW"
+    }
+   ],
+   "missing": "Radio",
+   "message": "WRITE THIS DOWN THE NAME STARTS WITH A CONSONANT",
+   "clue": {
+    "key": "start:cons",
+    "text": "The name starts with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

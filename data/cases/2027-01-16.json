@@ -1,0 +1,687 @@
+{
+ "date": "2027-01-16",
+ "number": 63,
+ "theme": "Dog sled race",
+ "title": "Mush",
+ "story": "Moments after the finish of the Northern Lights Sled Dog Race, champion musher Karl Sorensen was found at the kennels. Eight people had been near his team.",
+ "suspects": [
+  {
+   "name": "Aino",
+   "role": "the race vet"
+  },
+  {
+   "name": "Bjorn",
+   "role": "a rival musher"
+  },
+  {
+   "name": "Chloe",
+   "role": "a reporter"
+  },
+  {
+   "name": "Dag",
+   "role": "a handler"
+  },
+  {
+   "name": "Elke",
+   "role": "the race marshal"
+  },
+  {
+   "name": "Frode",
+   "role": "a sponsor"
+  },
+  {
+   "name": "Greta",
+   "role": "his wife"
+  },
+  {
+   "name": "Hakon",
+   "role": "a young musher"
+  }
+ ],
+ "culprit": "Frode",
+ "ending": "Karl had told Frode he would not sign the new contract and would expose a cheating deal. Frode took a spare harness from the starting line, approached the kennels with a poisoned treat for the lead dog's collar and left the sponsor tent with the torn contract still in his coat pocket.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The starting line",
+   "grid": [
+    "POLESINO",
+    "FLAGSTIC",
+    "CGATESED",
+    "BRTHERTN",
+    "TIOAMAEE",
+    "CABWODNN",
+    "TAPSDITI",
+    "NSAENOSR"
+   ],
+   "words": [
+    {
+     "w": "Bibs",
+     "k": "BIBS",
+     "r": 3,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Crowd",
+     "k": "CROWD",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Flags",
+     "k": "FLAGS",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Gates",
+     "k": "GATES",
+     "r": 2,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Harness",
+     "k": "HARNESS",
+     "missing": true
+    },
+    {
+     "w": "Poles",
+     "k": "POLES",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Radio",
+     "k": "RADIO",
+     "r": 3,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Tape",
+     "k": "TAPE",
+     "r": 4,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Tents",
+     "k": "TENTS",
+     "r": 3,
+     "c": 6,
+     "d": "S"
+    }
+   ],
+   "missing": "Harness",
+   "message": "I NOTICED THE NAME CONTAINS AN R",
+   "clue": {
+    "key": "has:R",
+    "text": "The name has the letter R."
+   },
+   "leftover": [
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The kennels",
+   "grid": [
+    "IAMGCERTS",
+    "ABINASTEH",
+    "ERNKNTCAM",
+    "EUHIINEAH",
+    "SSANEBOSO",
+    "LHEFTTBEU",
+    "CESTRAWLS",
+    "RSTEKCUBE",
+    "ABLANKETS"
+   ],
+   "words": [
+    {
+     "w": "Blankets",
+     "k": "BLANKETS",
+     "r": 8,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Brushes",
+     "k": "BRUSHES",
+     "r": 1,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Buckets",
+     "k": "BUCKETS",
+     "r": 7,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Chains",
+     "k": "CHAINS",
+     "r": 6,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Collar",
+     "k": "COLLAR",
+     "missing": true
+    },
+    {
+     "w": "Fences",
+     "k": "FENCES",
+     "r": 5,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Gates",
+     "k": "GATES",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Houses",
+     "k": "HOUSES",
+     "r": 3,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Kibble",
+     "k": "KIBBLE",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Straw",
+     "k": "STRAW",
+     "r": 6,
+     "c": 2,
+     "d": "E"
+    }
+   ],
+   "missing": "Collar",
+   "message": "I AM CERTAIN THE NAME HAS NO LETTER A",
+   "clue": {
+    "key": "no:A",
+    "text": "The name has no letter A."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The sponsor tent",
+   "grid": [
+    "ICAMERASAM",
+    "CERTTABLES",
+    "SRETAEHACE",
+    "PLAQUESOSH",
+    "CSREDLOFRC",
+    "HITNTKHEEE",
+    "ASNHIAMENE",
+    "IEPEGNDSNP",
+    "RWSUIITHAS",
+    "SAVOCWLEBL"
+   ],
+   "words": [
+    {
+     "w": "Banners",
+     "k": "BANNERS",
+     "r": 9,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Cameras",
+     "k": "CAMERAS",
+     "r": 0,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Chairs",
+     "k": "CHAIRS",
+     "r": 4,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Contract",
+     "k": "CONTRACT",
+     "missing": true
+    },
+    {
+     "w": "Cookies",
+     "k": "COOKIES",
+     "r": 2,
+     "c": 8,
+     "d": "SW"
+    },
+    {
+     "w": "Cups",
+     "k": "CUPS",
+     "r": 9,
+     "c": 4,
+     "d": "NW"
+    },
+    {
+     "w": "Folders",
+     "k": "FOLDERS",
+     "r": 4,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Heaters",
+     "k": "HEATERS",
+     "r": 2,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Lights",
+     "k": "LIGHTS",
+     "r": 9,
+     "c": 6,
+     "d": "NW"
+    },
+    {
+     "w": "Plaques",
+     "k": "PLAQUES",
+     "r": 3,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Speeches",
+     "k": "SPEECHES",
+     "r": 8,
+     "c": 9,
+     "d": "N"
+    },
+    {
+     "w": "Tables",
+     "k": "TABLES",
+     "r": 1,
+     "c": 4,
+     "d": "E"
+    }
+   ],
+   "missing": "Contract",
+   "message": "I AM CERTAIN THE NAME ENDS WITH A VOWEL",
+   "clue": {
+    "key": "end:vowel",
+    "text": "The name ends with a vowel."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     5
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

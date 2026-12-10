@@ -1,0 +1,676 @@
+{
+ "date": "2027-01-05",
+ "number": 52,
+ "theme": "Ice sculpture festival",
+ "title": "Melting alibi",
+ "story": "At the Frostfield Ice Sculpture Festival the judge, Madame Ingrid Voss, was found beside the grand prize sculpture, a swan carved from a single block of ice. Eight sculptors and helpers had been working nearby.",
+ "suspects": [
+  {
+   "name": "Alva",
+   "role": "the festival organizer"
+  },
+  {
+   "name": "Bram",
+   "role": "a sculptor"
+  },
+  {
+   "name": "Cleo",
+   "role": "an apprentice"
+  },
+  {
+   "name": "Dirk",
+   "role": "the ice supplier"
+  },
+  {
+   "name": "Elin",
+   "role": "a rival judge"
+  },
+  {
+   "name": "Floyd",
+   "role": "the security guard"
+  },
+  {
+   "name": "Greta",
+   "role": "a vendor"
+  },
+  {
+   "name": "Hans",
+   "role": "the chainsaw carver"
+  }
+ ],
+ "culprit": "Floyd",
+ "ending": "Madame Voss had found that Floyd was selling tickets to the ice storage room to tourists for his own pocket. Floyd followed her to the judges table, took her scorecard so she could not report him and used the chisel from the carving tent. He locked the scorecard in the cold room freezer, where Greta found it a week later when she went to fetch ice for her lemonade.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The carving tent",
+   "grid": [
+    "LIKNOCWT",
+    "HAENAHMG",
+    "RGMEHIPO",
+    "AULPSPLG",
+    "THLOSSAG",
+    "ELEEVTNL",
+    "TERLREKE",
+    "DRILLSSS"
+   ],
+   "words": [
+    {
+     "w": "Chips",
+     "k": "CHIPS",
+     "r": 0,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Chisel",
+     "k": "CHISEL",
+     "missing": true
+    },
+    {
+     "w": "Drills",
+     "k": "DRILLS",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Gloves",
+     "k": "GLOVES",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Goggles",
+     "k": "GOGGLES",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Lamps",
+     "k": "LAMPS",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Planks",
+     "k": "PLANKS",
+     "r": 2,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Rulers",
+     "k": "RULERS",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    }
+   ],
+   "missing": "Chisel",
+   "message": "I KNOW THE NAME HAS THE LETTER L",
+   "clue": {
+    "key": "has:L",
+    "text": "The name has the letter L."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The judges table",
+   "grid": [
+    "PENCILSIS",
+    "NAPKINSTK",
+    "NFOCWTESS",
+    "HOBEHKLRN",
+    "ALMACAEEE",
+    "NDDIDWISW",
+    "IETEOGTRH",
+    "ARMLCOENS",
+    "SSFONANST"
+   ],
+   "words": [
+    {
+     "w": "Badges",
+     "k": "BADGES",
+     "r": 3,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Chairs",
+     "k": "CHAIRS",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Flowers",
+     "k": "FLOWERS",
+     "r": 8,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Folders",
+     "k": "FOLDERS",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Medals",
+     "k": "MEDALS",
+     "r": 7,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Napkins",
+     "k": "NAPKINS",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Pencils",
+     "k": "PENCILS",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Scorecard",
+     "k": "SCORECARD",
+     "missing": true
+    },
+    {
+     "w": "Tickets",
+     "k": "TICKETS",
+     "r": 6,
+     "c": 2,
+     "d": "NE"
+    }
+   ],
+   "missing": "Scorecard",
+   "message": "I KNOW THE NAME ENDS WITH A CONSONANT",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The cold room",
+   "grid": [
+    "CRATESISCA",
+    "STHGILETNT",
+    "ELYTLVYEOU",
+    "TBUELHBLSG",
+    "CBUELAELKA",
+    "SHHCRLNAOU",
+    "ASARKMOPOG",
+    "EHEIAESRHE",
+    "NLSGNOTOTS",
+    "SLETTSESRN"
+   ],
+   "words": [
+    {
+     "w": "Barrels",
+     "k": "BARRELS",
+     "r": 3,
+     "c": 6,
+     "d": "SW"
+    },
+    {
+     "w": "Buckets",
+     "k": "BUCKETS",
+     "r": 3,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Chains",
+     "k": "CHAINS",
+     "r": 4,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Crates",
+     "k": "CRATES",
+     "r": 0,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Freezer",
+     "k": "FREEZER",
+     "missing": true
+    },
+    {
+     "w": "Gauges",
+     "k": "GAUGES",
+     "r": 3,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Hooks",
+     "k": "HOOKS",
+     "r": 7,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Lights",
+     "k": "LIGHTS",
+     "r": 1,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Pallets",
+     "k": "PALLETS",
+     "r": 6,
+     "c": 7,
+     "d": "N"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 6,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Tongs",
+     "k": "TONGS",
+     "r": 8,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Trolley",
+     "k": "TROLLEY",
+     "r": 8,
+     "c": 8,
+     "d": "NW"
+    },
+    {
+     "w": "Tubs",
+     "k": "TUBS",
+     "r": 2,
+     "c": 3,
+     "d": "SW"
+    }
+   ],
+   "missing": "Freezer",
+   "message": "I CAN TELL YOU THE NAME HAS NO LETTER N",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.4
+  }
+ ]
+}

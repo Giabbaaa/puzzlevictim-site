@@ -1,0 +1,744 @@
+{
+ "date": "2027-01-14",
+ "number": 61,
+ "theme": "Tea house",
+ "title": "Cold leaves",
+ "story": "In a small tea house on Maple Street, owner Chen Wu was found behind the counter with a cooling cup of green tea. The shop was full of regulars. Eight of them had been there since opening.",
+ "suspects": [
+  {
+   "name": "Otis",
+   "role": "a delivery man"
+  },
+  {
+   "name": "Bonny",
+   "role": "a student"
+  },
+  {
+   "name": "Cissy",
+   "role": "the waitress"
+  },
+  {
+   "name": "Dax",
+   "role": "a food critic"
+  },
+  {
+   "name": "Elton",
+   "role": "a banker"
+  },
+  {
+   "name": "Fiona",
+   "role": "a neighbor"
+  },
+  {
+   "name": "Gilda",
+   "role": "a tea supplier"
+  },
+  {
+   "name": "Hobbs",
+   "role": "a poet"
+  }
+ ],
+ "culprit": "Gilda",
+ "ending": "Chen had discovered that Gilda was mixing cheap leaves into her expensive teas. Gilda poisoned the green tea with the kettle at the counter, weighed the evidence away on the scales in the back room and buried the cracked samovar in the snowy garden. Cissy spotted the freshly turned earth.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The counter",
+   "grid": [
+    "TINLMOTI",
+    "COESEUDT",
+    "HENUNMGA",
+    "MSEGHEOS",
+    "ACSASNTN",
+    "HAERLUET",
+    "TLCOINSE",
+    "REACLOTH"
+   ],
+   "words": [
+    {
+     "w": "Cloth",
+     "k": "CLOTH",
+     "r": 7,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Coins",
+     "k": "COINS",
+     "r": 6,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Kettle",
+     "k": "KETTLE",
+     "missing": true
+    },
+    {
+     "w": "Lemon",
+     "k": "LEMON",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Menu",
+     "k": "MENU",
+     "r": 2,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Mugs",
+     "k": "MUGS",
+     "r": 0,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Scale",
+     "k": "SCALE",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Sugar",
+     "k": "SUGAR",
+     "r": 1,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Tongs",
+     "k": "TONGS",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    }
+   ],
+   "missing": "Kettle",
+   "message": "I NOTICED THE NAME HAS THE LETTER A",
+   "clue": {
+    "key": "has:A",
+    "text": "The name has the letter A."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The back room",
+   "grid": [
+    "ILCCASNTE",
+    "LALSREPAP",
+    "YBOAUATHE",
+    "REJEISTSN",
+    "OLNLEAVES",
+    "ISNSCOOPS",
+    "TBARRELSH",
+    "ECSEVLEHS",
+    "NATWINEME"
+   ],
+   "words": [
+    {
+     "w": "Barrels",
+     "k": "BARRELS",
+     "r": 6,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Cases",
+     "k": "CASES",
+     "r": 7,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Crates",
+     "k": "CRATES",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Jars",
+     "k": "JARS",
+     "r": 3,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Labels",
+     "k": "LABELS",
+     "r": 0,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Leaves",
+     "k": "LEAVES",
+     "r": 4,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Papers",
+     "k": "PAPERS",
+     "r": 1,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Scales",
+     "k": "SCALES",
+     "missing": true
+    },
+    {
+     "w": "Scoops",
+     "k": "SCOOPS",
+     "r": 5,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 7,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Twine",
+     "k": "TWINE",
+     "r": 8,
+     "c": 2,
+     "d": "E"
+    }
+   ],
+   "missing": "Scales",
+   "message": "I CAN TELL YOU THERE IS NO N IN THE NAME",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The garden",
+   "grid": [
+    "WRITSTETHI",
+    "SDWHWOWLNT",
+    "HBRIDGEENS",
+    "AUGMNVESLE",
+    "BSISADUEAN",
+    "TSORFTFCNO",
+    "IVGMOSSNTT",
+    "ELELTTEEES",
+    "HCNEBRSFRL",
+    "OBAMBOONNG"
+   ],
+   "words": [
+    {
+     "w": "Bamboo",
+     "k": "BAMBOO",
+     "r": 9,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Bench",
+     "k": "BENCH",
+     "r": 8,
+     "c": 4,
+     "d": "W"
+    },
+    {
+     "w": "Bridge",
+     "k": "BRIDGE",
+     "r": 2,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Fence",
+     "k": "FENCE",
+     "r": 8,
+     "c": 7,
+     "d": "N"
+    },
+    {
+     "w": "Frost",
+     "k": "FROST",
+     "r": 5,
+     "c": 4,
+     "d": "W"
+    },
+    {
+     "w": "Gravel",
+     "k": "GRAVEL",
+     "r": 6,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Lantern",
+     "k": "LANTERN",
+     "r": 3,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Lotus",
+     "k": "LOTUS",
+     "r": 7,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Moss",
+     "k": "MOSS",
+     "r": 6,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Samovar",
+     "k": "SAMOVAR",
+     "missing": true
+    },
+    {
+     "w": "Shrub",
+     "k": "SHRUB",
+     "r": 0,
+     "c": 4,
+     "d": "SW"
+    },
+    {
+     "w": "Stones",
+     "k": "STONES",
+     "r": 7,
+     "c": 9,
+     "d": "N"
+    },
+    {
+     "w": "Twigs",
+     "k": "TWIGS",
+     "r": 0,
+     "c": 5,
+     "d": "SW"
+    },
+    {
+     "w": "Wind",
+     "k": "WIND",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    }
+   ],
+   "missing": "Samovar",
+   "message": "WRITE THIS DOWN THE NAME IS FIVE LETTERS LONG",
+   "clue": {
+    "key": "len:5",
+    "text": "The name has 5 letters."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

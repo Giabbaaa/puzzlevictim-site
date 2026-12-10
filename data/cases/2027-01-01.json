@@ -1,0 +1,652 @@
+{
+ "date": "2027-01-01",
+ "number": 48,
+ "theme": "Parade float barn",
+ "title": "Paper roses",
+ "story": "On New Year's morning, Walt Brandt, the man who built the town's parade floats, was found in the float barn with a paper rose in his hand. The parade was due to start in two hours. Eight people had worked through the night.",
+ "suspects": [
+  {
+   "name": "Ada",
+   "role": "his assistant"
+  },
+  {
+   "name": "Boyd",
+   "role": "the parade marshal"
+  },
+  {
+   "name": "Cora",
+   "role": "a rival float maker"
+  },
+  {
+   "name": "Dale",
+   "role": "the band leader"
+  },
+  {
+   "name": "Edith",
+   "role": "his sister"
+  },
+  {
+   "name": "Fritz",
+   "role": "the forklift driver"
+  },
+  {
+   "name": "Gwen",
+   "role": "the mayor's aide"
+  },
+  {
+   "name": "Hank",
+   "role": "the paint supplier"
+  }
+ ],
+ "culprit": "Edith",
+ "ending": "Walt had refused to sell the barn that Edith's husband wanted for a car lot. At the workshop table she cut a stencil of Walt's own handwriting, then stirred solvent from the paint corner into his coffee flask. She hid the flask in the old tuba case up in the hayloft, where Dale found it while looking for a spare mouthpiece.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The workshop table",
+   "grid": [
+    "RPAINTEM",
+    "CPENCILS",
+    "THRULERS",
+    "EIAMBEIP",
+    "WRSLTHBO",
+    "EINSKABN",
+    "MERHUAOG",
+    "SANEEENE"
+   ],
+   "words": [
+    {
+     "w": "Chalk",
+     "k": "CHALK",
+     "r": 1,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Paint",
+     "k": "PAINT",
+     "r": 0,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Pencils",
+     "k": "PENCILS",
+     "r": 1,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Ribbon",
+     "k": "RIBBON",
+     "r": 2,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Rulers",
+     "k": "RULERS",
+     "r": 2,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Sponge",
+     "k": "SPONGE",
+     "r": 2,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Stencil",
+     "k": "STENCIL",
+     "missing": true
+    },
+    {
+     "w": "Tissue",
+     "k": "TISSUE",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Wire",
+     "k": "WIRE",
+     "r": 4,
+     "c": 0,
+     "d": "SE"
+    }
+   ],
+   "missing": "Stencil",
+   "message": "REMEMBER THE NAME HAS AN E",
+   "clue": {
+    "key": "has:E",
+    "text": "The name has the letter E."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.2
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The paint corner",
+   "grid": [
+    "IAMHSURRP",
+    "ETHFAEENR",
+    "AMEEUMNDI",
+    "SWIQTNMHM",
+    "ACCONSNEE",
+    "VARNISHER",
+    "LOREDDALL",
+    "NRENNIHTA",
+    "NPALETTET"
+   ],
+   "words": [
+    {
+     "w": "Funnel",
+     "k": "FUNNEL",
+     "r": 1,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Hammer",
+     "k": "HAMMER",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Lacquer",
+     "k": "LACQUER",
+     "r": 6,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Ladder",
+     "k": "LADDER",
+     "r": 6,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Palette",
+     "k": "PALETTE",
+     "r": 8,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Primer",
+     "k": "PRIMER",
+     "r": 0,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Solvent",
+     "k": "SOLVENT",
+     "missing": true
+    },
+    {
+     "w": "Thinner",
+     "k": "THINNER",
+     "r": 7,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Varnish",
+     "k": "VARNISH",
+     "r": 5,
+     "c": 0,
+     "d": "E"
+    }
+   ],
+   "missing": "Solvent",
+   "message": "I AM SURE THE NAME ENDS WITH A CONSONANT",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The hayloft",
+   "grid": [
+    "NTOTETCHNS",
+    "SARTNOOSRN",
+    "TRLABERPEI",
+    "RTEWPETATB",
+    "AEEDTDRRND",
+    "WBNFDIORAE",
+    "SNATHAEOLE",
+    "NRSLWOLWRF",
+    "SRETTUHSAM",
+    "EPITCHFORK"
+   ],
+   "words": [
+    {
+     "w": "Cobwebs",
+     "k": "COBWEBS",
+     "r": 0,
+     "c": 6,
+     "d": "SW"
+    },
+    {
+     "w": "Feed bins",
+     "k": "FEEDBINS",
+     "r": 7,
+     "c": 9,
+     "d": "N"
+    },
+    {
+     "w": "Ladders",
+     "k": "LADDERS",
+     "r": 7,
+     "c": 6,
+     "d": "NW"
+    },
+    {
+     "w": "Lantern",
+     "k": "LANTERN",
+     "r": 6,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Owls",
+     "k": "OWLS",
+     "r": 7,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Pitchfork",
+     "k": "PITCHFORK",
+     "r": 9,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Rafters",
+     "k": "RAFTERS",
+     "r": 7,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Shutters",
+     "k": "SHUTTERS",
+     "r": 8,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Sparrows",
+     "k": "SPARROWS",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Straw",
+     "k": "STRAW",
+     "r": 1,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Trapdoor",
+     "k": "TRAPDOOR",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Tuba case",
+     "k": "TUBACASE",
+     "missing": true
+    }
+   ],
+   "missing": "Tuba case",
+   "message": "NOTE THAT NO LETTER N IN THE NAME",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

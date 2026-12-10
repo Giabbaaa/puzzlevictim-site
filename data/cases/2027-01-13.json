@@ -1,0 +1,761 @@
+{
+ "date": "2027-01-13",
+ "number": 60,
+ "theme": "Hot springs resort",
+ "title": "Steaming pool",
+ "story": "At the Cedar Hot Springs resort, guest Leona Hale was found floating in the steaming pool at dawn. The snow outside was untouched. Eight people were staying at the resort.",
+ "suspects": [
+  {
+   "name": "Arlo",
+   "role": "the owner"
+  },
+  {
+   "name": "Bree",
+   "role": "a masseuse"
+  },
+  {
+   "name": "Caleb",
+   "role": "a honeymooner"
+  },
+  {
+   "name": "Dora",
+   "role": "the cook"
+  },
+  {
+   "name": "Enzo",
+   "role": "a pool boy"
+  },
+  {
+   "name": "Fay",
+   "role": "an heiress"
+  },
+  {
+   "name": "Gwen",
+   "role": "a writer"
+  },
+  {
+   "name": "Hale",
+   "role": "her nephew"
+  }
+ ],
+ "culprit": "Caleb",
+ "ending": "Leona had recognized Caleb as the man who had cheated her family years ago, and he was no honeymooner at all. He took her robe from the spa, put a sleeping drug in her tea with a whisk from the kitchen and carried her to the pool in the dark. Gwen found the empty thermos in the pool house, still smelling of almonds.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The spa",
+   "grid": [
+    "ICBENCHA",
+    "NTEHLLYO",
+    "UTHSEENA",
+    "MSALTREE",
+    "MONDAEBS",
+    "WAITBHAS",
+    "APTCLONM",
+    "SONSEANT"
+   ],
+   "words": [
+    {
+     "w": "Bench",
+     "k": "BENCH",
+     "r": 0,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Herbs",
+     "k": "HERBS",
+     "r": 1,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Mats",
+     "k": "MATS",
+     "r": 4,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Robe",
+     "k": "ROBE",
+     "missing": true
+    },
+    {
+     "w": "Salt",
+     "k": "SALT",
+     "r": 3,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Soap",
+     "k": "SOAP",
+     "r": 3,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Steam",
+     "k": "STEAM",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Table",
+     "k": "TABLE",
+     "r": 3,
+     "c": 4,
+     "d": "S"
+    }
+   ],
+   "missing": "Robe",
+   "message": "I CAN TELL YOU THE NAME ENDS WITH A CONSONANT",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The kitchen",
+   "grid": [
+    "WSROSSITE",
+    "TPHIVTISD",
+    "NORPAEONO",
+    "WOANTHNVK",
+    "ENCNAMMSE",
+    "ESKHAASTH",
+    "ELSSEVINK",
+    "PLATESETT",
+    "ERSEFLOUR"
+   ],
+   "words": [
+    {
+     "w": "Apron",
+     "k": "APRON",
+     "r": 2,
+     "c": 4,
+     "d": "W"
+    },
+    {
+     "w": "Flour",
+     "k": "FLOUR",
+     "r": 8,
+     "c": 4,
+     "d": "E"
+    },
+    {
+     "w": "Knives",
+     "k": "KNIVES",
+     "r": 6,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Ovens",
+     "k": "OVENS",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Plates",
+     "k": "PLATES",
+     "r": 7,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Racks",
+     "k": "RACKS",
+     "r": 2,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Sink",
+     "k": "SINK",
+     "r": 0,
+     "c": 5,
+     "d": "SE"
+    },
+    {
+     "w": "Spoons",
+     "k": "SPOONS",
+     "r": 0,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Steam",
+     "k": "STEAM",
+     "r": 8,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Stove",
+     "k": "STOVE",
+     "r": 0,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Whisk",
+     "k": "WHISK",
+     "missing": true
+    }
+   ],
+   "missing": "Whisk",
+   "message": "WRITE THIS DOWN THE NAME HAS THE LETTER E",
+   "clue": {
+    "key": "has:E",
+    "text": "The name has the letter E."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     3
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The pool house",
+   "grid": [
+    "LWSRIFTWET",
+    "HOILLSDAOW",
+    "HNCOISTTKH",
+    "EOOKPAIECR",
+    "SROMELRROO",
+    "PNAKERAMLC",
+    "MLESSHSACK",
+    "USNOANUASS",
+    "PLBENCHESE",
+    "TTESPETSRN"
+   ],
+   "words": [
+    {
+     "w": "Benches",
+     "k": "BENCHES",
+     "r": 8,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 6,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Floor",
+     "k": "FLOOR",
+     "r": 0,
+     "c": 5,
+     "d": "SW"
+    },
+    {
+     "w": "Hooks",
+     "k": "HOOKS",
+     "r": 2,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Lamps",
+     "k": "LAMPS",
+     "r": 6,
+     "c": 1,
+     "d": "NE"
+    },
+    {
+     "w": "Lockers",
+     "k": "LOCKERS",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Pumps",
+     "k": "PUMPS",
+     "r": 8,
+     "c": 0,
+     "d": "N"
+    },
+    {
+     "w": "Rails",
+     "k": "RAILS",
+     "r": 4,
+     "c": 6,
+     "d": "NW"
+    },
+    {
+     "w": "Rocks",
+     "k": "ROCKS",
+     "r": 3,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Sauna",
+     "k": "SAUNA",
+     "r": 7,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Steps",
+     "k": "STEPS",
+     "r": 9,
+     "c": 7,
+     "d": "W"
+    },
+    {
+     "w": "Thermos",
+     "k": "THERMOS",
+     "missing": true
+    },
+    {
+     "w": "Tiles",
+     "k": "TILES",
+     "r": 2,
+     "c": 7,
+     "d": "SW"
+    },
+    {
+     "w": "Water",
+     "k": "WATER",
+     "r": 0,
+     "c": 7,
+     "d": "S"
+    }
+   ],
+   "missing": "Thermos",
+   "message": "WRITE THIS DOWN THE NAME HAS NO LETTER N",
+   "clue": {
+    "key": "no:N",
+    "text": "The name has no letter N."
+   },
+   "leftover": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     1
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 7.0
+  }
+ ]
+}

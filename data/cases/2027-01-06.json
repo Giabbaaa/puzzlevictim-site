@@ -1,0 +1,680 @@
+{
+ "date": "2027-01-06",
+ "number": 53,
+ "theme": "Twelfth Night play",
+ "title": "Epiphany",
+ "story": "On Twelfth Night, the Elmwood Players were rehearsing their winter play when the director, Julian Frost, was found in the prop room. Opening night was the next evening. Eight people had been in the theater.",
+ "suspects": [
+  {
+   "name": "Abe",
+   "role": "the stage manager"
+  },
+  {
+   "name": "Bianca",
+   "role": "the lead actress"
+  },
+  {
+   "name": "Carlo",
+   "role": "a supporting actor"
+  },
+  {
+   "name": "Dolly",
+   "role": "the costume maker"
+  },
+  {
+   "name": "Edmund",
+   "role": "the playwright"
+  },
+  {
+   "name": "Fiona",
+   "role": "the lighting girl"
+  },
+  {
+   "name": "Gil",
+   "role": "the stagehand"
+  },
+  {
+   "name": "Hester",
+   "role": "the prompter"
+  }
+ ],
+ "culprit": "Edmund",
+ "ending": "Julian had told Edmund he would cut the playwright's best scene on opening night. Edmund waited until the stage was empty, dropped the heavy curtain on Julian and tied it with a ribbon from the costume closet to make it look like an accident. He put his marked script inside the prop crown, where Gil found it while setting out the props for the last act.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The stage",
+   "grid": [
+    "WRSFMITE",
+    "THCFLAIS",
+    "DWRLOORW",
+    "NIIAATOK",
+    "HNPTEMNR",
+    "AGTSMEPH",
+    "ASSROPES",
+    "APROPSNE"
+   ],
+   "words": [
+    {
+     "w": "Curtain",
+     "k": "CURTAIN",
+     "missing": true
+    },
+    {
+     "w": "Flats",
+     "k": "FLATS",
+     "r": 1,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Floor",
+     "k": "FLOOR",
+     "r": 0,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Lamp",
+     "k": "LAMP",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Mark",
+     "k": "MARK",
+     "r": 0,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Props",
+     "k": "PROPS",
+     "r": 7,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Ropes",
+     "k": "ROPES",
+     "r": 6,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Script",
+     "k": "SCRIPT",
+     "r": 0,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Wings",
+     "k": "WINGS",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    }
+   ],
+   "missing": "Curtain",
+   "message": "WRITE THIS DOWN THE NAME HAS AN E",
+   "clue": {
+    "key": "has:E",
+    "text": "The name has the letter E."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The costume closet",
+   "grid": [
+    "SSNWORCIN",
+    "OLHCORSET",
+    "CPEATICED",
+    "OOTENHENA",
+    "LCBMVGEIS",
+    "LKSOIEEXL",
+    "AEETOTSRE",
+    "RTBUTTONS",
+    "SSRSLOSNG"
+   ],
+   "words": [
+    {
+     "w": "Boots",
+     "k": "BOOTS",
+     "r": 4,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Buttons",
+     "k": "BUTTONS",
+     "r": 7,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Collars",
+     "k": "COLLARS",
+     "r": 2,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Corset",
+     "k": "CORSET",
+     "r": 1,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Crowns",
+     "k": "CROWNS",
+     "r": 0,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Hangers",
+     "k": "HANGERS",
+     "r": 1,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Pockets",
+     "k": "POCKETS",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Ribbon",
+     "k": "RIBBON",
+     "missing": true
+    },
+    {
+     "w": "Sleeves",
+     "k": "SLEEVES",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    }
+   ],
+   "missing": "Ribbon",
+   "message": "I NOTICED THE NAME IS SIX LETTERS LONG",
+   "clue": {
+    "key": "len:6",
+    "text": "The name has 6 letters."
+   },
+   "leftover": [
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The prop room",
+   "grid": [
+    "IDAMCERTAL",
+    "SSATRUNKSE",
+    "STLGINCTET",
+    "RHELGLENLT",
+    "ERELOEOIDE",
+    "NSNCBRRONR",
+    "NRKIHOCSAS",
+    "ASNTTHGSCE",
+    "BSNRETNALN",
+    "ASTATUESME"
+   ],
+   "words": [
+    {
+     "w": "Banners",
+     "k": "BANNERS",
+     "r": 8,
+     "c": 0,
+     "d": "N"
+    },
+    {
+     "w": "Candles",
+     "k": "CANDLES",
+     "r": 7,
+     "c": 8,
+     "d": "N"
+    },
+    {
+     "w": "Clocks",
+     "k": "CLOCKS",
+     "r": 2,
+     "c": 6,
+     "d": "SW"
+    },
+    {
+     "w": "Daggers",
+     "k": "DAGGERS",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Goblets",
+     "k": "GOBLETS",
+     "r": 7,
+     "c": 6,
+     "d": "NW"
+    },
+    {
+     "w": "Lanterns",
+     "k": "LANTERNS",
+     "r": 8,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Letters",
+     "k": "LETTERS",
+     "r": 0,
+     "c": 9,
+     "d": "S"
+    },
+    {
+     "w": "Prop crown",
+     "k": "PROPCROWN",
+     "missing": true
+    },
+    {
+     "w": "Scrolls",
+     "k": "SCROLLS",
+     "r": 7,
+     "c": 7,
+     "d": "NW"
+    },
+    {
+     "w": "Statues",
+     "k": "STATUES",
+     "r": 9,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Throne",
+     "k": "THRONE",
+     "r": 7,
+     "c": 3,
+     "d": "NE"
+    },
+    {
+     "w": "Trunks",
+     "k": "TRUNKS",
+     "r": 1,
+     "c": 3,
+     "d": "E"
+    }
+   ],
+   "missing": "Prop crown",
+   "message": "I AM CERTAIN THERE IS NO R IN THE NAME",
+   "clue": {
+    "key": "no:R",
+    "text": "The name has no letter R."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  }
+ ]
+}

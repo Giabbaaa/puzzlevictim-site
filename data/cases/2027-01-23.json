@@ -1,0 +1,732 @@
+{
+ "date": "2027-01-23",
+ "number": 70,
+ "theme": "Community soup kitchen",
+ "title": "Hot meal",
+ "story": "At the Open Door soup kitchen, head cook Marcel Dufort was found slumped near the stove. A long line of guests had been waiting outside. Eight volunteers were in the building.",
+ "suspects": [
+  {
+   "name": "Alva",
+   "role": "a volunteer"
+  },
+  {
+   "name": "Boone",
+   "role": "the dishwasher"
+  },
+  {
+   "name": "Cleve",
+   "role": "a delivery driver"
+  },
+  {
+   "name": "Dilys",
+   "role": "the manager"
+  },
+  {
+   "name": "Ewan",
+   "role": "a guest"
+  },
+  {
+   "name": "Flora",
+   "role": "a baker"
+  },
+  {
+   "name": "Gabe",
+   "role": "a student"
+  },
+  {
+   "name": "Hedda",
+   "role": "a donor"
+  }
+ ],
+ "culprit": "Hedda",
+ "ending": "Marcel had discovered that Hedda's large donations were laundered money, and he planned to refuse them. She stirred a sleeping powder into the serving line ladle, left a bag of flour from the pantry to cover up the dust and stole his checkbook from the office. Boone saw the checkbook sticking out of her coat.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The serving line",
+   "grid": [
+    "IAMCERBT",
+    "AINTHERR",
+    "STONGSEO",
+    "TFSTEWAL",
+    "ECOONADL",
+    "AMURUECS",
+    "MONPKPTA",
+    "INSASSNA"
+   ],
+   "words": [
+    {
+     "w": "Bread",
+     "k": "BREAD",
+     "r": 0,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Cups",
+     "k": "CUPS",
+     "r": 4,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Forks",
+     "k": "FORKS",
+     "r": 3,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Ladle",
+     "k": "LADLE",
+     "missing": true
+    },
+    {
+     "w": "Rolls",
+     "k": "ROLLS",
+     "r": 1,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Soup",
+     "k": "SOUP",
+     "r": 3,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Steam",
+     "k": "STEAM",
+     "r": 2,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Stew",
+     "k": "STEW",
+     "r": 3,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Tongs",
+     "k": "TONGS",
+     "r": 2,
+     "c": 1,
+     "d": "E"
+    }
+   ],
+   "missing": "Ladle",
+   "message": "I AM CERTAIN THE NAME CONTAINS AN A",
+   "clue": {
+    "key": "has:A",
+    "text": "The name has the letter A."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The pantry",
+   "grid": [
+    "WSBRCITET",
+    "HHIERSDOR",
+    "WEONATHAE",
+    "NLANTNGME",
+    "JVHAEUSSF",
+    "AEIVSYRUP",
+    "RSKCASELE",
+    "STTCOFFEE",
+    "SLEBALERS"
+   ],
+   "words": [
+    {
+     "w": "Beans",
+     "k": "BEANS",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Coffee",
+     "k": "COFFEE",
+     "r": 7,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Crates",
+     "k": "CRATES",
+     "r": 0,
+     "c": 4,
+     "d": "S"
+    },
+    {
+     "w": "Flour",
+     "k": "FLOUR",
+     "missing": true
+    },
+    {
+     "w": "Honey",
+     "k": "HONEY",
+     "r": 1,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Jars",
+     "k": "JARS",
+     "r": 4,
+     "c": 0,
+     "d": "S"
+    },
+    {
+     "w": "Labels",
+     "k": "LABELS",
+     "r": 8,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Sacks",
+     "k": "SACKS",
+     "r": 6,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 0,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Sugar",
+     "k": "SUGAR",
+     "r": 5,
+     "c": 4,
+     "d": "NE"
+    },
+    {
+     "w": "Syrup",
+     "k": "SYRUP",
+     "r": 5,
+     "c": 4,
+     "d": "E"
+    }
+   ],
+   "missing": "Flour",
+   "message": "WRITE THIS DOWN THE NAME HAS FIVE LETTERS",
+   "clue": {
+    "key": "len:5",
+    "text": "The name has 5 letters."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     6
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The office",
+   "grid": [
+    "ICSREDLOFA",
+    "CALENDARNT",
+    "EFLLOYROUT",
+    "CFIHHEECLN",
+    "AALLPRGHEM",
+    "TEREEHDATA",
+    "ASNDHSEITO",
+    "PLNESSLRET",
+    "EICLOCKTRE",
+    "BSPMATSRSO"
+   ],
+   "words": [
+    {
+     "w": "Binder",
+     "k": "BINDER",
+     "r": 9,
+     "c": 0,
+     "d": "NE"
+    },
+    {
+     "w": "Calendar",
+     "k": "CALENDAR",
+     "r": 1,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Cards",
+     "k": "CARDS",
+     "r": 3,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Chair",
+     "k": "CHAIR",
+     "r": 3,
+     "c": 7,
+     "d": "S"
+    },
+    {
+     "w": "Checkbook",
+     "k": "CHECKBOOK",
+     "missing": true
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 8,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Files",
+     "k": "FILES",
+     "r": 2,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Folders",
+     "k": "FOLDERS",
+     "r": 0,
+     "c": 8,
+     "d": "W"
+    },
+    {
+     "w": "Ledger",
+     "k": "LEDGER",
+     "r": 7,
+     "c": 6,
+     "d": "N"
+    },
+    {
+     "w": "Letters",
+     "k": "LETTERS",
+     "r": 3,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Phone",
+     "k": "PHONE",
+     "r": 4,
+     "c": 4,
+     "d": "N"
+    },
+    {
+     "w": "Shelf",
+     "k": "SHELF",
+     "r": 7,
+     "c": 5,
+     "d": "NW"
+    },
+    {
+     "w": "Stamps",
+     "k": "STAMPS",
+     "r": 9,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Tape",
+     "k": "TAPE",
+     "r": 5,
+     "c": 0,
+     "d": "S"
+    }
+   ],
+   "missing": "Checkbook",
+   "message": "I CAN TELL YOU THE NAME HAS NO LETTER O",
+   "clue": {
+    "key": "no:O",
+    "text": "The name has no letter O."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  }
+ ]
+}

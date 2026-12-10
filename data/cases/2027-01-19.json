@@ -1,0 +1,723 @@
+{
+ "date": "2027-01-19",
+ "number": 66,
+ "theme": "Blizzard bus station",
+ "title": "No buses",
+ "story": "A blizzard stranded eight travelers in the Greyhawk bus station. By morning ticket agent Roy Fenn was found dead behind his window. No bus had left all night.",
+ "suspects": [
+  {
+   "name": "Abel",
+   "role": "a student"
+  },
+  {
+   "name": "Berta",
+   "role": "a nurse"
+  },
+  {
+   "name": "Corey",
+   "role": "a salesman"
+  },
+  {
+   "name": "Dinah",
+   "role": "an old woman"
+  },
+  {
+   "name": "Eli",
+   "role": "a musician"
+  },
+  {
+   "name": "Fern",
+   "role": "a mother"
+  },
+  {
+   "name": "Gil",
+   "role": "the janitor"
+  },
+  {
+   "name": "Hadley",
+   "role": "a lawyer"
+  }
+ ],
+ "culprit": "Corey",
+ "ending": "Roy had noticed that Corey was carrying a stolen suitcase and was about to call the sheriff. Corey strangled him at the ticket window, tore the schedule from the wall to cover the marks and left a suitcase stuffed with cash in the luggage room, inside a duffel bag. Gil spotted the cash when he swept the room.",
+ "chapters": [
+  {
+   "id": "easy",
+   "label": "Easy",
+   "size": 8,
+   "place": "The ticket window",
+   "grid": [
+    "MTWRIDTE",
+    "TAIHIRCS",
+    "DOPCWAON",
+    "TSHGKWUE",
+    "NATLMENE",
+    "CCHAIRTO",
+    "NTASMIES",
+    "NSASNPRR"
+   ],
+   "words": [
+    {
+     "w": "Chair",
+     "k": "CHAIR",
+     "r": 5,
+     "c": 1,
+     "d": "E"
+    },
+    {
+     "w": "Counter",
+     "k": "COUNTER",
+     "r": 1,
+     "c": 6,
+     "d": "S"
+    },
+    {
+     "w": "Drawer",
+     "k": "DRAWER",
+     "r": 0,
+     "c": 5,
+     "d": "S"
+    },
+    {
+     "w": "Glass",
+     "k": "GLASS",
+     "r": 3,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Map",
+     "k": "MAP",
+     "r": 0,
+     "c": 0,
+     "d": "SE"
+    },
+    {
+     "w": "Schedule",
+     "k": "SCHEDULE",
+     "missing": true
+    },
+    {
+     "w": "Stamp",
+     "k": "STAMP",
+     "r": 3,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Tickets",
+     "k": "TICKETS",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    }
+   ],
+   "missing": "Schedule",
+   "message": "WRITE THIS DOWN THE NAME CONTAINS AN R",
+   "clue": {
+    "key": "has:R",
+    "text": "The name has the letter R."
+   },
+   "leftover": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "medium",
+   "label": "Medium",
+   "size": 9,
+   "place": "The waiting hall",
+   "grid": [
+    "IVPRHESCL",
+    "AECLETLLO",
+    "INLSATISC",
+    "ADOOTNFIK",
+    "VICEEATLE",
+    "ENKTRTISR",
+    "EGPOSTERS",
+    "RNBENCHES",
+    "ASDRAOBME"
+   ],
+   "words": [
+    {
+     "w": "Benches",
+     "k": "BENCHES",
+     "r": 7,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Boards",
+     "k": "BOARDS",
+     "r": 8,
+     "c": 6,
+     "d": "W"
+    },
+    {
+     "w": "Clock",
+     "k": "CLOCK",
+     "r": 1,
+     "c": 2,
+     "d": "S"
+    },
+    {
+     "w": "Coats",
+     "k": "COATS",
+     "r": 4,
+     "c": 2,
+     "d": "NE"
+    },
+    {
+     "w": "Heater",
+     "k": "HEATER",
+     "r": 0,
+     "c": 4,
+     "d": "S"
+    },
+    {
+     "w": "Lockers",
+     "k": "LOCKERS",
+     "r": 0,
+     "c": 8,
+     "d": "S"
+    },
+    {
+     "w": "Plants",
+     "k": "PLANTS",
+     "r": 0,
+     "c": 2,
+     "d": "SE"
+    },
+    {
+     "w": "Posters",
+     "k": "POSTERS",
+     "r": 6,
+     "c": 2,
+     "d": "E"
+    },
+    {
+     "w": "Stairs",
+     "k": "STAIRS",
+     "r": 2,
+     "c": 3,
+     "d": "SE"
+    },
+    {
+     "w": "Suitcase",
+     "k": "SUITCASE",
+     "missing": true
+    },
+    {
+     "w": "Vending",
+     "k": "VENDING",
+     "r": 0,
+     "c": 1,
+     "d": "S"
+    }
+   ],
+   "missing": "Suitcase",
+   "message": "I RECALL IT IS A FIVE LETTER NAME",
+   "clue": {
+    "key": "len:5",
+    "text": "The name has 5 letters."
+   },
+   "leftover": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     7
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.0
+  },
+  {
+   "id": "hard",
+   "label": "Hard",
+   "size": 10,
+   "place": "The luggage room",
+   "grid": [
+    "SSWSRIHTET",
+    "NHHLRAISDO",
+    "IRWENENTHE",
+    "AONDLABSME",
+    "HPLGEVKMND",
+    "CESESNEWUI",
+    "SSTRUCHSAN",
+    "SPARTSACON",
+    "SOTLABELSN",
+    "LIGHTSANET"
+   ],
+   "words": [
+    {
+     "w": "Chains",
+     "k": "CHAINS",
+     "r": 5,
+     "c": 0,
+     "d": "N"
+    },
+    {
+     "w": "Duffel bag",
+     "k": "DUFFELBAG",
+     "missing": true
+    },
+    {
+     "w": "Handles",
+     "k": "HANDLES",
+     "r": 0,
+     "c": 6,
+     "d": "SW"
+    },
+    {
+     "w": "Labels",
+     "k": "LABELS",
+     "r": 8,
+     "c": 3,
+     "d": "E"
+    },
+    {
+     "w": "Ledger",
+     "k": "LEDGER",
+     "r": 1,
+     "c": 3,
+     "d": "S"
+    },
+    {
+     "w": "Lights",
+     "k": "LIGHTS",
+     "r": 9,
+     "c": 0,
+     "d": "E"
+    },
+    {
+     "w": "Numbers",
+     "k": "NUMBERS",
+     "r": 6,
+     "c": 9,
+     "d": "NW"
+    },
+    {
+     "w": "Ropes",
+     "k": "ROPES",
+     "r": 2,
+     "c": 1,
+     "d": "S"
+    },
+    {
+     "w": "Scale",
+     "k": "SCALE",
+     "r": 5,
+     "c": 4,
+     "d": "SE"
+    },
+    {
+     "w": "Shelves",
+     "k": "SHELVES",
+     "r": 0,
+     "c": 1,
+     "d": "SE"
+    },
+    {
+     "w": "Straps",
+     "k": "STRAPS",
+     "r": 7,
+     "c": 5,
+     "d": "W"
+    },
+    {
+     "w": "Trunks",
+     "k": "TRUNKS",
+     "r": 8,
+     "c": 2,
+     "d": "NE"
+    }
+   ],
+   "missing": "Duffel bag",
+   "message": "WRITE THIS DOWN THE NAME ENDS WITH A CONSONANT",
+   "clue": {
+    "key": "end:cons",
+    "text": "The name ends with a consonant."
+   },
+   "leftover": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     7
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     6
+    ],
+    [
+     1,
+     7
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     3,
+     8
+    ],
+    [
+     3,
+     9
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     9,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "rules": "v10",
+   "seconds": 0.1
+  }
+ ]
+}
